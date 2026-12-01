@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adair Kitchen · Morning. Noon. Night. · Houston</title>
+<meta name="description" content="Adair Kitchen: simple favorites morning, noon and night at the Galleria and West University in Houston.">
+<style>
+:root {
+  --green: #2d5a3d; --green-deep: #1f4230; --green-soft: #e6efe7;
+  --brick: #b4452c; --brick-soft: #f6e3dc;
+  --cream: #fbf7ef; --paper: #ffffff; --ink: #1d2a21; --muted: #5b6b5f; --line: #d9e2d9;
+  --script: "Segoe Script", "Snell Roundhand", "Brush Script MT", "URW Chancery L", cursive;
+  --caps: "Bahnschrift SemiCondensed", "Bahnschrift", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --serif: Georgia, "Palatino Linotype", "Book Antiqua", serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--cream); color: var(--ink); font: 17px/1.6 var(--serif); }
+a { color: var(--green); }
+a:focus-visible, label:focus-within, .btn:focus-visible { outline: 3px solid var(--brick); outline-offset: 3px; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+.caps { font-family: var(--caps); text-transform: uppercase; letter-spacing: .22em; }
+h2 { font: 400 clamp(1.6rem, 4.5vw, 2.3rem)/1.15 var(--caps); text-transform: uppercase; letter-spacing: .2em; color: var(--green); margin: 0 0 .5em; }
+h3 { font: 600 1.05rem/1.3 var(--caps); text-transform: uppercase; letter-spacing: .14em; color: var(--green); margin: 0; }
+
+/* top bar */
+.top { background: var(--green-deep); color: #e9f1ea; font: 14px/1.4 var(--caps); letter-spacing: .08em; }
+.top .wrap { display: flex; flex-wrap: wrap; gap: 6px 18px; justify-content: center; padding: 9px 20px; text-align: center; }
+.top b { color: #fff; font-weight: 600; }
+
+/* hero */
+.hero { background: var(--green); color: #fff; position: relative; overflow: hidden; }
+.hero::after { content: ""; position: absolute; inset: auto 0 0; height: 10px; background: repeating-linear-gradient(90deg, var(--brick) 0 22px, #f3e3c8 22px 44px); }
+.hero .wrap { padding: 56px 20px 70px; text-align: center; }
+.wordmark { font: 400 clamp(3rem, 12vw, 5.6rem)/1.05 var(--script); margin: 0; color: #fff; }
+.rule { width: 160px; height: 2px; background: var(--brick); margin: 14px auto 16px; border: 0; }
+.tag { font: 400 clamp(1rem, 3.4vw, 1.35rem)/1.4 var(--caps); letter-spacing: .32em; text-transform: lowercase; margin: 0 0 6px; }
+.since { color: #cfe1d3; font-style: italic; margin: 0 0 26px; }
+.icons { display: flex; justify-content: center; gap: 26px; margin: 0 0 28px; }
+.icons figure { margin: 0; display: grid; justify-items: center; gap: 6px; font: 13px var(--caps); letter-spacing: .18em; text-transform: uppercase; color: #e7f0e9; }
+.icons svg { width: 40px; height: 40px; }
+.ctas { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; border-radius: 999px; font: 600 15px/1 var(--caps); letter-spacing: .14em; text-transform: uppercase; text-decoration: none; border: 2px solid transparent; }
+.btn.fill { background: var(--brick); color: #fff; box-shadow: 0 3px 0 #7d2e1c; }
+.btn.line { border-color: #fff; color: #fff; }
+.btn.green { background: var(--green); color: #fff; }
+.btn.outline { border-color: var(--green); color: var(--green); background: #fff; }
+
+/* promise strip */
+.promise { background: var(--paper); border-bottom: 1px solid var(--line); }
+.promise .wrap { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; padding: 34px 20px; }
+.promise .wrap > div { display: flex; gap: 14px; align-items: flex-start; }
+.promise h3 { margin-bottom: 2px; }
+.promise svg { flex: none; width: 34px; height: 34px; color: var(--brick); }
+.promise p { margin: 2px 0 0; color: var(--muted); font-size: 15.5px; line-height: 1.45; }
+
+/* sections */
+section { padding: 64px 0; }
+.lede { max-width: 640px; color: var(--muted); margin: 0 0 28px; }
+.center { text-align: center; }
+.center .lede { margin-left: auto; margin-right: auto; }
+
+/* menu tabs, no script needed */
+.menu { background: var(--paper); }
+.tabs { position: relative; }
+.tabs > input { position: absolute; opacity: 0; pointer-events: none; }
+.tablist { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 0 0 30px; }
+.tablist label { cursor: pointer; min-height: 46px; display: inline-flex; align-items: center; padding: 0 20px; border-radius: 999px; border: 2px solid var(--green); color: var(--green); font: 600 15px var(--caps); letter-spacing: .16em; text-transform: uppercase; background: #fff; }
+.panel { display: none; }
+#t-morning:checked ~ .tablist label[for="t-morning"],
+#t-lunch:checked ~ .tablist label[for="t-lunch"],
+#t-drinks:checked ~ .tablist label[for="t-drinks"] { background: var(--green); color: #fff; }
+#t-morning:checked ~ .p-morning, #t-lunch:checked ~ .p-lunch, #t-drinks:checked ~ .p-drinks { display: block; }
+#t-morning:focus-visible ~ .tablist label[for="t-morning"],
+#t-lunch:focus-visible ~ .tablist label[for="t-lunch"],
+#t-drinks:focus-visible ~ .tablist label[for="t-drinks"] { outline: 3px solid var(--brick); outline-offset: 3px; }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); gap: 34px 56px; }
+.group h3 { padding-bottom: 8px; border-bottom: 2px solid var(--green); margin-bottom: 6px; }
+.group .note { font-size: 14px; color: var(--brick); font-family: var(--caps); letter-spacing: .06em; margin: 8px 0 4px; }
+.item { padding: 11px 0; border-bottom: 1px dashed var(--line); }
+.item .row { display: flex; align-items: baseline; gap: 10px; }
+.item .name { font: 500 16px/1.3 var(--caps); letter-spacing: .1em; text-transform: uppercase; color: var(--ink); }
+.item .dots { flex: 1; border-bottom: 2px dotted #c4cfc5; transform: translateY(-4px); min-width: 12px; }
+.item .price { font: 600 16px var(--caps); color: var(--green); }
+.item p { margin: 3px 0 0; font-size: 15px; font-style: italic; color: var(--muted); line-height: 1.45; }
+.fine { margin: 30px auto 0; max-width: 720px; text-align: center; font-size: 13.5px; color: var(--muted); }
+
+/* happy hour */
+.happy { background: var(--brick); color: #fff; }
+.happy .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 30px; align-items: center; }
+.happy h2 { color: #fff; }
+.happy .when { font: 600 1.2rem var(--caps); letter-spacing: .14em; text-transform: uppercase; margin: 0; }
+.deals { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
+.deals li { background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.35); border-radius: 14px; padding: 16px; }
+.deals b { display: block; font: 600 1.6rem/1.1 var(--caps); letter-spacing: .04em; }
+.deals span { font-size: 15px; }
+
+/* locations */
+.locs { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 22px; }
+.loc { background: var(--paper); border: 1px solid var(--line); border-top: 6px solid var(--green); border-radius: 16px; padding: 24px; }
+.loc h3 { font-size: 1.25rem; margin-bottom: 4px; }
+.loc address { font-style: normal; color: var(--muted); margin: 0 0 6px; }
+.loc .phone { font: 600 1.15rem var(--caps); letter-spacing: .06em; margin: 0 0 16px; }
+.loc .acts { display: flex; flex-wrap: wrap; gap: 10px; }
+.hours { margin-top: 26px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 26px; font: 500 1.05rem var(--caps); letter-spacing: .1em; text-transform: uppercase; color: var(--green); }
+
+/* catering + sourcing */
+.split { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+.card { background: var(--green-soft); border-radius: 16px; padding: 28px; }
+.card.alt { background: var(--brick-soft); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; padding: 0; list-style: none; }
+.chips li { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; font: 500 14px var(--caps); letter-spacing: .08em; text-transform: uppercase; color: var(--green); }
+
+/* footer */
+footer { background: var(--green-deep); color: #d8e6da; padding: 44px 0 30px; text-align: center; }
+footer .wordmark { font-size: 2.6rem; }
+footer p { margin: 6px 0; font-size: 15px; }
+footer .demo { margin-top: 22px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,.2); font-size: 14px; color: #b9cfbd; }
+
+@media (max-width: 720px) {
+  section { padding: 48px 0; }
+  .happy .wrap { grid-template-columns: 1fr; }
+  .icons { gap: 18px; }
+  .btn { width: 100%; }
+  .ctas { flex-direction: column; max-width: 340px; margin: 0 auto; }
+}
+@media print { .hero, .happy, footer, .top { background: #fff !important; color: #000 !important; } .tablist { display: none; } .panel { display: block !important; } }
+</style>
+</head>
+<body>
+
+<div class="top"><div class="wrap"><span><b>Galleria</b> · 5161 San Felipe</span><span><b>West U</b> · 5176 Buffalo Speedway</span><span>Mon–Fri 7am–9pm · Sat–Sun 8am–9pm</span></div></div>
+
+<header class="hero">
+  <div class="wrap">
+    <h1 class="wordmark">Adair Kitchen</h1>
+    <hr class="rule">
+    <p class="tag">morning. noon. night.</p>
+    <p class="since">classics. new favorites. from our kitchens. since 2012.</p>
+    <div class="icons" aria-hidden="true">
+      <figure><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M8 18h20v6a8 8 0 0 1-8 8h-4a8 8 0 0 1-8-8z"/><path d="M28 20h3a4 4 0 0 1 0 8h-4"/><path d="M14 8c0 3 3 3 3 6M21 7c0 3 3 3 3 6"/></svg><figcaption>morning</figcaption></figure>
+      <figure><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="20" cy="20" r="7"/><path d="M20 4v5M20 31v5M4 20h5M31 20h5M8.7 8.7l3.5 3.5M27.8 27.8l3.5 3.5M8.7 31.3l3.5-3.5M27.8 12.2l3.5-3.5"/></svg><figcaption>noon</figcaption></figure>
+      <figure><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8h16l-8 12z"/><path d="M20 20v12M14 33h12"/><path d="M27 6l4-3"/></svg><figcaption>night</figcaption></figure>
+    </div>
+    <div class="ctas">
+      <a class="btn fill" href="https://order.toasttab.com/online/adair-kitchen">Order online · Galleria</a>
+      <a class="btn fill" href="https://order.toasttab.com/online/adair-kitchen-west-u">Order online · West U</a>
+      <a class="btn line" href="#menu">See the menu</a>
+    </div>
+  </div>
+</header>
+
+<div class="promise">
+  <div class="wrap">
+    <div><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 30c-8-3-12-9-11-20 11 0 17 5 17 13M17 30c2-7 6-11 12-13"/></svg><div><h3>simple favorites</h3><p>Our recipes are straight from our home kitchens to your table.</p></div></div>
+    <div><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 13l11-7 11 7v14H6z"/><path d="M13 27v-8h8v8"/></svg><div><h3>sourced locally</h3><p>Adair Pantry, Adair Juice, Mr. Beans Coffee, Honey Hives, Cake &amp; Bacon Bakery and Southwest Seafood.</p></div></div>
+    <div><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 5c5 6 8 10 8 15a8 8 0 0 1-16 0c0-5 3-9 8-15z"/><path d="M13 21a4 4 0 0 0 4 4"/></svg><div><h3>seed oil-free</h3><p>We fry in beef tallow for flavor. Tell us about any dietary restrictions.</p></div></div>
+  </div>
+</div>
+
+<section class="menu" id="menu">
+  <div class="wrap center">
+    <h2>the menu</h2>
+    <p class="lede">From buttermilk pancakes at 7am to a frozen G&amp;T at night. Here are our Houston favorites.</p>
+  </div>
+  <div class="wrap tabs">
+    <input type="radio" name="menu" id="t-morning" checked>
+    <input type="radio" name="menu" id="t-lunch">
+    <input type="radio" name="menu" id="t-drinks">
+    <div class="tablist"><label for="t-morning">Mornings</label><label for="t-lunch">Lunch</label><label for="t-drinks">Drinks</label></div>
+
+    <div class="panel p-morning">
+      <div class="cols">
+        <div class="group">
+          <h3>eggs</h3>
+          <div class="item"><div class="row"><span class="name">Breakfast Taco</span><span class="dots"></span><span class="price">3.75</span></div><p>Egg + 2 mix-ins, corn or flour tortilla, ranchero salsa</p></div>
+          <div class="item"><div class="row"><span class="name">Daily Scramble</span><span class="dots"></span><span class="price">12.50</span></div><p>Three eggs with any two mix-ins, hashbrown casserole or black beans</p></div>
+          <div class="item"><div class="row"><span class="name">Omelette</span><span class="dots"></span><span class="price">12.50</span></div><p>Three eggs with any three mix-ins</p></div>
+          <div class="item"><div class="row"><span class="name">Two Eggs Any Style</span><span class="dots"></span><span class="price">11</span></div><p>Hashbrown casserole or black beans, toast + preserves</p></div>
+          <div class="item"><div class="row"><span class="name">Avocado Eggs</span><span class="dots"></span><span class="price">11</span></div><p>Scrambled eggs, tomatillo sauce, guacamole, corn tortilla</p></div>
+        </div>
+        <div class="group">
+          <h3>house favorites</h3>
+          <div class="item"><div class="row"><span class="name">Avocado Toast</span><span class="dots"></span><span class="price">12</span></div><p>Feta and ricotta spread, mashed avocado, olive oil, seeded bread</p></div>
+          <div class="item"><div class="row"><span class="name">AK Benny</span><span class="dots"></span><span class="price">14</span></div><p>Crispy hashbrown casserole, ham, tomato preserve, avocado, poached egg, calabrian hollandaise</p></div>
+          <div class="item"><div class="row"><span class="name">Farmers Market Skillet</span><span class="dots"></span><span class="price">13</span></div><p>2 eggs, andouille, sweet potatoes, spinach, kale, purple onion, goat cheese</p></div>
+          <div class="item"><div class="row"><span class="name">Chilaquiles Verdes</span><span class="dots"></span><span class="price">13</span></div><p>2 eggs sunny side up, chorizo, fire roasted green salsa, lime crema, queso fresco</p></div>
+          <div class="item"><div class="row"><span class="name">House Made Granola Bowl</span><span class="dots"></span><span class="price">12</span></div><p>Greek yogurt, macerated berries, melon, granola, cocoa nibs</p></div>
+        </div>
+        <div class="group">
+          <h3>pancakes + waffles</h3>
+          <p class="note">served with vermont maple syrup &amp; honey butter</p>
+          <div class="item"><div class="row"><span class="name">Buttermilk Pancakes</span><span class="dots"></span><span class="price">12</span></div><p>Stack of 3, or 4 each</p></div>
+          <div class="item"><div class="row"><span class="name">Chicken + Waffle</span><span class="dots"></span><span class="price">15</span></div><p>House made breaded chicken tenders, homemade waffle, strawberries, maple syrup</p></div>
+          <div class="item"><div class="row"><span class="name">French Toast</span><span class="dots"></span><span class="price">11</span></div><p>Double thick house bread, powdered sugar, maple syrup, berries</p></div>
+        </div>
+        <div class="group">
+          <h3>biscuits</h3>
+          <div class="item"><div class="row"><span class="name">Warm Buttermilk Biscuit</span><span class="dots"></span><span class="price">4.75</span></div><p>Whipped honey butter, strawberry jam, sea salt</p></div>
+          <div class="item"><div class="row"><span class="name">Crispy Chicken Biscuit</span><span class="dots"></span><span class="price">10</span></div><p>Buttermilk biscuit, whipped honey butter</p></div>
+          <div class="item"><div class="row"><span class="name">Bacon Egg &amp; Cheddar</span><span class="dots"></span><span class="price">10</span></div><p>Buttermilk biscuit, scrambled egg, bacon, cheddar</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel p-lunch">
+      <div class="cols">
+        <div class="group">
+          <h3>soups + starts</h3>
+          <div class="item"><div class="row"><span class="name">Joe's Hot Chicken</span><span class="dots"></span><span class="price">12</span></div><p>Crispy fried chicken, korean chili hot sauce, curried pickles</p></div>
+          <div class="item"><div class="row"><span class="name">Hummus</span><span class="dots"></span><span class="price">15</span></div><p>Roasted wild mushrooms, garlic tahini, pomegranate, grilled bread</p></div>
+          <div class="item"><div class="row"><span class="name">Chicken Tortilla Soup</span><span class="dots"></span><span class="price">6 | 8</span></div></div>
+          <div class="item"><div class="row"><span class="name">Lemon Artichoke Soup</span><span class="dots"></span><span class="price">6 | 8</span></div></div>
+        </div>
+        <div class="group">
+          <h3>bowls + main events</h3>
+          <div class="item"><div class="row"><span class="name">Super Foods Bowl</span><span class="dots"></span><span class="price">12</span></div><p>Brown rice, kale, avocado, toasted almonds, cherry tomato, sweet ginger miso</p></div>
+          <div class="item"><div class="row"><span class="name">Fish Tacos</span><span class="dots"></span><span class="price">15</span></div><p>Two blackened fish tacos, cilantro, avocado, slaw, black beans</p></div>
+          <div class="item"><div class="row"><span class="name">Ahi Tuna Poke Bowl</span><span class="dots"></span><span class="price">15</span></div><p>Shoyu marinated tuna, lemongrass and ginger rice, pickled cucumbers, avocado</p></div>
+          <div class="item"><div class="row"><span class="name">Grilled Salmon Plate</span><span class="dots"></span><span class="price">17</span></div><p>Fresh dill yogurt, quinoa salad or garlic &amp; herb brown rice</p></div>
+        </div>
+        <div class="group">
+          <h3>salads</h3>
+          <div class="item"><div class="row"><span class="name">Chicken Harvest</span><span class="dots"></span><span class="price">15</span></div><p>Butter lettuce, goat cheese, avocado, strawberries, candied walnuts</p></div>
+          <div class="item"><div class="row"><span class="name">Southwest Chicken</span><span class="dots"></span><span class="price">14</span></div><p>Romaine, black beans, shucked corn, avocado, tortilla strips, chipotle dressing</p></div>
+          <div class="item"><div class="row"><span class="name">Not Jennifer Aniston's Salad</span><span class="dots"></span><span class="price">13</span></div><p>Quinoa, pistachio, chickpeas, parsley, mint, cucumber, feta</p></div>
+          <p class="note">add a protein: chicken $5 · steak $7 · salmon $8 · shrimp $6</p>
+        </div>
+        <div class="group">
+          <h3>sandwiches</h3>
+          <div class="item"><div class="row"><span class="name">AK Burger</span><span class="dots"></span><span class="price">16</span></div><p>8oz chuck, brisket &amp; short-rib blend, not-so-secret sauce, cheddar, fries</p></div>
+          <div class="item"><div class="row"><span class="name">French Dip</span><span class="dots"></span><span class="price">20</span></div><p>Braised ribeye, au jus, shishito mayo, horseradish cream, provolone</p></div>
+          <div class="item"><div class="row"><span class="name">Avocado Chicken Sandwich</span><span class="dots"></span><span class="price">13</span></div><p>Grilled or fried chicken, avocado, provolone, pesto, honey mustard</p></div>
+          <div class="item"><div class="row"><span class="name">Turkey Smashburger</span><span class="dots"></span><span class="price">14</span></div><p>Dijonnaise, avocado, lettuce, tomato, onion, fries</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel p-drinks">
+      <div class="cols">
+        <div class="group">
+          <h3>hand-crafted cocktails · 12</h3>
+          <div class="item"><div class="row"><span class="name">Frozen G&amp;T</span><span class="dots"></span><span class="price">12</span></div><p>Our signature frozen cocktail: ice cold, limey deliciousness</p></div>
+          <div class="item"><div class="row"><span class="name">Mid Lane Margarita</span><span class="dots"></span><span class="price">12</span></div><p>Tequila blanco, fresh lime, curacao, agave, tajin</p></div>
+          <div class="item"><div class="row"><span class="name">Rosemary Blush</span><span class="dots"></span><span class="price">12</span></div><p>Empress gin, apricot, cherry, fresh lime, rosemary syrup</p></div>
+          <div class="item"><div class="row"><span class="name">Espresso Martini</span><span class="dots"></span><span class="price">12</span></div><p>Vodka, cold brew liqueur, espresso, baileys, cocoa nibs</p></div>
+          <div class="item"><div class="row"><span class="name">The Rancher</span><span class="dots"></span><span class="price">12</span></div><p>Casamigos reposado, fresh lime, topo chico, hint of agave</p></div>
+        </div>
+        <div class="group">
+          <h3>brunch + no proof</h3>
+          <div class="item"><div class="row"><span class="name">House Bloody Mary</span><span class="dots"></span><span class="price">8</span></div></div>
+          <div class="item"><div class="row"><span class="name">Mimosas</span><span class="dots"></span><span class="price">6 | 24 pitcher</span></div><p>Orange, pineapple, cranberry or grapefruit</p></div>
+          <div class="item"><div class="row"><span class="name">No-Rita</span><span class="dots"></span><span class="price">9</span></div><p>Almave blanco n/a spirit, lime, orange juice, agave</p></div>
+          <div class="item"><div class="row"><span class="name">Cold-Pressed Juices</span><span class="dots"></span><span class="price">8.50</span></div><p>Seasonal, from Adair Juice</p></div>
+          <p class="note">plus wines by the glass, local beer, coffee &amp; espresso</p>
+        </div>
+      </div>
+    </div>
+
+    <p class="fine">A general overview of the Houston menus; there might be some differences between locations. Breakfast, weekend brunch, lunch, dinner and family dinners are served. *Consuming raw or undercooked meats, poultry, seafood, shellfish, or eggs may increase your risk of foodborne illness.</p>
+  </div>
+</section>
+
+<section class="happy">
+  <div class="wrap">
+    <div>
+      <h2>happy hour</h2>
+      <p class="when">monday – friday · 3pm – 6pm</p>
+    </div>
+    <ul class="deals">
+      <li><b>$10</b><span>house martinis</span></li>
+      <li><b>½ off</b><span>wine by the glass</span></li>
+      <li><b>$5</b><span>happy hour burger</span></li>
+      <li><b>½ off</b><span>starters</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <div class="center"><h2>visit us</h2><p class="lede">Two Houston neighborhoods, the same simple favorites.</p></div>
+    <div class="locs">
+      <div class="loc">
+        <h3>galleria</h3>
+        <address>5161 San Felipe, Suite 390<br>Houston, TX 77056</address>
+        <p class="phone"><a href="tel:+17136236100">713.623.6100</a></p>
+        <div class="acts">
+          <a class="btn green" href="tel:+17136236100">Call</a>
+          <a class="btn outline" href="https://order.toasttab.com/online/adair-kitchen">Order online</a>
+          <a class="btn outline" href="https://www.google.com/maps/search/?api=1&amp;query=5161+San+Felipe+Suite+390+Houston+TX+77056">Directions</a>
+        </div>
+      </div>
+      <div class="loc">
+        <h3>west university</h3>
+        <address>5176 Buffalo Speedway<br>Houston, TX 77005</address>
+        <p class="phone"><a href="tel:+17135540017">713.554.0017</a></p>
+        <div class="acts">
+          <a class="btn green" href="tel:+17135540017">Call</a>
+          <a class="btn outline" href="https://order.toasttab.com/online/adair-kitchen-west-u">Order online</a>
+          <a class="btn outline" href="https://www.google.com/maps/search/?api=1&amp;query=5176+Buffalo+Speedway+Houston+TX+77005">Directions</a>
+        </div>
+      </div>
+    </div>
+    <div class="hours"><span>mon – fri · 7am – 9pm</span><span>sat – sun · 8am – 9pm</span></div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap split">
+    <div class="card">
+      <h2 style="font-size:1.7rem">catering</h2>
+      <p>Feeding the office, a party or the family? Our kitchen caters.</p>
+      <p><a class="btn green" href="mailto:catering@adairconcepts.com">Email catering</a></p>
+      <p>Or call <a href="tel:+17135540003">713.554.0003</a></p>
+    </div>
+    <div class="card alt">
+      <h2 style="font-size:1.7rem;color:var(--brick)">from our neighbors</h2>
+      <p>We proudly source locally:</p>
+      <ul class="chips"><li>Adair Pantry</li><li>Adair Juice</li><li>Mr. Beans Coffee</li><li>Honey Hives</li><li>Cake &amp; Bacon Bakery</li><li>Southwest Seafood</li></ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="wordmark">Adair Kitchen</p>
+    <p>thanks for coming · see you around the neighborhood soon</p>
+    <p>An Adair Concepts restaurant, from the home of Skeeter's Mesquite Grill and Los Tios.</p>
+    <p class="demo">Demo concept. Not the live website of Adair Kitchen.</p>
+  </div>
+</footer>
+</body>
+</html>
