@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duggy's Garage · Houston Auto Repair · ASE Master Certified</title>
+<meta name="description" content="Duggy's Garage, 4327 Pinemont Dr, Houston: ASE Master Certified technicians for maintenance, brakes, engines, transmissions, A/C and off-road builds.">
+<style>
+:root {
+  --ink: #15191e; --steel: #232a32; --steel-2: #2e3741; --orange: #f07a24; --orange-deep: #c95c10;
+  --sand: #f4efe6; --paper: #fff; --muted: #5f6a75; --line: #dfe3e8;
+  --head: "Bahnschrift", "DIN Alternate", "Segoe UI", "Arial Narrow", Arial, sans-serif;
+  --body: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--sand); color: var(--ink); font: 17px/1.6 var(--body); }
+a { color: var(--orange-deep); }
+:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+.wrap { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+h1, h2, h3 { font-family: var(--head); line-height: 1.1; margin: 0; }
+h2 { font-size: clamp(1.8rem, 5vw, 2.6rem); text-transform: uppercase; letter-spacing: .02em; margin-bottom: .4em; }
+.kicker { font: 700 13px/1 var(--head); letter-spacing: .2em; text-transform: uppercase; color: var(--orange); margin: 0 0 10px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 0 24px; border-radius: 8px; font: 700 16px/1 var(--head); letter-spacing: .06em; text-transform: uppercase; text-decoration: none; border: 2px solid transparent; }
+.btn svg { width: 20px; height: 20px; }
+.btn.go { background: var(--orange); color: #111; box-shadow: 0 4px 0 var(--orange-deep); }
+.btn.ghost { border-color: #fff; color: #fff; }
+.btn.dark { background: var(--steel); color: #fff; }
+
+/* hero */
+.hero { background: radial-gradient(1200px 500px at 85% -10%, #3a4552 0%, transparent 60%), var(--ink); color: #fff; position: relative; overflow: hidden; }
+.hero::before { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(-45deg, transparent 0 60px, rgba(255,255,255,.025) 60px 120px); }
+.hero .wrap { position: relative; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 40px; align-items: center; padding: 64px 20px 72px; }
+.brand { font: 800 clamp(2.6rem, 8vw, 4.6rem)/0.95 var(--head); text-transform: uppercase; letter-spacing: -.01em; }
+.brand span { color: var(--orange); }
+.tag { font: 600 clamp(1.15rem, 3.4vw, 1.5rem)/1.3 var(--head); margin: 18px 0 10px; color: #f3f4f6; }
+.sub { color: #b9c2cc; margin: 0 0 28px; max-width: 520px; }
+.ctas { display: flex; flex-wrap: wrap; gap: 12px; }
+.badge-card { background: var(--steel); border: 1px solid #3b4652; border-radius: 16px; padding: 26px; }
+.badge-card .ase { display: flex; gap: 14px; align-items: center; padding-bottom: 18px; border-bottom: 1px solid #3b4652; margin-bottom: 18px; }
+.badge-card .ase svg { flex: none; width: 54px; height: 54px; color: var(--orange); }
+.badge-card .ase b { display: block; font: 700 1.2rem var(--head); }
+.badge-card .ase span { color: #b9c2cc; font-size: 15px; }
+.hours { display: grid; gap: 6px; margin: 0; }
+.hours div { display: flex; justify-content: space-between; gap: 12px; font-size: 16px; }
+.hours dt { color: #b9c2cc; }
+.hours dd { margin: 0; font-weight: 600; white-space: nowrap; }
+.addr { margin: 16px 0 0; color: #dfe4ea; font-size: 15.5px; }
+
+/* stripe */
+.stripe { height: 12px; background: repeating-linear-gradient(-45deg, var(--orange) 0 18px, var(--ink) 18px 36px); }
+
+/* services */
+section { padding: 70px 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 18px; }
+.svc { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 24px; border-top: 5px solid var(--orange); }
+.svc svg { width: 36px; height: 36px; color: var(--steel-2); }
+.svc h3 { font-size: 1.25rem; text-transform: uppercase; letter-spacing: .02em; margin: 12px 0 8px; }
+.svc ul { margin: 0; padding-left: 1.1em; color: var(--muted); font-size: 15.5px; }
+.svc li { margin: 3px 0; }
+
+/* off road */
+.offroad { background: var(--steel); color: #fff; }
+.offroad .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; align-items: center; }
+.offroad p { color: #cfd6de; }
+.trucks { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.trucks li { border: 1px solid #4a5663; border-radius: 999px; padding: 8px 16px; font: 600 15px var(--head); letter-spacing: .04em; }
+.trucks li.hl { background: var(--orange); color: #111; border-color: var(--orange); }
+.mountain { width: 100%; height: auto; color: #3b4652; }
+
+/* why */
+.why { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 22px; }
+.why > div { display: flex; gap: 14px; align-items: flex-start; }
+.why svg { flex: none; width: 34px; height: 34px; color: var(--orange-deep); }
+.why h3 { font-size: 1.1rem; text-transform: uppercase; margin-bottom: 4px; }
+.why p { margin: 0; color: var(--muted); font-size: 15.5px; }
+.quote { margin: 46px auto 0; max-width: 760px; text-align: center; font: 600 clamp(1.2rem, 3.4vw, 1.6rem)/1.4 var(--head); color: var(--steel); }
+.quote::before, .quote::after { content: "\201C"; color: var(--orange); }
+.quote::after { content: "\201D"; }
+
+/* visit */
+.visit { background: var(--paper); border-top: 1px solid var(--line); }
+.visit .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 30px; align-items: start; }
+.panel { background: var(--sand); border-radius: 14px; padding: 26px; }
+.panel h3 { font-size: 1.3rem; text-transform: uppercase; margin-bottom: 10px; }
+.big { font: 800 clamp(1.6rem, 5vw, 2.2rem) var(--head); color: var(--ink); text-decoration: none; display: inline-block; margin: 4px 0 14px; }
+.stack { display: flex; flex-wrap: wrap; gap: 10px; }
+
+footer { background: var(--ink); color: #aeb8c2; padding: 36px 0; text-align: center; font-size: 15px; }
+footer b { color: #fff; font-family: var(--head); letter-spacing: .04em; }
+footer p { margin: 6px 0; }
+footer .demo { margin-top: 18px; padding-top: 16px; border-top: 1px solid #2c343d; color: #8c97a2; font-size: 14px; }
+
+@media (max-width: 800px) {
+  .hero .wrap, .offroad .wrap, .visit .wrap { grid-template-columns: 1fr; }
+  .btn { width: 100%; }
+  section { padding: 52px 0; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Houston auto repair · Pinemont Dr</p>
+      <h1 class="brand">Duggy's <span>Garage</span></h1>
+      <p class="tag">Your Ride. Your Adventure. Our Purpose.</p>
+      <p class="sub">ASE Master Certified technicians for everything from oil changes to engines, transmissions and off-road builds. We don't just fix cars, we bring them back better than ever.</p>
+      <div class="ctas">
+        <a class="btn go" href="tel:+12818435243"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Call (281) 843-5243</a>
+        <a class="btn ghost" href="mailto:info@duggysgarage.com?subject=Appointment%20request">Request an appointment</a>
+      </div>
+    </div>
+    <aside class="badge-card" aria-label="Certification and hours">
+      <div class="ase">
+        <svg viewBox="0 0 54 54" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"><path d="M27 4l19 7v14c0 12-8 21-19 25C16 46 8 37 8 25V11z"/><path d="M18 27l6 6 12-13" stroke-linecap="round"/></svg>
+        <div><b>ASE Master Certified</b><span>Skilled technicians on every job</span></div>
+      </div>
+      <dl class="hours">
+        <div><dt>Monday – Thursday</dt><dd>8:00 AM – 6:00 PM</dd></div>
+        <div><dt>Friday</dt><dd>9:00 AM – 6:00 PM</dd></div>
+      </dl>
+      <p class="addr">4327 Pinemont Dr, Houston, TX 77018</p>
+    </aside>
+  </div>
+</header>
+<div class="stripe" aria-hidden="true"></div>
+
+<section id="services">
+  <div class="wrap">
+    <p class="kicker">What we fix</p>
+    <h2>Full-service repair, one shop</h2>
+    <div class="grid">
+      <div class="svc"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 30h12M18 6v6M10 12h16l-2 18H12z"/><path d="M14 18h8"/></svg><h3>Maintenance &amp; tune-ups</h3><ul><li>Oil changes and filter replacements</li><li>Tune-ups and spark plugs</li><li>Transmission fluid change</li><li>Battery, belt and hose replacement</li><li>Pre-purchase vehicle inspection</li></ul></div>
+      <div class="svc"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="18" cy="18" r="13"/><circle cx="18" cy="18" r="5"/><path d="M18 5v5M18 26v5M5 18h5M26 18h5"/></svg><h3>Brakes, tires &amp; suspension</h3><ul><li>Brake repairs and replacements</li><li>Suspension and steering</li><li>Wheel alignment</li><li>Tire repair, replacement and rotation</li><li>Wheel bearing replacement</li></ul></div>
+      <div class="svc"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M6 14h4l3-4h10v4h4v4h3v8h-3v2H13l-3-4H6z"/></svg><h3>Engine repair</h3><ul><li>Engine repairs and replacements</li><li>Timing belt replacement</li><li>Fuel injector cleaning</li><li>Computer diagnostics</li></ul></div>
+      <div class="svc"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="18" r="6"/><circle cx="25" cy="18" r="6"/><path d="M11 12V6M25 24v6"/></svg><h3>Transmission &amp; drivetrain</h3><ul><li>Transmission repairs and replacements</li><li>Drivetrain services</li><li>Clutch repair and service</li></ul></div>
+      <div class="svc"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 4v28M6 11l24 14M6 25l24-14"/><path d="M14 6l4 3 4-3M14 30l4-3 4 3"/></svg><h3>Heating, cooling &amp; exhaust</h3><ul><li>A/C and heating repair</li><li>Exhaust work</li></ul></div>
+      <div class="svc"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M20 4L8 20h9l-2 12 13-17h-9z"/></svg><h3>Electrical &amp; lighting</h3><ul><li>Electrical diagnostics</li><li>Alternator repair</li><li>Headlight services</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="offroad">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Built for the trail</p>
+      <h2>Off-road modifications</h2>
+      <p>From daily drivers to trail rigs, we work on the trucks and SUVs Houston actually drives, and we treat your ride like it's part of the family.</p>
+      <ul class="trucks">
+        <li class="hl">Land Cruiser</li><li class="hl">4Runner</li><li class="hl">Tacoma</li><li>Tundra</li><li>Lexus GX &amp; LX</li><li>Silverado</li><li>F-150</li><li>Ford</li><li>Honda</li><li>Tesla</li>
+      </ul>
+    </div>
+    <svg class="mountain" viewBox="0 0 480 220" fill="none" aria-hidden="true">
+      <path d="M0 200 L110 80 L170 140 L250 40 L340 150 L400 100 L480 170 L480 220 L0 220Z" fill="currentColor"/>
+      <path d="M250 40 L272 66 L258 62 L246 74 L236 58Z" fill="#f4efe6" opacity=".7"/>
+      <g transform="translate(150 150)"><rect x="10" y="10" width="150" height="34" rx="8" fill="#f07a24"/><path d="M40 10 L58 -14 H118 L136 10Z" fill="#f07a24"/><path d="M64 -8 H90 V8 H52Z M96 -8 H114 L126 8 H96Z" fill="#232a32"/><circle cx="46" cy="46" r="15" fill="#15191e"/><circle cx="46" cy="46" r="6" fill="#5f6a75"/><circle cx="128" cy="46" r="15" fill="#15191e"/><circle cx="128" cy="46" r="6" fill="#5f6a75"/></g>
+    </svg>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="kicker">Why Duggy's</p>
+    <h2>Honest work. Real skill.</h2>
+    <div class="why">
+      <div><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M17 3l13 5v9c0 8-6 13-13 15C10 30 4 25 4 17V8z"/></svg><div><h3>ASE Master Certified</h3><p>Skilled technicians who know engines, transmissions and electrical systems.</p></div></div>
+      <div><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="17" cy="17" r="13"/><path d="M11 17l4 4 8-9"/></svg><div><h3>Honest work</h3><p>Straight answers about what your vehicle needs, and what it doesn't.</p></div></div>
+      <div><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M5 30V14l12-9 12 9v16z"/><path d="M13 30v-9h8v9"/></svg><div><h3>Like family</h3><p>We treat your ride like it's part of the family, daily driver or trail truck.</p></div></div>
+    </div>
+    <p class="quote">We don't just fix cars, we bring them back better than ever.</p>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="panel">
+      <h3>Call the shop</h3>
+      <a class="big" href="tel:+12818435243">(281) 843-5243</a>
+      <div class="stack">
+        <a class="btn go" href="tel:+12818435243">Call now</a>
+        <a class="btn dark" href="mailto:info@duggysgarage.com?subject=Appointment%20request">Email for an appointment</a>
+      </div>
+    </div>
+    <div class="panel">
+      <h3>Find us</h3>
+      <p style="margin:0 0 6px;font-size:1.1rem"><b>4327 Pinemont Dr</b><br>Houston, TX 77018</p>
+      <p style="margin:0 0 16px;color:var(--muted)">Mon – Thu 8:00 AM – 6:00 PM · Fri 9:00 AM – 6:00 PM</p>
+      <a class="btn dark" href="https://www.google.com/maps/search/?api=1&amp;query=4327+Pinemont+Dr+Houston+TX+77018">Get directions</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><b>DUGGY'S GARAGE</b> · 4327 Pinemont Dr, Houston, TX 77018 · <a href="tel:+12818435243" style="color:#fff">(281) 843-5243</a></p>
+    <p><a href="https://www.instagram.com/duggysgarage/" style="color:#aeb8c2">Instagram</a> · <a href="https://www.facebook.com/duggysgarage" style="color:#aeb8c2">Facebook</a> · <a href="https://www.youtube.com/@duggysgarage1617" style="color:#aeb8c2">YouTube</a></p>
+    <p class="demo">Demo concept. Not the live website of Duggy's Garage.</p>
+  </div>
+</footer>
+</body>
+</html>
