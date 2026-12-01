@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All in the Family Plumbing · Family &amp; Veteran Owned · Northwest Houston</title>
+<meta name="description" content="All in the Family Plumbing: family and veteran owned, 24/7 emergency plumbing, free estimates and no trip fees across Northwest Houston, Cypress, Spring and Tomball.">
+<style>
+:root {
+  --navy: #13315c; --navy-deep: #0c2242; --red: #c62f37; --red-deep: #9d1f27; --sky: #eaf1fa;
+  --paper: #fff; --cream: #f8f6f1; --ink: #14202e; --muted: #56636f; --line: #dde3ea;
+  --head: Georgia, "Palatino Linotype", "Book Antiqua", serif;
+  --body: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--cream); color: var(--ink); font: 17px/1.6 var(--body); }
+a { color: var(--navy); }
+:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+.wrap { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+h1, h2, h3 { font-family: var(--head); line-height: 1.15; margin: 0; color: var(--navy); }
+h2 { font-size: clamp(1.8rem, 5vw, 2.5rem); margin-bottom: .45em; }
+.eyebrow { font: 700 13px/1 var(--body); letter-spacing: .18em; text-transform: uppercase; color: var(--red); margin: 0 0 10px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 0 24px; border-radius: 10px; font: 700 16px/1 var(--body); text-decoration: none; border: 2px solid transparent; }
+.btn svg { width: 20px; height: 20px; }
+.btn.red { background: var(--red); color: #fff; box-shadow: 0 4px 0 var(--red-deep); }
+.btn.white { background: #fff; color: var(--navy); }
+.btn.line { border-color: var(--navy); color: var(--navy); background: #fff; }
+
+/* emergency bar */
+.alert { background: var(--red); color: #fff; text-align: center; font-weight: 600; }
+.alert .wrap { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 14px; padding: 10px 20px; }
+.alert a { color: #fff; font-weight: 800; }
+
+/* hero */
+.hero { background: linear-gradient(160deg, var(--navy) 0%, var(--navy-deep) 100%); color: #fff; position: relative; overflow: hidden; }
+.hero::after { content: ""; position: absolute; right: -80px; bottom: -120px; width: 420px; height: 420px; border-radius: 50%; border: 40px solid rgba(255,255,255,.05); }
+.hero .wrap { position: relative; padding: 60px 20px 66px; display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 36px; align-items: center; }
+.hero h1 { color: #fff; font-size: clamp(2.4rem, 7vw, 3.8rem); }
+.motto { font: italic 400 clamp(1.15rem, 3.2vw, 1.45rem)/1.45 var(--head); color: #dbe6f5; margin: 16px 0 24px; }
+.motto b { color: #fff; font-style: normal; }
+.ctas { display: flex; flex-wrap: wrap; gap: 12px; }
+.ribbon { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 0; padding: 0; list-style: none; }
+.ribbon li { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.25); border-radius: 999px; padding: 6px 14px; font-size: 14.5px; font-weight: 600; }
+.promise { background: #fff; color: var(--ink); border-radius: 18px; padding: 26px; box-shadow: 0 20px 40px rgba(0,0,0,.25); }
+.promise h3 { font-size: 1.35rem; margin-bottom: 12px; }
+.promise ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.promise li { display: flex; gap: 12px; align-items: flex-start; font-weight: 600; }
+.promise li svg { flex: none; width: 24px; height: 24px; color: var(--red); margin-top: 1px; }
+.promise small { display: block; font-weight: 400; color: var(--muted); }
+
+/* services */
+section { padding: 68px 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 18px; }
+.card { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
+.card .ico { width: 52px; height: 52px; border-radius: 12px; background: var(--sky); display: grid; place-items: center; margin-bottom: 12px; }
+.card .ico svg { width: 28px; height: 28px; color: var(--navy); }
+.card h3 { font-size: 1.25rem; margin-bottom: 8px; }
+.card ul { margin: 0; padding-left: 1.1em; color: var(--muted); font-size: 15.5px; }
+.card li { margin: 3px 0; }
+
+/* family */
+.family { background: var(--paper); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.family .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 40px; align-items: center; }
+.team { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.person { background: var(--cream); border-radius: 14px; padding: 18px; text-align: center; }
+.person .avatar { width: 64px; height: 64px; border-radius: 50%; margin: 0 auto 10px; background: var(--navy); color: #fff; display: grid; place-items: center; font: 700 1.5rem var(--head); }
+.person:nth-child(2) .avatar { background: var(--red); }
+.person:nth-child(3) .avatar { background: #3b6aa8; }
+.person:nth-child(4) .avatar { background: #8a2a31; }
+.person b { display: block; font-family: var(--head); font-size: 1.1rem; color: var(--navy); }
+.person span { font-size: 14.5px; color: var(--muted); }
+.lic { margin-top: 18px; font-size: 15px; color: var(--muted); }
+
+/* trust */
+.trust { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 16px; }
+.badge { background: var(--navy); color: #fff; border-radius: 16px; padding: 22px; text-align: center; }
+.badge b { display: block; font: 700 2.2rem/1.1 var(--head); color: #fff; }
+.badge span { color: #cfdcef; font-size: 15px; }
+.badge.red { background: var(--red); }
+.badge.red span { color: #ffe1e3; }
+
+/* areas */
+.areas { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.areas li { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 8px 16px; font-weight: 600; color: var(--navy); font-size: 15px; }
+
+/* contact */
+.contact { background: var(--navy-deep); color: #fff; }
+.contact h2 { color: #fff; }
+.contact .wrap { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 30px; align-items: center; }
+.contact p { color: #cfdcef; }
+.phone { font: 700 clamp(2rem, 7vw, 3rem)/1.1 var(--head); color: #fff; text-decoration: none; display: inline-block; margin: 6px 0 14px; }
+.addr { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.18); border-radius: 16px; padding: 24px; }
+.addr b { color: #fff; }
+
+footer { background: #091a33; color: #9fb2cc; padding: 30px 0; text-align: center; font-size: 15px; }
+footer p { margin: 6px 0; }
+footer .demo { margin-top: 16px; padding-top: 14px; border-top: 1px solid #1d3355; font-size: 14px; color: #7f95b3; }
+
+@media (max-width: 820px) {
+  .hero .wrap, .family .wrap, .contact .wrap { grid-template-columns: 1fr; }
+  .btn { width: 100%; }
+  section { padding: 50px 0; }
+}
+</style>
+</head>
+<body>
+
+<div class="alert"><div class="wrap"><span>24/7 emergency plumbing service</span><span>Call <a href="tel:+18322857061">(832) 285-7061</a></span></div></div>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow" style="color:#ffb3b8">Family &amp; veteran owned · Northwest Houston</p>
+      <h1>All in the Family Plumbing</h1>
+      <p class="motto">We treat <b>you</b> like family, and your family's plumbing is <b>our family's business</b>.</p>
+      <div class="ctas">
+        <a class="btn red" href="tel:+18322857061"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Call (832) 285-7061</a>
+        <a class="btn white" href="mailto:service@allinthefamilyplumbing.com?subject=Free%20estimate%20request">Get a free estimate</a>
+      </div>
+      <ul class="ribbon"><li>Over 48 years of experience</li><li>Residential, commercial &amp; multi-family</li></ul>
+    </div>
+    <div class="promise">
+      <h3>Our promise to your family</h3>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg><span>Free estimates<small>On any and all repairs, services and installations</small></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg><span>No trip or service fees<small>Upfront pricing with no hidden fees</small></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg><span>24/7 emergency service<small>Day or night, a plumber answers</small></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg><span>100% satisfaction guarantee<small>On customer service, every job</small></span></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<section id="services">
+  <div class="wrap">
+    <p class="eyebrow">Services</p>
+    <h2>Every part of your plumbing</h2>
+    <div class="grid">
+      <div class="card"><div class="ico"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="7" y="3" width="14" height="22" rx="4"/><path d="M14 8c-2 3-3 4-3 6a3 3 0 0 0 6 0c0-2-1-3-3-6z"/></svg></div><h3>Water heaters</h3><ul><li>Repair, replacement and installation</li><li>Gas and electric</li><li>Tankless water heaters</li></ul></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 9h10v10h12"/><path d="M3 5v8M25 15v8"/></svg></div><h3>Re-piping &amp; gas</h3><ul><li>Whole-house re-piping</li><li>Gas leak detection and repair</li></ul></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="14" cy="14" r="10"/><path d="M14 4v6M14 18v6M8 14h12"/></svg></div><h3>Drains, toilets &amp; fixtures</h3><ul><li>Drain cleaning</li><li>Toilets and faucets</li><li>Garbage disposals</li><li>A/C line blockages</li></ul></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M14 3c5 6 8 10 8 14a8 8 0 0 1-16 0c0-4 3-8 8-14z"/><path d="M10 18a4 4 0 0 0 4 4" stroke-linecap="round"/></svg></div><h3>Water quality</h3><ul><li>Water filtration systems</li><li>Water softeners</li></ul></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M4 24V12l10-8 10 8v12z"/><path d="M11 24v-7h6v7"/></svg></div><h3>Kitchen &amp; bath remodels</h3><ul><li>Bathroom remodels</li><li>Kitchen remodels</li></ul></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="18" height="21" rx="2"/><path d="M10 11l2 2 5-5M10 19h8"/></svg></div><h3>Inspections &amp; plans</h3><ul><li>Plumbing inspections</li><li>Monthly, quarterly or annual maintenance and inspection plans</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="family">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Meet the family</p>
+      <h2>Family and veteran owned and operated</h2>
+      <p>A full-service plumbing company for residential, commercial and multi-family housing, with over 48 years of experience. When you call, you get the Phillippe family.</p>
+      <p class="lic">Texas Responsible Master Plumber License (RMPL) #21138</p>
+    </div>
+    <div class="team">
+      <div class="person"><div class="avatar" aria-hidden="true">M</div><b>Mark Phillippe</b><span>Responsible Master Plumber</span></div>
+      <div class="person"><div class="avatar" aria-hidden="true">J</div><b>Jake Phillippe</b><span>Tradesman Plumber</span></div>
+      <div class="person"><div class="avatar" aria-hidden="true">D</div><b>Donna Phillippe</b><span>Operations Manager &amp; Project Coordinator</span></div>
+      <div class="person"><div class="avatar" aria-hidden="true">A</div><b>Angel Phillippe</b><span>Customer Service</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Trusted by neighbors</p>
+    <h2>Recognized by the people we serve</h2>
+    <div class="trust">
+      <div class="badge red"><b>7 years</b><span>Nextdoor Neighborhood Favorite</span></div>
+      <div class="badge"><b>“A”</b><span>Angie's List rating</span></div>
+      <div class="badge"><b>48+</b><span>Years of plumbing experience</span></div>
+    </div>
+    <h3 style="margin:44px 0 14px;font-size:1.4rem">Areas we serve</h3>
+    <ul class="areas"><li>Houston</li><li>Northwest Houston</li><li>North Houston</li><li>Cypress</li><li>Jersey Village</li><li>Spring</li><li>Tomball</li><li>The Woodlands</li><li>Magnolia</li><li>Pinehurst</li><li>Conroe</li><li>Montgomery</li><li>Katy</li></ul>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow" style="color:#ffb3b8">Get in touch</p>
+      <h2>Plumbing problem? Call the family.</h2>
+      <a class="phone" href="tel:+18322857061">(832) 285-7061</a>
+      <p>24-hour emergency plumbing service. Free estimates, and we will never charge trip or service fees.</p>
+      <div class="ctas">
+        <a class="btn red" href="tel:+18322857061">Call now</a>
+        <a class="btn white" href="mailto:service@allinthefamilyplumbing.com?subject=Free%20estimate%20request">Email for a free estimate</a>
+      </div>
+    </div>
+    <div class="addr">
+      <p style="margin:0 0 8px"><b>All in the Family Plumbing, LLC</b></p>
+      <p style="margin:0 0 8px">12218 Jones Road, Suite D #119<br>Houston, Texas 77070</p>
+      <p style="margin:0"><a href="mailto:service@allinthefamilyplumbing.com" style="color:#fff">service@allinthefamilyplumbing.com</a></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>All in the Family Plumbing, LLC · Texas RMPL #21138 · <a href="https://www.facebook.com/allinthefamilyplumbinghouston/" style="color:#cfdcef">Facebook</a></p>
+    <p class="demo">Demo concept. Not the live website of All in the Family Plumbing, LLC.</p>
+  </div>
+</footer>
+</body>
+</html>
