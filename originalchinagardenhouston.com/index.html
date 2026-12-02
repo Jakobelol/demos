@@ -71,20 +71,34 @@
   /* menu */
   .menu{background:var(--jade-deep);color:var(--cream);padding:56px 0 64px}
   .menu h2{color:var(--gold-soft)}
-  .menu .lede{color:#d9e6dd;margin:0 0 30px;max-width:56ch}
+  .menu .lede{color:#d9e6dd;margin:0 0 26px;max-width:56ch}
   .specials{display:grid;gap:16px;margin-bottom:40px}
   .dish{background:var(--paper);color:var(--ink);border-radius:14px;padding:20px 20px 18px;border-top:6px solid var(--lacquer);position:relative}
-  .dish h3{margin:0 0 6px;font-size:1.2rem;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+  .dish h4{margin:0 0 6px;font-size:1.2rem;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
   .price{font:700 1rem/1 "Segoe UI",system-ui,sans-serif;color:var(--lacquer);white-space:nowrap}
   .dish p{margin:0;color:var(--muted);font-size:.98rem}
   .hot{display:inline-block;font:700 11px/1 "Segoe UI",system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:var(--lacquer);color:#fff;padding:4px 7px;border-radius:4px;margin-left:6px;vertical-align:middle}
-  .cols{display:grid;gap:30px}
-  .list h3{font:700 14px/1 "Segoe UI",system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 14px;padding-bottom:10px;border-bottom:1px solid rgba(242,213,149,.35)}
+  .cols{display:grid;gap:0 36px}
+  .list h4{font:700 14px/1 "Segoe UI",system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 14px;padding-bottom:10px;border-bottom:1px solid rgba(242,213,149,.35)}
   .list ul{list-style:none;margin:0;padding:0}
   .list li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px dotted rgba(242,213,149,.25)}
-  .list li span:last-child{font:700 .95rem/1.6 "Segoe UI",system-ui,sans-serif;color:var(--gold-soft);white-space:nowrap}
+  .list li>span:last-child{font:700 .95rem/1.6 "Segoe UI",system-ui,sans-serif;color:var(--gold-soft);white-space:nowrap}
   .list small{display:block;color:#b9cdbf;font-size:.88rem;line-height:1.4}
-  .note{margin-top:30px;font:500 15px/1.5 "Segoe UI",system-ui,sans-serif;color:#cfe0d4}
+  .list li i{font:700 .8rem/1 "Segoe UI",system-ui,sans-serif;color:var(--gold);font-style:normal;margin-right:4px}
+  .list{margin-bottom:34px}
+  .list li>span:first-child{min-width:0}
+  .sub{font-size:1.5rem;color:var(--gold-soft);margin:6px 0 18px}
+  details.m{border:1px solid rgba(242,213,149,.4);border-radius:16px;margin-bottom:14px;background:rgba(255,255,255,.04)}
+  details.m[open]{background:rgba(0,0,0,.16)}
+  details.m summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 20px;min-height:64px;border-radius:16px}
+  details.m summary::-webkit-details-marker{display:none}
+  details.m summary::after{content:"+";flex:none;width:38px;height:38px;border-radius:50%;border:2px solid var(--gold-soft);color:var(--gold-soft);font:700 1.5rem/34px "Segoe UI",system-ui,sans-serif;text-align:center}
+  details.m[open] summary::after{content:"\2013";background:var(--gold);border-color:var(--gold);color:#2a1606}
+  details.m summary:focus-visible{outline:3px solid var(--gold-soft);outline-offset:3px}
+  details.m summary b{display:block;font-size:1.45rem;line-height:1.2;color:var(--gold-soft)}
+  details.m summary small{display:block;font:500 .95rem/1.4 "Segoe UI",system-ui,sans-serif;color:#d9e6dd;margin-top:3px}
+  .panel{padding:8px 20px 6px}
+  .note{margin-top:14px;font:500 15px/1.5 "Segoe UI",system-ui,sans-serif;color:#cfe0d4}
 
   /* visit */
   .visit{padding:56px 0}
@@ -109,13 +123,15 @@
     .story .wrap{grid-template-columns:1.5fr 1fr}
     .specials{grid-template-columns:1fr 1fr}
     .cols{grid-template-columns:1fr 1fr}
+    .long{columns:2;column-gap:36px}
+    .long li{break-inside:avoid}
     .visit .wrap{grid-template-columns:1fr 1fr}
   }
   @media (min-width:1000px){.specials{grid-template-columns:repeat(3,1fr)}}
 </style>
 </head>
 <body>
-<a class="sr" href="#menu">Skip to the menu</a>
+<a class="sr" href="#menu">Skip to the menus</a>
 <div class="bar"><div class="wrap">
   <span>1602 Leeland St. · Downtown Houston</span>
   <a href="tel:+17136520745">Call 713-652-0745</a>
@@ -135,7 +151,7 @@
       <a class="btn btn-gold" href="tel:+17136520745">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z"/></svg>
         Call to order: 713-652-0745</a>
-      <a class="btn btn-ghost" href="#menu">See the menu</a>
+      <a class="btn btn-ghost" href="#menu">See the menus</a>
     </div>
   </div>
 </header>
@@ -178,51 +194,271 @@
 
 <section class="menu" id="menu">
   <div class="wrap">
-    <h2>China Garden's special gourmet dishes</h2>
-    <p class="lede">The house specialties, plus a few favourites from the dinner menu. Prices as published on the current menu.</p>
+    <h2>Three menus, one kitchen</h2>
+    <p class="lede">Lunch, dinner, and a shorter menu for game and event nights. Prices as published on each menu. Tap a menu to open it.</p>
 
-    <div class="specials">
-      <article class="dish"><h3>Hunan Shrimp <span class="price">$26.99</span></h3>
-        <p>Spicy and tangy, stir-fried in garlic, red chili peppers and red wine. Also prepared with chicken.</p></article>
-      <article class="dish"><h3>Shrimp Bird's Nest <span class="price">$28.99</span></h3>
-        <p>A crunchy potato basket filled with sautéed shrimp and diced fresh vegetables, with a hint of hot peppers.</p></article>
-      <article class="dish"><h3>China Garden's Hunan Beef <span class="price">$25.99</span></h3>
-        <p>Beef stir-fried in a garlic and orange sauce, zesty but mild.</p></article>
-      <article class="dish"><h3>Sha-Sha Shrimp <span class="price">$26.99</span></h3>
-        <p>Garlic, white wine and specially marinated shrimp, served over a bed of broccoli.</p></article>
-      <article class="dish"><h3>Three Delights <span class="price">$27.99</span></h3>
-        <p>Shrimp, chicken and scallops stir-fried with vegetables, garlic, scallions and white wine.</p></article>
-      <article class="dish"><h3>Spicy Cabbage Chicken <span class="price">$21.50</span></h3>
-        <p>Tender chicken with cabbage, mushrooms, Szechuan peppers and plum sauce.</p></article>
-    </div>
-
-    <div class="cols">
+    <details class="m" name="menus">
+      <summary><span><b>Lunch menu</b><small>Lunch specials, served until 3:00 pm</small></span></summary>
+      <div class="panel">
       <div class="list">
-        <h3>Dinner plates</h3>
-        <ul>
-          <li><span>Lemon Chicken<small>Lightly battered grilled chicken, lemon glaze</small></span><span>20.99</span></li>
-          <li><span>Mongolian Beef <span class="hot">Hot</span><small>Onions &amp; carrots in a sweet peppery sauce</small></span><span>21.99</span></li>
-          <li><span>Kung Pao Chicken <span class="hot">Hot</span><small>Diced vegetables in a spicy garlic sauce</small></span><span>19.99</span></li>
-          <li><span>Beef &amp; Broccoli<small>In a dark brown sauce</small></span><span>21.99</span></li>
-          <li><span>Fried Catfish Fingers<small>Fresh farm-raised catfish in cornmeal</small></span><span>17.99</span></li>
-          <li><span>Sweet &amp; Sour Shrimp</span><span>20.99</span></li>
+        <h4>Lunch specials</h4>
+        <ul class="long">
+          <li><span><i>1</i> Fresh Shrimp Chop Suey<small>Stir-fried with celery, bok choy, bean sprouts &amp; onions</small></span><span>13.99</span></li>
+          <li><span><i>2</i> Roast Pork Egg Foo Yung<small>Fresh vegetable egg patties over a brown onion gravy, topped with roast pork</small></span><span>13.99</span></li>
+          <li><span><i>3</i> Sweet &amp; Sour Pork<small>Fried pork glazed with sweet and sour sauce</small></span><span>13.99</span></li>
+          <li><span><i>4</i> Shrimp Fried Rice<small>Served with an egg roll and sweet &amp; sour pork</small></span><span>13.99</span></li>
+          <li><span><i>5</i> Chicken Chow Mein<small>Stir-fried with celery, bean sprouts &amp; onions over a bed of crispy noodles</small></span><span>13.99</span></li>
+          <li><span><i>6</i> Green Pepper Steak<small>Stir-fried with fresh green peppers and onion in a black bean sauce</small></span><span>15.99</span></li>
+          <li><span><i>7</i> Chicken &amp; Mushrooms<small>Stir-fried with broccoli, baby corn, carrots &amp; peas. Also served with sweet &amp; sour pork</small></span><span>14.99</span></li>
+          <li><span><i>8A</i> Fried Hot Chicken <span class="hot">Spicy</span><small>Fried strips of chicken, topped with broccoli with a spicy brown sauce</small></span><span>14.99</span></li>
+          <li><span><i>8B</i> Fried Hot Shrimp <span class="hot">Spicy</span><small>Fried shrimp, topped with broccoli with a spicy brown sauce</small></span><span>15.99</span></li>
+          <li><span><i>9</i> Roast Pork with Vegetables<small>Sliced roast pork stir-fried with mixed vegetables</small></span><span>13.99</span></li>
+          <li><span><i>10</i> Yung Chow Lo Mein<small>Noodles stir-fried with chicken, pork &amp; veggies. Served with an egg roll and sweet &amp; sour pork</small></span><span>14.99</span></li>
+          <li><span><i>11</i> Sweet &amp; Sour Drumsticks<small>Fried drummette wings with sweet &amp; sour sauce</small></span><span>13.99</span></li>
+          <li><span><i>12</i> Mixed Vegetable Plate<small>Stir-fried vegetables served with a vegetable egg patty &amp; steamed rice</small></span><span>13.99</span></li>
+          <li><span><i>13</i> Mongolian Beef <span class="hot">Spicy</span><small>Marinated beef with a blend of spices, stir-fried with onions and carrots</small></span><span>17.99</span></li>
+          <li><span><i>14</i> Half Dozen Fried Shrimp<small>Half dozen fried shrimp, Chinese style</small></span><span>15.99</span></li>
+          <li><span><i>15</i> Hunan Chicken <span class="hot">Spicy</span><small>Chicken stir-fried with cabbage in a spicy sweet sauce</small></span><span>14.99</span></li>
+          <li><span><i>16</i> Lemon Chicken<small>Grilled chicken lightly battered, with a lemon glaze</small></span><span>16.99</span></li>
+          <li><span><i>17</i> Kung Po Chicken <span class="hot">Spicy</span><small>Stir-fried with diced vegetables, chicken in a spicy sauce</small></span><span>14.99</span></li>
+          <li><span><i>18</i> Fried Catfish Fingers<small>Fresh catfish fingers deep fried with cornmeal</small></span><span>14.99</span></li>
+          <li><span><i>19</i> Jumbo Shrimp / Sweet &amp; Sour Chicken<small>Three jumbo fried shrimp and sweet &amp; sour chicken</small></span><span>16.99</span></li>
+          <li><span><i>20</i> Beef &amp; Broccoli<small>Beef stir-fried with broccoli in garlic sauce</small></span><span>16.99</span></li>
+          <li><span><i>21</i> Moo Goo Gai Pan<small>Chicken stir-fried with mixed vegetables</small></span><span>14.99</span></li>
+          <li><span><i>22</i> Sweet &amp; Sour Chicken<small>Sweet &amp; sour sauce over battered chicken</small></span><span>14.99</span></li>
+          <li><span><i>23</i> Sweet &amp; Sour Shrimp<small>Sweet &amp; sour sauce over battered shrimp</small></span><span>15.99</span></li>
+          <li><span><i>24</i> Spicy Tofu with Vegetables <span class="hot">Spicy</span><small>Fresh vegetables stir-fried with tofu in a spicy garlic sauce</small></span><span>14.99</span></li>
+          <li><span><i>25</i> Spicy Veggies with Soft Noodles <span class="hot">Spicy</span><small>Fresh vegetables stir-fried with soft noodles in a spicy sauce</small></span><span>14.99</span></li>
+          <li><span><i>26</i> Spicy Shrimp <span class="hot">Spicy</span><small>Battered shrimp in a sweet, spicy garlic sauce (General Tso's Shrimp)</small></span><span>16.99</span></li>
+          <li><span><i>26C</i> Spicy Chicken <span class="hot">Spicy</span><small>Battered chicken in a sweet, spicy garlic sauce (General Tso's Chicken)</small></span><span>15.99</span></li>
         </ul>
-        <p class="note">Dinner plates come with an egg roll and fried or steamed rice.</p>
+        <p class="note">Plates are served with an egg roll and fried rice, except numbers 10, 12, 24 and 25. Shrimp fried rice substitution $3.50. 15% gratuity for parties of 8 or more.</p>
+      </div>
+      <div class="cols">
+      <div class="list">
+        <h4>Soups</h4>
+        <ul>
+          <li><span>Egg Drop, Hot &amp; Sour, Wonton or Vegetable, cup<small>Take-out 6.99</small></span><span>5.00</span></li>
+          <li><span>Egg Drop, Hot &amp; Sour, Wonton or Vegetable, bowl<small>Take-out 11.99</small></span><span>9.99</span></li>
+        </ul>
       </div>
       <div class="list">
-        <h3>Appetizers &amp; soups</h3>
+        <h4>Side orders</h4>
+        <ul>
+          <li><span>One Egg Roll</span><span>4.50</span></li>
+          <li><span>Barbeque Ribs</span><span>14.99</span></li>
+          <li><span>Cup Fried Rice</span><span>4.50</span></li>
+          <li><span>Cup Shrimp Fried Rice</span><span>6.99</span></li>
+          <li><span>Fried Wonton</span><span>6.99</span></li>
+          <li><span>Shrimp Dumplings</span><span>14.99</span></li>
+          <li><span>Vegetable Dumplings<small>Add 15 minutes</small></span><span>13.99</span></li>
+          <li><span>Pork Dumplings</span><span>13.99</span></li>
+          <li><span>Hushpuppies (8)</span><span>3.00</span></li>
+        </ul>
+      </div>
+      </div>
+      </div>
+    </details>
+
+    <details class="m" name="menus" open>
+      <summary><span><b>Dinner menu</b><small>The full menu, with the house gourmet dishes</small></span></summary>
+      <div class="panel">
+      <h3 class="sub">China Garden's special gourmet dishes</h3>
+      <div class="specials">
+        <article class="dish"><h4>Hunan Shrimp <span class="price">$26.99</span></h4>
+          <p>Spicy and tangy, stir-fried in garlic, red chili peppers and red wine. Also prepared with chicken.</p></article>
+        <article class="dish"><h4>Shrimp Bird's Nest <span class="price">$28.99</span></h4>
+          <p>A crunchy potato basket filled with sautéed shrimp and diced fresh vegetables, stir-fried with a hint of hot peppers. Also prepared with chicken.</p></article>
+        <article class="dish"><h4>China Garden's Hunan Beef <span class="price">$25.99</span></h4>
+          <p>Beef stir-fried in a garlic and orange sauce, zesty but mild.</p></article>
+        <article class="dish"><h4>Sha-Sha Shrimp <span class="price">$26.99</span></h4>
+          <p>Prepared with garlic, white wine and special marinated shrimp, served over a bed of broccoli.</p></article>
+        <article class="dish"><h4>Spicy Cabbage Chicken <span class="price">$21.50</span></h4>
+          <p>Tender chunks of chicken stir-fried with cabbage, mushrooms, Szechuan peppers and plum sauce.</p></article>
+        <article class="dish"><h4>China Garden's Szechuan Shrimp Balls <span class="price">$27.99</span></h4>
+          <p>Ground shrimp made into shrimp balls, sautéed and simmered with spicy green and red peppers. Also prepared with pork balls.</p></article>
+        <article class="dish"><h4>China Garden's Three Delights <span class="price">$27.99</span></h4>
+          <p>Shrimp, chicken and scallops stir-fried with vegetables, garlic, scallions and white wine.</p></article>
+        <article class="dish"><h4>Chicken with Chinese Black Mushrooms <span class="price">$24.99</span></h4>
+          <p>Naturally buttery imported mushrooms, together with chicken and onions.</p></article>
+      </div>
+      <div class="list">
+        <h4>Dinner plates</h4>
+        <ul class="long">
+          <li><span><i>206</i> Green Pepper Steak<small>Beef stir-fried with green peppers &amp; onions in a brown sauce</small></span><span>21.99</span></li>
+          <li><span><i>220</i> Beef &amp; Broccoli<small>Beef stir-fried with broccoli in a dark brown sauce</small></span><span>21.99</span></li>
+          <li><span><i>213</i> Mongolian Beef <span class="hot">Spicy</span><small>Marinated beef, stir-fried with onions &amp; carrots in a sweet peppery sauce</small></span><span>21.99</span></li>
+          <li><span><i>202</i> Hunan Beef <span class="hot">Spicy</span><small>Lightly battered, deep-fried beef, then dipped into a spicy orange sauce</small></span><span>21.99</span></li>
+          <li><span><i>221</i> Chicken &amp; Vegetables<small>Chicken stir-fried with mixed vegetables</small></span><span>19.99</span></li>
+          <li><span><i>216</i> Lemon Chicken<small>Lightly battered grilled chicken, topped with a lemon glaze</small></span><span>20.99</span></li>
+          <li><span><i>217</i> Kung Pao Chicken <span class="hot">Spicy</span><small>Chicken stir-fried with diced vegetables in a spicy garlic sauce</small></span><span>19.99</span></li>
+          <li><span><i>222</i> Sweet &amp; Sour Chicken<small>Fried strips of chicken topped with sweet &amp; sour sauce</small></span><span>19.99</span></li>
+          <li><span><i>208</i> Fried Hot Chicken <span class="hot">Spicy</span><small>Fried strips of chicken topped with a spicy brown onion sauce</small></span><span>19.99</span></li>
+          <li><span><i>205</i> Spicy Chicken<small>Fried strips of chicken topped with a sweet garlic sauce</small></span><span>19.99</span></li>
+          <li><span><i>209</i> Pork &amp; Vegetables<small>Roasted strips of pork stir-fried with vegetables</small></span><span>17.99</span></li>
+          <li><span><i>203</i> Sweet &amp; Sour Pork<small>Fried pork cubes topped with sweet &amp; sour sauce</small></span><span>17.99</span></li>
+          <li><span><i>207</i> Fried Hot Pork <span class="hot">Spicy</span><small>Fried cubes of pork topped with a spicy brown onion sauce</small></span><span>17.99</span></li>
+          <li><span><i>204</i> Shrimp Fried Rice<small>Shrimp stir-fried with onions and peas. Also served with sweet &amp; sour pork</small></span><span>17.99</span></li>
+          <li><span><i>223</i> Sweet &amp; Sour Shrimp<small>Fried shrimp topped with sweet &amp; sour sauce</small></span><span>20.99</span></li>
+          <li><span><i>210</i> Fried Hot Shrimp <span class="hot">Spicy</span><small>Fried shrimp topped with a spicy brown onion sauce</small></span><span>21.99</span></li>
+          <li><span><i>211</i> Spicy Shrimp <span class="hot">Spicy</span><small>Fried shrimp topped with a sweet garlic sauce</small></span><span>20.99</span></li>
+          <li><span><i>218</i> Fried Catfish Fingers<small>Fresh farm-raised catfish, deep-fried in cornmeal</small></span><span>17.99</span></li>
+          <li><span><i>219</i> Hunan Fish <span class="hot">Spicy</span><small>Fresh tilapia grilled and then topped with a spicy sauce. Also served with vegetables</small></span><span>20.99</span></li>
+          <li><span><i>212</i> Mixed Vegetables<small>Stir-fried vegetables in a light garlic sauce</small></span><span>16.99</span></li>
+          <li><span><i>224</i> Spicy Tofu with Vegetables<small>Tofu stir-fried with chili peppers, garlic &amp; vegetables on a bed of rice</small></span><span>16.99</span></li>
+          <li><span><i>225</i> Spicy Vegetables with Soft Noodles <span class="hot">Spicy</span><small>Stir-fried mixed vegetables &amp; noodles in a spicy sauce</small></span><span>16.99</span></li>
+          <li><span><i>201</i> Vegetable Dumplings</span><span>13.99</span></li>
+        </ul>
+        <p class="note">Numbers 202 to 223 are served with an egg roll and fried or steamed rice. Split charge $2.00.</p>
+      </div>
+      <div class="cols">
+      <div class="list">
+        <h4>Appetizers</h4>
         <ul>
           <li><span>Home Made Crispy Egg Rolls (2)</span><span>9.00</span></li>
-          <li><span>Chinese Barbecue Spareribs</span><span>14.99</span></li>
-          <li><span>Shrimp Toast</span><span>16.99</span></li>
+          <li><span>Fried Exotic Shrimp Balls</span><span>16.99</span></li>
+          <li><span>Fried Spiced Chicken Livers</span><span>11.99</span></li>
+          <li><span>Fried Chicken Wings</span><span>11.99</span></li>
+          <li><span>Shrimp Dumplings</span><span>14.99</span></li>
           <li><span>Pork Dumplings</span><span>13.99</span></li>
-          <li><span>Sizzling Rice Soup</span><span>18.99</span></li>
-          <li><span>Hot and Sour Soup</span><span>9.99</span></li>
-          <li><span>Roast Pork Won Ton Soup</span><span>9.99</span></li>
+          <li><span>Vegetable Dumplings</span><span>13.99</span></li>
+          <li><span>Cheese Puffs</span><span>8.99</span></li>
+          <li><span>Chinese Barbecue Spareribs</span><span>14.99</span></li>
+          <li><span>Fried Won Tons</span><span>6.99</span></li>
+          <li><span>Shrimp Toast</span><span>16.99</span></li>
+          <li><span>Fresh Catfish Fingers</span><span>16.99</span></li>
         </ul>
-        <p class="note">Full lunch, dinner and event menus available in the restaurant. 18% gratuity for parties of 6 or more.</p>
       </div>
-    </div>
+      <div class="list">
+        <h4>Soups</h4>
+        <ul>
+          <li><span><i>1</i> Sizzling Rice Soup</span><span>18.99</span></li>
+          <li><span><i>2</i> Chicken Egg Drop Soup</span><span>9.99</span></li>
+          <li><span><i>3</i> Hot and Sour Soup</span><span>9.99</span></li>
+          <li><span><i>4</i> Bean Cake with Spiced Turnip</span><span>9.99</span></li>
+          <li><span><i>5</i> Mixture Soup</span><span>10.99</span></li>
+          <li><span><i>6</i> Chicken and Vegetable Soup</span><span>9.99</span></li>
+          <li><span><i>7</i> Sea Weed Soup with Sliced Pork</span><span>9.99</span></li>
+          <li><span><i>8</i> Chinese Melon Soup</span><span>9.99</span></li>
+          <li><span><i>9</i> Roast Pork Won Ton Soup</span><span>9.99</span></li>
+          <li><span>Cups of numbers 2, 3, 5 and 9</span><span>5.00</span></li>
+        </ul>
+      </div>
+      <div class="list">
+        <h4>Chow meins, fresh home made noodles</h4>
+        <ul>
+          <li><span><i>10</i> Beef Cantonese Chow Mein</span><span>18.99</span></li>
+          <li><span><i>11</i> Chicken Chow Mein</span><span>16.99</span></li>
+          <li><span><i>12</i> Roast Pork Chow Mein</span><span>16.99</span></li>
+          <li><span><i>13</i> Fresh Shrimp Chow Mein</span><span>19.99</span></li>
+          <li><span><i>14</i> Yung Chou Chow Mein</span><span>20.99</span></li>
+          <li><span><i>15</i> Beef Steak with Rice Noodles</span><span>19.99</span></li>
+          <li><span><i>16</i> Yung Chou Wer-Mein</span><span>20.99</span></li>
+        </ul>
+      </div>
+      <div class="list">
+        <h4>Fried rice</h4>
+        <ul>
+          <li><span>Chicken Fried Rice</span><span>13.99</span></li>
+          <li><span>Pork Fried Rice</span><span>13.99</span></li>
+          <li><span>Vegetable Fried Rice</span><span>13.99</span></li>
+          <li><span>Beef Fried Rice</span><span>16.99</span></li>
+          <li><span>Shrimp Fried Rice</span><span>17.99</span></li>
+          <li><span>Crawfish Fried Rice</span><span>17.99</span></li>
+        </ul>
+      </div>
+      </div>
+      <div class="list">
+        <h4>From the entrées</h4>
+        <ul class="long">
+          <li><span><i>29</i> Fresh Shrimp with Lobster-Sauce</span><span>19.99</span></li>
+          <li><span><i>37</i> Beef with Baby Snow Peas</span><span>21.99</span></li>
+          <li><span><i>38</i> Ginger Beef with Oyster Sauce</span><span>21.99</span></li>
+          <li><span><i>49</i> Hot Bean Curd / Pork (Northern Style)</span><span>16.99</span></li>
+          <li><span><i>66</i> Twice Cooked Pork</span><span>17.99</span></li>
+          <li><span><i>68</i> Moo Shu Pork</span><span>17.99</span></li>
+          <li><span><i>69</i> Happy Family<small>Sea and meat delicacies</small></span><span>19.99</span></li>
+          <li><span><i>70</i> Curry Chicken</span><span>17.99</span></li>
+          <li><span><i>73</i> Kung Po Shrimp</span><span>19.99</span></li>
+          <li><span><i>77</i> Seafood Lomein</span><span>25.99</span></li>
+          <li><span><i>85</i> Tangy Orange Peel Chicken</span><span>18.99</span></li>
+          <li><span><i>90</i> Combo Egg Foo Young</span><span>22.99</span></li>
+          <li><span><i>47</i> Roast Duck (Chinese Style)</span><span>Market price</span></li>
+          <li><span><i>31</i> Lobster Tail Cantonese Style</span><span>Market price</span></li>
+          <li><span><i>23</i> Steamed Whole Red Snapper<small>Call 1 day in advance</small></span><span>Market price</span></li>
+        </ul>
+        <p class="note">The full list of entrées is on the dinner menu in the restaurant. 18% gratuity for parties of 6 or more.</p>
+      </div>
+      </div>
+    </details>
+
+    <details class="m" name="menus">
+      <summary><span><b>Special events menu</b><small>A short menu for the pre-game and pre-event rush, made to serve you more quickly</small></span></summary>
+      <div class="panel">
+      <div class="cols">
+      <div class="list">
+        <h4>Soups &amp; appetizers</h4>
+        <ul>
+          <li><span>Egg Drop, Hot n Sour, Wonton or Vegetable soup, cup</span><span>5.00</span></li>
+          <li><span>Egg Drop, Hot n Sour, Wonton or Vegetable soup, bowl</span><span>9.99</span></li>
+          <li><span>Egg Rolls (2)</span><span>9.00</span></li>
+          <li><span>Fried Wontons</span><span>6.99</span></li>
+          <li><span>Fried Wings</span><span>11.99</span></li>
+          <li><span>BBQ Ribs</span><span>14.99</span></li>
+          <li><span>Pork Dumplings</span><span>13.99</span></li>
+          <li><span>Shrimp Dumplings</span><span>14.99</span></li>
+          <li><span>Cheese Puffs</span><span>8.99</span></li>
+        </ul>
+      </div>
+      <div class="list">
+        <h4>Beef</h4>
+        <ul>
+          <li><span><i>202</i> Hunan Beef<small>Fried beef tossed in an orange glaze</small></span><span>21.99</span></li>
+          <li><span><i>206</i> Green Pepper Steak<small>Beef stir-fried with green peppers &amp; onions in a brown sauce</small></span><span>21.99</span></li>
+          <li><span><i>213</i> Mongolian Beef<small>Marinated beef, stir-fried with onions &amp; carrots in a sweet peppery sauce</small></span><span>21.99</span></li>
+          <li><span><i>220</i> Beef &amp; Broccoli<small>Beef stir-fried with broccoli in a brown garlic sauce</small></span><span>21.99</span></li>
+        </ul>
+      </div>
+      <div class="list">
+        <h4>Chicken</h4>
+        <ul>
+          <li><span><i>221</i> Chicken and Vegetables<small>Chicken stir-fried with an array of vegetables in a garlic sauce</small></span><span>19.99</span></li>
+          <li><span><i>208</i> Fried Hot Chicken<small>Fried strips of chicken topped with spicy onion brown sauce</small></span><span>19.99</span></li>
+          <li><span><i>216</i> Lemon Chicken<small>Lightly battered, crispy grilled, topped with our famous lemon glaze</small></span><span>20.99</span></li>
+          <li><span><i>217</i> Kung Pao Chicken<small>Chicken stir-fried with diced vegetables in a spicy garlic sauce</small></span><span>19.99</span></li>
+          <li><span><i>222</i> Sweet &amp; Sour Chicken<small>Fried strips of chicken topped with sweet &amp; sour sauce</small></span><span>19.99</span></li>
+          <li><span><i>205</i> Spicy Chicken (Gen. Tao)<small>Fried strips of chicken topped with a sweet garlic sauce</small></span><span>19.99</span></li>
+        </ul>
+      </div>
+      <div class="list">
+        <h4>Pork</h4>
+        <ul>
+          <li><span><i>203</i> Sweet &amp; Sour Pork<small>Fried tender chunks of pork topped with sweet &amp; sour sauce</small></span><span>17.99</span></li>
+          <li><span><i>207</i> Fried Hot Pork<small>Fried pork topped with spicy onion brown sauce</small></span><span>17.99</span></li>
+          <li><span><i>209</i> Pork and Vegetables<small>Roasted strips of pork stir-fried with vegetables</small></span><span>17.99</span></li>
+        </ul>
+      </div>
+      <div class="list">
+        <h4>Shrimp</h4>
+        <ul>
+          <li><span><i>204</i> Shrimp Fried Rice<small>Served with a side of sweet &amp; sour pork &amp; an egg roll</small></span><span>17.99</span></li>
+          <li><span><i>210</i> Fried Hot Shrimp<small>Fried shrimp topped with spicy onion brown sauce</small></span><span>20.99</span></li>
+          <li><span><i>211</i> Spicy Shrimp<small>Fried shrimp topped with a sweet-garlic sauce</small></span><span>20.99</span></li>
+          <li><span><i>223</i> Sweet &amp; Sour Shrimp<small>Fried shrimp topped with sweet &amp; sour sauce</small></span><span>20.99</span></li>
+        </ul>
+      </div>
+      <div class="list">
+        <h4>Vegetable</h4>
+        <ul>
+          <li><span><i>212</i> Mixed Vegetables<small>Stir-fried vegetables in a light garlic sauce</small></span><span>16.99</span></li>
+          <li><span><i>224</i> Spicy Tofu with Vegetables<small>Tofu stir-fried with chili peppers, garlic &amp; vegetables, served over steamed rice</small></span><span>16.99</span></li>
+          <li><span><i>225</i> Spicy Vegetables with Soft Noodles<small>Stir-fried mixed vegetables &amp; noodles in a spicy sauce</small></span><span>16.99</span></li>
+        </ul>
+      </div>
+      </div>
+      <p class="note">Beef, chicken, pork and shrimp plates are also served with an egg roll and your choice of fried or steamed rice. Split charge $2.00.</p>
+      </div>
+    </details>
   </div>
 </section>
 
