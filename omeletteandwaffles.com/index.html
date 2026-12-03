@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Omelette &amp; Waffle Restaurant | Beechnut St, Houston</title>
+<meta name="description" content="Omelette & Waffle Restaurant, 8533 Beechnut St, Houston, TX 77036. Open every day from 7am. Call (713) 774-0970.">
+<style>
+  :root{
+    --maple:#6b3410; --maple-deep:#4a230a; --butter:#ffd35c; --butter-soft:#fff1c4; --cream:#fffaf0;
+    --berry:#a3213b; --ink:#2b1d14; --muted:#614a3b; --leaf:#2f5d3a;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.6 "Segoe UI",system-ui,-apple-system,sans-serif}
+  a{color:var(--berry)}
+  a:focus-visible{outline:3px solid var(--berry);outline-offset:3px;border-radius:6px}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+  .serif{font-family:Georgia,"Palatino Linotype",serif}
+  img{max-width:100%}
+
+  /* hero with a waffle grid */
+  .hero{background:var(--butter);position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;opacity:.18;
+    background-image:linear-gradient(var(--maple) 2px,transparent 2px),linear-gradient(90deg,var(--maple) 2px,transparent 2px);
+    background-size:34px 34px;transform:rotate(-8deg) scale(1.4)}
+  .hero .wrap{position:relative;padding-top:42px;padding-bottom:54px;display:grid;gap:26px;align-items:center}
+  .open-pill{display:inline-flex;align-items:center;gap:8px;background:var(--maple-deep);color:var(--butter-soft);font-weight:700;font-size:14px;letter-spacing:.04em;padding:8px 14px;border-radius:999px;margin:0 0 18px}
+  .dot{width:9px;height:9px;border-radius:50%;background:#7be08f}
+  h1{font-family:Georgia,"Palatino Linotype",serif;font-size:clamp(2.6rem,12vw,5rem);line-height:.98;margin:0 0 16px;color:var(--maple-deep);letter-spacing:-.01em}
+  h1 .amp{color:var(--berry);font-style:italic}
+  .lead{font-size:1.15rem;color:var(--maple-deep);margin:0 0 26px;max-width:34ch}
+  .actions{display:flex;flex-direction:column;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:12px 26px;border-radius:14px;font-weight:800;font-size:1.06rem;text-decoration:none}
+  .btn-main{background:var(--maple-deep);color:#fff;box-shadow:0 6px 0 #2a1305}
+  .btn-main:hover{background:var(--maple)}
+  .btn-alt{background:var(--cream);color:var(--maple-deep);border:2px solid var(--maple-deep)}
+  .btn-alt:hover{background:#fff}
+  .hero-photo{margin:0;justify-self:center;width:100%;max-width:460px;transform:rotate(1.5deg)}
+  .hero-photo img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:22px;border:6px solid var(--cream);box-shadow:0 18px 34px -16px rgba(74,35,10,.7)}
+
+  /* hours band */
+  .hours{background:var(--maple-deep);color:var(--butter-soft)}
+  .hours .wrap{padding-top:40px;padding-bottom:40px}
+  .hours h2{font-family:Georgia,serif;font-size:clamp(1.7rem,6vw,2.3rem);margin:0 0 6px;color:#fff}
+  .hours .sub{margin:0 0 24px;color:#f3dcb2}
+  .days{display:grid;gap:14px}
+  .day{background:rgba(255,255,255,.07);border:1px solid rgba(255,211,92,.35);border-radius:16px;padding:18px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+  .day strong{font-size:1.05rem;color:#fff}
+  .day span{font-family:Georgia,serif;font-size:1.5rem;color:var(--butter);white-space:nowrap}
+
+  /* promise cards */
+  .promise{padding:56px 0}
+  .promise h2{font-family:Georgia,serif;font-size:clamp(1.8rem,6vw,2.5rem);color:var(--maple-deep);margin:0 0 24px;max-width:22ch;line-height:1.15}
+  .cards{display:grid;gap:16px}
+  .card{background:#fff;border-radius:18px;padding:24px;border:1px solid #f0dfbd;box-shadow:0 10px 24px -18px rgba(74,35,10,.5)}
+  .card svg{display:block;margin-bottom:12px}
+  .card h3{margin:0 0 6px;font-size:1.15rem;color:var(--maple-deep)}
+  .card p{margin:0;color:var(--muted)}
+
+  /* menu call-out */
+  .menu{background:var(--butter-soft);border-top:4px dashed var(--butter);border-bottom:4px dashed var(--butter)}
+  .menu .wrap{padding-top:44px;padding-bottom:44px;display:grid;gap:20px;align-items:center}
+  .menu h2{font-family:Georgia,serif;font-size:clamp(1.7rem,6vw,2.3rem);margin:0 0 8px;color:var(--maple-deep)}
+  .menu p{margin:0;color:var(--muted)}
+  .menu-photo{margin:0}
+  .menu-photo img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:18px;border:5px solid #fff;box-shadow:0 14px 28px -18px rgba(74,35,10,.7)}
+
+  /* visit */
+  .visit{padding:56px 0}
+  .visit .wrap{display:grid;gap:20px}
+  .block{border-radius:18px;padding:26px}
+  .addr{background:var(--leaf);color:#eef6ef}
+  .addr h2,.call h2{font-family:Georgia,serif;margin:0 0 10px;font-size:1.6rem}
+  .addr h2{color:#fff}
+  .addr p{margin:0;font-size:1.15rem}
+  .call{background:#fff;border:2px solid var(--maple-deep)}
+  .call h2{color:var(--maple-deep)}
+  .call p{margin:0 0 16px;color:var(--muted)}
+  .call .btn{width:100%}
+
+  footer{background:var(--ink);color:#eadbc8;text-align:center;padding:28px 0;font-size:14px}
+  footer p{margin:4px 0}
+  footer a{color:var(--butter)}
+
+  @media (min-width:720px){
+    .hero .wrap{grid-template-columns:1.2fr 1fr;padding-top:70px;padding-bottom:80px}
+    .actions{flex-direction:row}
+    .days{grid-template-columns:1fr 1fr}
+    .cards{grid-template-columns:repeat(3,1fr)}
+    .menu .wrap{grid-template-columns:1.1fr 1fr;column-gap:44px}
+    .menu .wrap > div{grid-column:1;grid-row:1;align-self:end}
+    .menu .wrap > .btn{grid-column:1;grid-row:2;justify-self:start;align-self:start}
+    .menu-photo{grid-column:2;grid-row:1 / span 2}
+    .visit .wrap{grid-template-columns:1fr 1fr}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <p class="open-pill"><span class="dot" aria-hidden="true"></span> Open every day from 7am</p>
+      <h1>Omelette <span class="amp">&amp;</span> Waffle</h1>
+      <p class="lead">A small family restaurant on Beechnut St in Houston, where every plate is cooked as ordered.</p>
+      <div class="actions">
+        <a class="btn btn-main" href="tel:+17137740970">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z"/></svg>
+          Call (713) 774-0970</a>
+        <a class="btn btn-alt" href="#hours">Hours &amp; directions</a>
+      </div>
+    </div>
+    <figure class="hero-photo">
+      <img src="img/04.jpg" width="640" height="480" alt="Oval white plate with sliced grilled ham, a fried egg, roasted potato pieces with peppers, parsley and a small metal cup of sauce, on a woven placemat">
+    </figure>
+  </div>
+</header>
+
+<section class="hours" id="hours">
+  <div class="wrap">
+    <h2>We're open every day</h2>
+    <p class="sub">Breakfast starts at 7 in the morning, seven days a week.</p>
+    <div class="days">
+      <div class="day"><strong>Sunday – Monday</strong><span>7am – 3pm</span></div>
+      <div class="day"><strong>Tuesday – Saturday</strong><span>7am – 4pm</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="promise">
+  <div class="wrap">
+    <h2>Come hungry, leave feeling at home</h2>
+    <div class="cards">
+      <article class="card">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#a3213b" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M20 34s-12-7-12-16a7 7 0 0112-5 7 7 0 0112 5c0 9-12 16-12 16z"/></svg>
+        <h3>Part of our small family</h3>
+        <p>Our one top priority is to make customers feel at home, with our own taste and service.</p>
+      </article>
+      <article class="card">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#2f5d3a" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M8 32C8 16 18 8 33 7c-1 15-9 25-25 25z"/><path d="M8 32l14-14"/></svg>
+        <h3>Everything fresh</h3>
+        <p>Everything is fresh and prepared right here at the restaurant.</p>
+      </article>
+      <article class="card">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#6b3410" stroke-width="3" stroke-linecap="round" aria-hidden="true"><circle cx="18" cy="22" r="11"/><path d="M29 22h6M18 16v6l4 3"/></svg>
+        <h3>Cooked as ordered</h3>
+        <p>Every plate is cooked as you order it.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="menu">
+  <div class="wrap">
+    <div>
+      <h2>Omelettes, waffles and more</h2>
+      <p>Give us a call to hear what's cooking today, or to check on an order.</p>
+    </div>
+    <a class="btn btn-main" href="tel:+17137740970">Call about the menu</a>
+    <figure class="menu-photo">
+      <img src="img/02.jpg" width="1055" height="1585" loading="lazy" style="object-position:center 60%" alt="Coffee being poured from a glass pot into a white mug, with the words The most important meal of the day written across the photo">
+    </figure>
+  </div>
+</section>
+
+<section class="visit">
+  <div class="wrap">
+    <div class="block addr">
+      <h2>Find us</h2>
+      <p>8533 Beechnut St<br>Houston, TX 77036</p>
+    </div>
+    <div class="block call">
+      <h2>Call the restaurant</h2>
+      <p>Open every day from 7am.</p>
+      <a class="btn btn-main" href="tel:+17137740970">(713) 774-0970</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Omelette &amp; Waffle Restaurant</strong> · 8533 Beechnut St, Houston, TX 77036 · <a href="tel:+17137740970">(713) 774-0970</a></p>
+    <p>Demo concept. Not the live website of Omelette & Waffle Restaurant.</p>
+  </div>
+</footer>
+</body>
+</html>
