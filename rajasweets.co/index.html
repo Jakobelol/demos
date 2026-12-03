@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raja Sweets | Houston's longest running Indian sweet shop, since 1986</title>
+<meta name="description" content="Raja Sweets, 5667 Hillcroft, Houston, TX 77036. Fresh Indian sweets made on the premises daily since 1986. Call (713) 782-5667.">
+<style>
+  :root{
+    --saffron:#f39a1e; --saffron-soft:#ffe3b3; --rani:#9e1457; --rani-deep:#6b0b3a; --emerald:#0f5a46;
+    --cream:#fff8ec; --ink:#2a1520; --muted:#5e4552; --gold:#e8b74a;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.6 "Segoe UI",system-ui,-apple-system,sans-serif}
+  a{color:var(--rani)}
+  a:focus-visible{outline:3px solid var(--saffron);outline-offset:3px;border-radius:6px}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{font-family:Georgia,"Palatino Linotype",serif}
+
+  .top{background:var(--emerald);color:#e7f4ef;font-size:14px;font-weight:600}
+  .top .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;padding-top:9px;padding-bottom:9px}
+  .top a{color:var(--saffron-soft);text-decoration:none}
+
+  .hero{position:relative;overflow:hidden;color:#fff;text-align:center;
+    background:radial-gradient(circle at 50% 120%,var(--rani) 0%,var(--rani-deep) 60%,#3e0622 100%)}
+  .hero::before{content:"";position:absolute;inset:0;opacity:.14;
+    background-image:radial-gradient(circle,var(--gold) 2px,transparent 3px),radial-gradient(circle,var(--gold) 1.5px,transparent 2.5px);
+    background-size:28px 28px,28px 28px;background-position:0 0,14px 14px}
+  .hero .wrap{position:relative;padding-top:48px;padding-bottom:0}
+  .arch{width:120px;height:auto;margin:0 auto 14px;display:block}
+  .kicker{margin:0 0 8px;color:var(--saffron-soft);font-weight:700;letter-spacing:.24em;text-transform:uppercase;font-size:13px}
+  h1{font-size:clamp(3rem,14vw,5.6rem);line-height:.95;margin:0 0 14px}
+  .lead{font-size:1.15rem;max-width:32ch;margin:0 auto 26px;color:#ffe9f2}
+  .actions{display:flex;flex-direction:column;gap:12px;align-items:center;margin-bottom:44px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:12px 26px;border-radius:999px;font-weight:800;font-size:1.05rem;text-decoration:none;width:100%;max-width:330px}
+  .btn-saffron{background:var(--saffron);color:#2a1406}
+  .btn-saffron:hover{background:#ffb44a}
+  .btn-ghost{border:2px solid var(--saffron-soft);color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.1)}
+  .scallop{display:block;width:100%;height:28px}
+
+  /* why */
+  .why{padding:36px 0 50px}
+  .why .grid{display:grid;gap:14px}
+  .pill{display:flex;align-items:center;gap:14px;background:#fff;border-radius:16px;padding:18px 18px;border:1px solid #f2d7b0;font-weight:700;color:var(--ink)}
+  .pill .ic{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--saffron-soft)}
+
+  /* story */
+  .story{background:#fff;padding:56px 0}
+  .story .wrap{display:grid;gap:30px;align-items:center}
+  .story h2{font-size:clamp(1.8rem,6vw,2.6rem);line-height:1.15;color:var(--rani-deep);margin:0 0 14px}
+  .story p{color:var(--muted);margin:0 0 14px}
+  .badge{background:var(--emerald);color:#fff;border-radius:50%;aspect-ratio:1;max-width:240px;width:70%;margin:0 auto;display:grid;place-items:center;text-align:center;border:6px double var(--gold)}
+  .badge strong{display:block;font-family:Georgia,serif;font-size:3.4rem;line-height:1;color:var(--saffron-soft)}
+  .badge span{font-size:.95rem;font-weight:600;padding:0 18px;display:block}
+
+  /* sweets */
+  .sweets{padding:56px 0;background:linear-gradient(180deg,var(--cream),#fff1d9)}
+  .sweets h2{font-size:clamp(1.8rem,6vw,2.5rem);color:var(--rani-deep);margin:0 0 8px}
+  .sweets .lede{color:var(--muted);margin:0 0 26px;max-width:58ch}
+  .tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:24px}
+  .tile{background:#fff;border-radius:16px;padding:18px 14px;text-align:center;border-top:5px solid var(--saffron);font-family:Georgia,serif;font-size:1.15rem;font-weight:700;color:var(--rani-deep)}
+  .tile:nth-child(3n+2){border-top-color:var(--rani)}
+  .tile:nth-child(3n){border-top-color:var(--emerald)}
+  .order-note{background:var(--rani-deep);color:#ffe9f2;border-radius:16px;padding:20px 22px}
+  .order-note strong{color:var(--saffron-soft)}
+
+  /* catering */
+  .catering{padding:56px 0}
+  .catering .wrap{display:grid;gap:20px}
+  .cbox{border-radius:20px;padding:28px}
+  .cbox h2{margin:0 0 10px;font-size:1.7rem}
+  .cbox p{margin:0 0 18px}
+  .cbox .btn{max-width:none}
+  .cbox-a{background:var(--saffron);color:#2a1406}
+  .cbox-a .btn{background:#2a1406;color:#fff}
+  .cbox-b{background:var(--emerald);color:#eaf5f0}
+  .cbox-b h2{color:#fff}
+
+  /* press */
+  .press{background:var(--rani-deep);color:#ffe9f2;padding:44px 0}
+  .press h2{margin:0 0 18px;font-size:1.5rem;color:#fff}
+  .press ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+  .press li{border:1px solid rgba(255,227,179,.5);border-radius:999px;padding:8px 16px;font-weight:600}
+
+  /* visit */
+  .visit{padding:56px 0}
+  .visit .wrap{display:grid;gap:22px}
+  .visit h2{margin:0 0 12px;color:var(--rani-deep);font-size:1.8rem}
+  .hours{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+  .hours td{padding:13px 18px;border-bottom:1px solid #f2e2cb}
+  .hours td:last-child{text-align:right;font-weight:700}
+  .hours .closed td{color:var(--rani);background:#fff4f8}
+  .addr p{margin:0 0 16px;font-size:1.1rem}
+
+  footer{background:var(--ink);color:#f0dde6;text-align:center;padding:28px 0;font-size:14px}
+  footer p{margin:4px 0}
+  footer a{color:var(--saffron-soft)}
+
+  @media (min-width:720px){
+    .actions{flex-direction:row;justify-content:center}
+    .btn{width:auto}
+    .why .grid{grid-template-columns:repeat(3,1fr)}
+    .story .wrap{grid-template-columns:1.5fr 1fr}
+    .tiles{grid-template-columns:repeat(3,1fr)}
+    .catering .wrap{grid-template-columns:1fr 1fr}
+    .visit .wrap{grid-template-columns:1fr 1fr}
+  }
+
+.crest{display:block;width:120px;height:auto;margin:0 auto 18px;padding:16px;background:#fff;border-radius:26px;box-shadow:0 6px 22px rgba(0,0,0,.28);box-sizing:content-box;}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0 6px}
+.shots figure{margin:0}
+.shots img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:18px;box-shadow:0 8px 24px rgba(60,20,0,.18)}
+.shots figcaption{font-size:.9rem;margin-top:8px;opacity:.85}
+@media(min-width:760px){.shots{gap:22px;max-width:720px}}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap">
+  <span>Mahatma Gandhi District · Houston</span>
+  <a href="tel:+17137825667">(713) 782-5667</a>
+</div></div>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="crest" src="img/01.jpg" alt="Raja Sweets logo: a red crown above the name" width="120" height="115">
+    <p class="kicker">We bring India to you · Since 1986</p>
+    <h1>Raja Sweets</h1>
+    <p class="lead">Houston's longest running sweet shop. Indian sweets made fresh on the premises every day, on Hillcroft.</p>
+    <div class="actions">
+      <a class="btn btn-saffron" href="tel:+17137825667">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z"/></svg>
+        Call (713) 782-5667</a>
+      <a class="btn btn-ghost" href="#visit">Hours &amp; address</a>
+    </div>
+  </div>
+  <svg class="scallop" viewBox="0 0 400 28" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 28V14q12-14 25 0t25 0 25 0 25 0 25 0 25 0 25 0 25 0 25 0 25 0 25 0 25 0 25 0 25 0 25 0 25 0V28z" fill="#fff8ec"/>
+  </svg>
+</header>
+
+<section class="why" aria-label="Why Raja Sweets">
+  <div class="wrap grid">
+    <div class="pill"><span class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#9e1457" stroke-width="2.2"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg></span>Houston's longest running sweet shop</div>
+    <div class="pill"><span class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0f5a46" stroke-width="2.2" stroke-linecap="round"><path d="M5 19C5 10 11 5 20 4c-1 9-6 15-15 15z"/><path d="M5 19l8-8"/></svg></span>Known for freshness, quality and consistency</div>
+    <div class="pill"><span class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b86a00" stroke-width="2.2" stroke-linecap="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></span>Service that's fast &amp; efficient</div>
+  </div>
+</section>
+
+<section class="story">
+  <div class="wrap">
+    <div>
+      <h2>A taste of home that grew into Little India</h2>
+      <p>When Yogi Gahunia moved to Texas in the early '80s, Houston had little of the food he grew up with. He set out to bridge the South Asian community and mainstream America through food and sweets, and Raja Sweets was born in 1986.</p>
+      <p>As one of the founding fathers of Hillcroft, he helped turn this stretch into what it is today: the Mahatma Gandhi District. Raja Sweets is still a small, family owned and operated restaurant and bakery, making its sweets from scratch on the premises daily, with premium ingredients and preservative-free recipes.</p>
+    </div>
+    <div class="badge"><div><strong>1986</strong><span>Serving Houston fresh Indian sweets</span></div></div>
+  </div>
+</section>
+
+<section class="sweets" id="sweets">
+  <div class="wrap">
+    <h2>Made to order: special sweets</h2>
+    <p class="lede">Alongside the daily counter of sweets like jalebi and rasgulla, and street-style chai, these sweets are prepared upon request.</p>
+    <div class="tiles">
+      <div class="tile">Petha</div>
+      <div class="tile">Kheer</div>
+      <div class="tile">Rabri</div>
+      <div class="tile">Panjeeri</div>
+      <div class="tile">Shakkar Para</div>
+      <div class="tile">Sweet Seve</div>
+    </div>
+    <div class="shots">
+      <figure><img src="img/06.jpg" alt="A round blue gift box filled with assorted Indian sweets" width="600" height="621" loading="lazy"><figcaption>Sweet boxes</figcaption></figure>
+      <figure><img src="img/08.jpg" alt="A gold tray of assorted Indian sweets arranged in rings" width="600" height="616" loading="lazy"><figcaption>Sweet trays</figcaption></figure>
+    </div>
+    <p class="order-note"><strong>How to order:</strong> 48 hours' advance notice is required, with a minimum order of 10 lbs. Call the shop to arrange it. See the full menu, boxes and trays in the shop.</p>
+  </div>
+</section>
+
+<section class="catering">
+  <div class="wrap">
+    <div class="cbox cbox-a">
+      <h2>Catering, boxes &amp; trays</h2>
+      <p>Planning a celebration? For all catering orders, email the family directly.</p>
+      <a class="btn" href="mailto:raja.sweets@yahoo.com">Email raja.sweets@yahoo.com</a>
+    </div>
+    <div class="cbox cbox-b">
+      <h2>Fast-food Indian, the way it tastes in India</h2>
+      <p>A fast-food Indian style restaurant with a bakery: a comforting taste of home for some, a whole new food adventure for others.</p>
+      <a class="btn btn-saffron" href="tel:+17137825667">Call the restaurant</a>
+    </div>
+  </div>
+</section>
+
+<section class="press" aria-label="As featured">
+  <div class="wrap">
+    <h2>As featured by</h2>
+    <ul>
+      <li>The New York Times</li><li>Travel Channel</li><li>Eater</li><li>Houston Press</li><li>Houstonian Magazine</li><li>Texas Monthly</li>
+    </ul>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div>
+      <h2>Opening hours</h2>
+      <table class="hours">
+        <tr><td>Sunday &amp; Monday</td><td>11am – 8pm</td></tr>
+        <tr class="closed"><td>Tuesday</td><td>Closed</td></tr>
+        <tr><td>Wednesday &amp; Thursday</td><td>11am – 8pm</td></tr>
+        <tr><td>Friday &amp; Saturday</td><td>11am – 9pm</td></tr>
+      </table>
+    </div>
+    <div class="addr">
+      <h2>Visit us</h2>
+      <p>5667 Hillcroft<br>Houston, TX 77036</p>
+      <a class="btn btn-saffron" href="tel:+17137825667">(713) 782-5667</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Raja Sweets</strong> · 5667 Hillcroft, Houston, TX 77036 · <a href="tel:+17137825667">(713) 782-5667</a> · <a href="mailto:raja.sweets@yahoo.com">raja.sweets@yahoo.com</a></p>
+    <p>Demo concept. Not the live website of Raja Sweets.</p>
+  </div>
+</footer>
+</body>
+</html>
