@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snappy's Cafe &amp; Grill | Breakfast &amp; Lunch in Old Katy</title>
+<meta name="description" content="Snappy's Cafe & Grill, breakfast and lunch at 5803 US Hwy 90, Katy, TX. Open all week. Dine in, take out, catering and parties.">
+<style>
+:root{
+  --red:#b3261e; --red-dark:#8a1c16; --cream:#fdf6e7; --paper:#fffdf8;
+  --mustard:#f2b84b; --ink:#2a1d17; --muted:#5c4a40; --green:#2f5d3a; --line:#ead9bd;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+h1,h2,h3{font-family:Georgia,"Palatino Linotype",serif;line-height:1.15;margin:0}
+a{color:var(--red-dark)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--mustard);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:10px 14px;z-index:10}
+.skip:focus{left:10px;top:10px}
+
+/* top bar */
+.top{background:var(--ink);color:#fff;font-size:15px}
+.top .wrap{display:flex;flex-wrap:wrap;gap:4px 18px;justify-content:space-between;align-items:center;padding-top:8px;padding-bottom:8px}
+.top a{color:#fff;text-decoration:none;font-weight:600;display:inline-flex;align-items:center;min-height:44px}
+.open-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--mustard);margin-right:8px;vertical-align:middle}
+
+/* header */
+header.site{background:var(--paper);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);min-height:44px}
+.brand-name{font-family:Georgia,serif;font-size:24px;font-weight:700;font-style:italic;color:var(--red);letter-spacing:.5px}
+.brand-sub{display:block;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);font-style:normal;font-family:"Segoe UI",system-ui,sans-serif;font-weight:600}
+nav ul{list-style:none;margin:0;padding:0;display:none;gap:6px}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;color:var(--ink);font-weight:600}
+nav a:hover{color:var(--red)}
+
+/* hero */
+.hero{background:
+  radial-gradient(circle at 85% 20%,rgba(242,184,75,.35),transparent 45%),
+  repeating-linear-gradient(45deg,rgba(255,255,255,.04) 0 14px,transparent 14px 28px),
+  linear-gradient(160deg,var(--red) 0%,var(--red-dark) 100%);
+  color:#fff;overflow:hidden}
+.hero .wrap{display:grid;gap:28px;padding-top:44px;padding-bottom:52px;align-items:center}
+.eyebrow{display:inline-block;background:rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.35);padding:6px 12px;border-radius:999px;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700}
+.hero h1{font-size:44px;margin:16px 0 10px;font-style:italic}
+.hero h1 span{display:block;font-style:normal;font-size:22px;letter-spacing:3px;text-transform:uppercase;margin-top:8px;color:#ffe7b8;font-family:"Segoe UI",system-ui,sans-serif;font-weight:700}
+.hero p.lead{font-size:19px;max-width:34em;margin:0 0 24px;color:#fff6ea}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font-weight:700;font-size:18px;text-decoration:none}
+.btn-primary{background:var(--mustard);color:var(--ink)}
+.btn-primary:hover{background:#ffcb66}
+.btn-ghost{border:2px solid #fff;color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.btn svg{width:22px;height:22px}
+.plate{justify-self:center;width:min(300px,78vw)}
+
+/* hours band */
+.hours{background:var(--mustard)}
+.hours .wrap{display:grid;gap:14px;padding-top:22px;padding-bottom:22px}
+.hours h2{font-size:24px}
+.hours dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 16px;font-size:18px}
+.hours dt{font-weight:700}
+.hours dd{margin:0}
+
+/* sections */
+section.block{padding:56px 0}
+.kicker{color:var(--red);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:13px;margin:0 0 6px}
+section h2.title{font-size:34px;margin-bottom:12px}
+.intro{color:var(--muted);max-width:40em;margin:0 0 28px}
+
+/* ways to eat */
+.ways{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+.way{background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:18px 16px;text-align:center}
+.way svg{width:44px;height:44px;color:var(--red)}
+.way h3{font-size:20px;margin-top:8px}
+
+/* welcome */
+.welcome{background:var(--cream);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.welcome blockquote{margin:0;font-family:Georgia,serif;font-size:24px;line-height:1.45;font-style:italic;max-width:30em}
+.welcome blockquote::before{content:"\201C";display:block;font-size:72px;line-height:.6;color:var(--red);margin-bottom:12px}
+.welcome cite{display:block;margin-top:14px;font-style:normal;font-family:"Segoe UI",system-ui,sans-serif;font-weight:700;color:var(--muted);font-size:16px}
+
+/* menu */
+.menu-grid{display:grid;gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 20px;box-shadow:0 2px 0 var(--line)}
+.card h3{font-size:24px;color:var(--red);display:flex;align-items:center;gap:10px}
+.card h3 svg{width:28px;height:28px;flex:none;color:var(--green)}
+.card .note{font-size:14px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;font-weight:600;margin:4px 0 12px}
+.items{list-style:none;margin:0;padding:0}
+.items li{display:flex;gap:10px;align-items:baseline;padding:9px 0;border-bottom:1px dashed var(--line)}
+.items li:last-child{border-bottom:0}
+.items .name{font-weight:600}
+.items .desc{display:block;font-weight:400;font-size:15px;color:var(--muted)}
+.items .dots{flex:1;border-bottom:2px dotted #d8c4a2;transform:translateY(-5px);min-width:16px}
+.items .price{font-weight:700;color:var(--ink);white-space:nowrap}
+.choose{margin-top:24px;background:var(--green);color:#fff;border-radius:18px;padding:20px;display:grid;gap:12px}
+.choose h3{font-size:20px;color:#ffe7b8}
+.choose p{margin:0}
+.fine{font-size:14px;color:var(--muted);margin-top:16px}
+.full-menu{margin-top:22px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-dark)}
+
+/* visit */
+.visit{background:var(--ink);color:#fff}
+.visit .kicker{color:var(--mustard)}
+.visit-grid{display:grid;gap:22px}
+.visit .panel{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);border-radius:18px;padding:22px}
+.visit h3{font-size:22px;margin-bottom:8px;color:#ffe7b8}
+.visit address{font-style:normal;font-size:19px}
+.visit a{color:#fff}
+.visit .btn-primary{color:var(--ink)}
+
+footer{background:#140d0a;color:#d9cbbf;font-size:15px;padding:26px 0;text-align:center}
+footer p{margin:4px 0}
+
+@media (min-width:760px){
+  nav ul{display:flex}
+  .hero .wrap{grid-template-columns:1.3fr 1fr;padding-top:72px;padding-bottom:80px}
+  .hero h1{font-size:64px}
+  .hours .wrap{grid-template-columns:auto 1fr;align-items:center;gap:30px}
+  .hours dl{grid-template-columns:repeat(2,auto 1fr)}
+  .ways{grid-template-columns:repeat(4,1fr)}
+  .menu-grid{grid-template-columns:1fr 1fr}
+  .choose{grid-template-columns:1fr 1fr}
+  .choose h3{grid-column:1/-1}
+  .visit-grid{grid-template-columns:1fr 1fr}
+  section h2.title{font-size:42px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="top">
+  <div class="wrap">
+    <span><span class="open-dot" aria-hidden="true"></span>Open all week · Breakfast &amp; Lunch</span>
+    <a href="tel:+12813918163">(281) 391-8163</a>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Snappy's Cafe and Grill, back to top">
+      <span class="brand-name">Snappy's<span class="brand-sub">Cafe &amp; Grill · Katy</span></span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#hours">Hours</a></li>
+        <li><a href="#visit">Find us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">5803 US Hwy 90 · Katy, TX</span>
+        <h1>Snappy's Cafe &amp; Grill<span>Breakfast &amp; Lunch</span></h1>
+        <p class="lead">Eggs, pancakes, waffles, chicken fried steak and breakfast tacos, served every day of the week. Dine in, take out, catering and parties.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="tel:+12813918163">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+            Call to order
+          </a>
+          <a class="btn btn-ghost" href="#menu">See the menu</a>
+        </div>
+      </div>
+      <svg class="plate" viewBox="0 0 300 300" role="img" aria-label="Drawing of a breakfast plate with two eggs, bacon and a stack of pancakes">
+        <circle cx="150" cy="150" r="140" fill="#fffdf8"/>
+        <circle cx="150" cy="150" r="140" fill="none" stroke="#f2b84b" stroke-width="8"/>
+        <circle cx="150" cy="150" r="112" fill="none" stroke="#ead9bd" stroke-width="3"/>
+        <ellipse cx="105" cy="120" rx="44" ry="38" fill="#fff" stroke="#ead9bd" stroke-width="2"/>
+        <circle cx="108" cy="122" r="17" fill="#f2b84b"/>
+        <ellipse cx="190" cy="112" rx="40" ry="35" fill="#fff" stroke="#ead9bd" stroke-width="2"/>
+        <circle cx="186" cy="114" r="16" fill="#f2b84b"/>
+        <path d="M80 190c15-10 30 10 45 0s30 10 45 0" fill="none" stroke="#8a1c16" stroke-width="12" stroke-linecap="round"/>
+        <path d="M84 214c15-10 30 10 45 0s30 10 45 0" fill="none" stroke="#b3261e" stroke-width="12" stroke-linecap="round"/>
+        <ellipse cx="218" cy="208" rx="40" ry="14" fill="#d79a4a"/>
+        <ellipse cx="218" cy="196" rx="40" ry="14" fill="#e8b062"/>
+        <ellipse cx="218" cy="184" rx="40" ry="14" fill="#f0c27a"/>
+        <rect x="208" y="174" width="18" height="10" rx="3" fill="#fff4cf"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="hours" id="hours" aria-labelledby="hours-h">
+    <div class="wrap">
+      <h2 id="hours-h">Open all week</h2>
+      <dl>
+        <dt>Monday – Saturday</dt><dd>6am – 3pm</dd>
+        <dt>Sunday</dt><dd>6am – 2pm</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="ways-h">
+    <div class="wrap">
+      <p class="kicker">However you like it</p>
+      <h2 class="title" id="ways-h">Eat in, take it home, or feed a crowd</h2>
+      <div class="ways">
+        <div class="way">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><circle cx="24" cy="26" r="14"/><circle cx="24" cy="26" r="8"/><path d="M6 8v12M10 8v12M8 20v22M42 8c-4 2-4 12 0 14v20"/></svg>
+          <h3>Dine in</h3>
+        </div>
+        <div class="way">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><path d="M10 16h28l-3 26H13z"/><path d="M18 16v-4a6 6 0 0 1 12 0v4"/></svg>
+          <h3>Take out</h3>
+        </div>
+        <div class="way">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 34h36M10 34a14 14 0 0 1 28 0M24 16v4"/><circle cx="24" cy="14" r="2"/><path d="M4 40h40"/></svg>
+          <h3>Catering</h3>
+        </div>
+        <div class="way">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><circle cx="16" cy="16" r="6"/><circle cx="32" cy="16" r="6"/><path d="M4 40c0-8 5-13 12-13s12 5 12 13M20 40c0-8 5-13 12-13s12 5 12 13"/></svg>
+          <h3>Parties</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block welcome" aria-label="A word from Snappy's">
+    <div class="wrap">
+      <blockquote>
+        <p style="margin:0">Thank you for allowing Snappy's to serve you! If not for you, our family, friends, neighbors and guests, we would not be here. Our goal is to serve you with a meal worth remembering and worth coming back for.</p>
+        <cite>Snappy's Cafe &amp; Grill</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <section class="block" id="menu" aria-labelledby="menu-h">
+    <div class="wrap">
+      <p class="kicker">From the breakfast menu</p>
+      <h2 class="title" id="menu-h">Good morning! Let's have breakfast.</h2>
+      <p class="intro">A selection from Snappy's breakfast menu, with prices as published. No half orders or substitutions.</p>
+
+      <div class="menu-grid">
+        <article class="card">
+          <h3><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><ellipse cx="16" cy="17" rx="12" ry="10"/><circle cx="16" cy="17" r="4.5" fill="currentColor"/></svg>Breakfast Specials</h3>
+          <p class="note">Served with 1 side &amp; 1 choice of bread</p>
+          <ul class="items">
+            <li><span class="name">One Egg Special</span><span class="dots"></span><span class="price">$7.49</span></li>
+            <li><span class="name">Two Eggs Special</span><span class="dots"></span><span class="price">$8.99</span></li>
+            <li><span class="name">Four Egg Whites</span><span class="dots"></span><span class="price">$11.49</span></li>
+          </ul>
+          <p class="fine">Add grilled chicken or chicken tenders for $6.49.</p>
+        </article>
+
+        <article class="card">
+          <h3><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M4 12c4-4 8 4 12 0s8 4 12 0M4 20c4-4 8 4 12 0s8 4 12 0"/></svg>Breakfast Combo</h3>
+          <p class="note">Served with 1 side &amp; 1 choice of bread</p>
+          <ul class="items">
+            <li><span class="name">One Egg Combo<span class="desc">One egg with 3 bacon, or 3 sausage links, or 1 ham</span></span><span class="dots"></span><span class="price">$11.49</span></li>
+            <li><span class="name">Two Eggs Combo<span class="desc">Two eggs with 3 bacon, or 3 sausage links, or 1 ham</span></span><span class="dots"></span><span class="price">$12.99</span></li>
+            <li><span class="name">Two Eggs with Chicken Fried Steak</span><span class="dots"></span><span class="price">$13.79</span></li>
+            <li><span class="name">Two Eggs with Chicken Fried Chicken</span><span class="dots"></span><span class="price">$14.99</span></li>
+            <li><span class="name">Two Eggs with Corned Beef Hash</span><span class="dots"></span><span class="price">$13.99</span></li>
+            <li><span class="name">Two Eggs with Hamburger Steak</span><span class="dots"></span><span class="price">$15.99</span></li>
+            <li><span class="name">Two Eggs with Two Grilled Pork Chops</span><span class="dots"></span><span class="price">$16.99</span></li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><ellipse cx="16" cy="22" rx="12" ry="4"/><ellipse cx="16" cy="16" rx="12" ry="4"/><ellipse cx="16" cy="10" rx="12" ry="4"/></svg>House Favorites</h3>
+          <p class="note">Big plates</p>
+          <ul class="items">
+            <li><span class="name">Snappy's Breakfast Special<span class="desc">Three eggs with two pancakes and 2 bacon or 2 sausage links</span></span><span class="dots"></span><span class="price">$11.49</span></li>
+            <li><span class="name">Country Breakfast<span class="desc">Two eggs, five buttermilk pancakes, and 3 bacon, 3 sausage links or 1 corned beef hash</span></span><span class="dots"></span><span class="price">$14.99</span></li>
+            <li><span class="name">S.O.S.<span class="desc">Two eggs over two biscuits &amp; sausage gravy</span></span><span class="dots"></span><span class="price">$11.49</span></li>
+            <li><span class="name">Ranchero Eggs<span class="desc">Two eggs topped with homemade chili</span></span><span class="dots"></span><span class="price">$10.49</span></li>
+            <li><span class="name">Katy Nation Tiger Mania<span class="desc">Two buttermilk pancakes, four eggs, grilled chicken breast, two bacon and two sausage links</span></span><span class="dots"></span><span class="price">$23.49</span></li>
+            <li><span class="name">Breakfast For Two<span class="desc">Four eggs, two bacon and two sausage links, two buttermilk pancakes and two French toast, two drinks</span></span><span class="dots"></span><span class="price">$26.49</span></li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" aria-hidden="true"><path d="M4 22a12 12 0 0 1 24 0z"/><path d="M8 18l4-4M14 16l3-4M20 17l3-3"/></svg>Tacos, Sandwiches &amp; Griddle</h3>
+          <p class="note">Quick favorites</p>
+          <ul class="items">
+            <li><span class="name">Breakfast Tacos<span class="desc">Egg, bacon &amp; potato, or egg, sausage &amp; potato, or veggie. One / two</span></span><span class="dots"></span><span class="price">$3.99 / $6.49</span></li>
+            <li><span class="name">Breakfast Sandwiches<span class="desc">Bacon, egg, lettuce &amp; tomato; sausage, egg, lettuce &amp; tomato; ham, egg, lettuce &amp; tomato; or ham, egg &amp; cheese on English muffin. On toast or English muffin, no sides</span></span><span class="dots"></span><span class="price">$7.99</span></li>
+            <li><span class="name">Pancakes<span class="desc">One / two / three</span></span><span class="dots"></span><span class="price">$2.99 / $5.49 / $7.49</span></li>
+            <li><span class="name">French Toast<span class="desc">One / two / three</span></span><span class="dots"></span><span class="price">$3.49 / $5.99 / $7.99</span></li>
+            <li><span class="name">Waffles<span class="desc">Plain $8.49; pecan, chocolate chip, blueberry, bacon or ham $9.99</span></span><span class="dots"></span><span class="price">from $8.49</span></li>
+          </ul>
+          <p class="fine">Add blueberry topping for $3.49.</p>
+        </article>
+      </div>
+
+      <div class="choose">
+        <h3>Make it yours</h3>
+        <p><strong>Choose your side:</strong> Hashbrowns, Home Fries, Grits or Tomato Slices</p>
+        <p><strong>Choose your bread:</strong> White, Wheat, Rye, English Muffin or Biscuit</p>
+      </div>
+
+      <div class="full-menu">
+        <a class="btn btn-red" href="tel:+12813918163">Call to order: (281) 391-8163</a>
+        <span>The full menu is available in the restaurant.</span>
+      </div>
+      <p class="fine">Consuming raw or undercooked meats, poultry or eggs may increase your risk of foodborne illness.</p>
+    </div>
+  </section>
+
+  <section class="block visit" id="visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <p class="kicker">Come hungry</p>
+      <h2 class="title" id="visit-h">Find us in Katy</h2>
+      <div class="visit-grid">
+        <div class="panel">
+          <h3>Address</h3>
+          <address>Snappy's Cafe &amp; Grill<br>5803 US Hwy 90<br>Katy, TX 77494</address>
+        </div>
+        <div class="panel">
+          <h3>Call us</h3>
+          <p style="margin:0 0 14px;font-size:19px"><a href="tel:+12813918163">(281) 391-8163</a></p>
+          <a class="btn btn-primary" href="tel:+12813918163">Call to order</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Snappy's Cafe &amp; Grill · 5803 US Hwy 90, Katy, TX 77494 · (281) 391-8163</p>
+    <p>Demo concept. Not the live website of Snappy's Cafe & Grill.</p>
+  </div>
+</footer>
+</body>
+</html>
