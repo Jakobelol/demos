@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Complete Electrical Solutions | Electricians and generator installers in Pearland, TX</title>
+<meta name="description" content="Licensed and insured electricians serving Pearland and greater Houston since 2016. Generac generators, panel upgrades, troubleshooting and 24-hour emergency service.">
+<style>
+:root{
+  --navy:#081a40;
+  --navy2:#0c2559;
+  --blue:#0b3ea8;
+  --blue-soft:#e8eefb;
+  --volt:#ffc61a;
+  --volt-dark:#e0a800;
+  --ink:#121c33;
+  --body:#3a4763;
+  --paper:#f4f6fb;
+  --line:#d6deee;
+  --white:#fff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.55;font-size:17px;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--blue)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--volt);outline-offset:3px;border-radius:4px}
+.light a:focus-visible{outline-color:var(--blue)}
+.wrap{width:100%;max-width:1140px;margin:0 auto;padding:0 20px}
+h1,h2,h3{margin:0;line-height:1.08;letter-spacing:-.02em}
+h2{font-size:clamp(1.8rem,6vw,2.7rem);font-weight:800}
+p{margin:0}
+.skip{position:absolute;left:-999px;top:0;background:var(--volt);color:var(--navy);padding:12px 16px;font-weight:700;z-index:10}
+.skip:focus{left:8px;top:8px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--blue)}
+.eyebrow::before{content:"";width:26px;height:4px;background:var(--volt);display:block}
+
+/* strip */
+.strip{background:var(--volt);color:var(--navy);font-weight:800;font-size:.86rem;letter-spacing:.02em}
+.strip .wrap{display:flex;justify-content:center;align-items:center;gap:8px;padding-top:8px;padding-bottom:8px;text-align:center}
+.strip svg{flex:none}
+.strip .lic{display:none}
+
+/* header */
+.head{background:var(--white);border-bottom:1px solid var(--line)}
+.head .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:10px;padding-bottom:10px}
+.head .logo img{width:150px;height:auto}
+.nav{display:none}
+.callsm{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 16px;background:var(--navy);color:var(--white);text-decoration:none;font-weight:800;border-radius:6px;white-space:nowrap;font-size:.98rem}
+.callsm svg{flex:none}
+
+/* hero */
+.hero{background:var(--navy);color:var(--white);position:relative;overflow:hidden;
+  background-image:
+    linear-gradient(180deg,rgba(8,26,64,.2),rgba(8,26,64,.96)),
+    linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px);
+  background-size:auto,34px 34px,34px 34px}
+.hero .wrap{padding-top:34px;padding-bottom:0;position:relative}
+.hero .eyebrow{color:var(--volt)}
+.hero h1{font-size:clamp(2.25rem,10vw,4.3rem);font-weight:900;margin-top:14px;letter-spacing:-.035em;line-height:1}
+.hero h1 em{font-style:normal;color:var(--volt)}
+.hero .lede{margin-top:16px;font-size:1.08rem;color:#d5def2;max-width:34em}
+.cta{display:flex;flex-direction:column;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:60px;padding:10px 24px;border-radius:8px;text-decoration:none;font-weight:900;font-size:1.2rem;line-height:1.1}
+.btn-volt{background:var(--volt);color:var(--navy);box-shadow:0 5px 0 var(--volt-dark)}
+.btn-volt small{display:block;font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;opacity:.85;margin-bottom:3px}
+.btn-ghost{border:2px solid rgba(255,255,255,.55);color:var(--white);font-size:1.02rem;font-weight:800;min-height:54px}
+.ticks{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:8px;font-weight:700;font-size:.97rem;color:#e6ecfa}
+.ticks li{display:flex;gap:10px;align-items:center}
+.ticks svg{flex:none}
+.shot{margin:30px -20px 0;position:relative}
+.shot img{width:100%;height:270px;object-fit:cover;object-position:60% 30%}
+.shot::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:repeating-linear-gradient(-45deg,var(--volt) 0 14px,var(--navy) 14px 28px);z-index:1}
+.tag{position:absolute;left:20px;bottom:16px;background:var(--white);color:var(--navy);padding:10px 14px;border-radius:6px;font-size:.82rem;font-weight:800;line-height:1.35;box-shadow:0 8px 24px rgba(0,0,0,.35);border-left:5px solid var(--volt);z-index:2}
+.tag span{display:block;font-weight:600;color:var(--body);font-size:.76rem;letter-spacing:.06em;text-transform:uppercase}
+
+/* facts */
+.facts{background:var(--blue);color:var(--white)}
+.facts ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr}
+.facts li{padding:20px 14px 20px 0;border-bottom:1px solid rgba(255,255,255,.2)}
+.facts li:nth-child(even){padding-left:16px;border-left:1px solid rgba(255,255,255,.2)}
+.facts li:nth-last-child(-n+2){border-bottom:0}
+.facts b{display:block;font-size:1.85rem;font-weight:900;letter-spacing:-.03em;line-height:1;color:var(--volt)}
+.facts span{display:block;margin-top:6px;font-size:.9rem;font-weight:600;line-height:1.3}
+
+section{padding:58px 0}
+.sub{margin-top:14px;color:var(--body);max-width:40em}
+
+/* services */
+.services{background:var(--paper)}
+.cards{display:grid;gap:14px;margin-top:28px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:22px 20px 20px;position:relative;border-top:5px solid var(--blue)}
+.card.gen{background:var(--navy);color:var(--white);border-color:var(--navy);border-top-color:var(--volt)}
+.card .ico{width:50px;height:50px;border-radius:10px;background:var(--blue-soft);display:grid;place-items:center;margin-bottom:14px}
+.card.gen .ico{background:rgba(255,198,26,.16)}
+.card h3{font-size:1.28rem;font-weight:800}
+.card ul{list-style:none;margin:12px 0 0;padding:0;color:var(--body);font-size:.99rem}
+.card.gen ul{color:#d5def2}
+.card li{padding:7px 0 7px 20px;position:relative;border-top:1px dashed var(--line)}
+.card.gen li{border-top-color:rgba(255,255,255,.2)}
+.card li:first-child{border-top:0}
+.card li::before{content:"";position:absolute;left:2px;top:16px;width:8px;height:8px;background:var(--volt);transform:rotate(45deg)}
+.num{position:absolute;right:18px;top:16px;font-size:.8rem;font-weight:800;letter-spacing:.1em;color:#5a6787}
+.card.gen .num{color:#aebbdb}
+.emerg{margin-top:20px;background:var(--volt);color:var(--navy);border-radius:10px;padding:20px;display:grid;gap:14px;align-items:center}
+.emerg strong{font-size:1.25rem;font-weight:900;line-height:1.2;display:block}
+.emerg p{font-size:.97rem;font-weight:600;margin-top:4px}
+.btn-navy{background:var(--navy);color:var(--white);min-height:54px;font-size:1.1rem}
+
+/* generators */
+.power{background:var(--white)}
+.power .grid{display:grid;gap:28px}
+.frame{position:relative;padding:0 0 14px 14px}
+.frame::before{content:"";position:absolute;left:0;bottom:0;right:14px;top:14px;background:var(--volt);border-radius:10px}
+.frame img{position:relative;border-radius:10px;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.duo{display:grid;gap:14px;margin-top:22px}
+.duo div{border-left:4px solid var(--blue);padding:2px 0 2px 16px}
+.duo h3{font-size:1.12rem;font-weight:800}
+.duo p{color:var(--body);font-size:.98rem;margin-top:6px}
+
+/* why */
+.why{background:var(--navy);color:var(--white);
+  background-image:radial-gradient(circle at 100% 0,rgba(11,62,168,.75),transparent 55%)}
+.why .eyebrow{color:var(--volt)}
+.why .grid{display:grid;gap:30px}
+.why ol{list-style:none;margin:26px 0 0;padding:0;counter-reset:w;display:grid;gap:0}
+.why ol li{counter-increment:w;display:grid;grid-template-columns:46px 1fr;gap:6px;padding:15px 0;border-top:1px solid rgba(255,255,255,.16);color:#e3e9f8;font-size:1rem}
+.why ol li::before{content:"0" counter(w);font-weight:900;color:var(--volt);font-size:1.05rem;letter-spacing:.04em}
+.van{background:var(--white);border-radius:14px;padding:18px 18px 0;overflow:hidden;max-width:420px;margin:0 auto;width:100%}
+.van img{width:100%;height:auto}
+.promise{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.promise div{border:1px solid rgba(255,255,255,.22);border-radius:8px;padding:12px;font-size:.88rem;font-weight:700;line-height:1.3;display:flex;gap:8px;align-items:flex-start}
+.promise svg{flex:none;margin-top:1px}
+
+/* discount */
+.disc{background:var(--blue);color:var(--white);padding:44px 0;
+  background-image:repeating-linear-gradient(-45deg,rgba(255,255,255,.045) 0 22px,transparent 22px 44px)}
+.disc .grid{display:grid;gap:22px;align-items:center}
+.ten{font-size:5.4rem;font-weight:900;line-height:.85;letter-spacing:-.05em;color:var(--volt)}
+.ten small{font-size:1.2rem;letter-spacing:.14em;text-transform:uppercase;display:block;color:var(--white);margin-top:12px;font-weight:800}
+.who{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.who li{background:rgba(8,26,64,.55);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:9px 16px;font-weight:700;font-size:.95rem}
+
+/* work */
+.work{background:var(--paper)}
+.gal{display:grid;gap:16px;margin-top:28px}
+.gal figure{margin:0;background:var(--white);border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+.gal img{width:100%;height:250px;object-fit:cover}
+.gal figcaption{padding:13px 16px;font-size:.93rem;font-weight:700;color:var(--ink);border-top:4px solid var(--volt)}
+
+/* area */
+.area .grid{display:grid;gap:26px}
+.pin{display:flex;gap:14px;align-items:flex-start;background:var(--blue-soft);border-radius:10px;padding:18px;margin-top:22px}
+.pin svg{flex:none}
+.pin b{display:block;font-size:1.05rem}
+.pin span{color:var(--body);font-size:.95rem}
+.towns{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.towns li{font-size:.86rem;font-weight:600;color:var(--body);border:1px solid var(--line);border-radius:5px;padding:5px 9px;background:var(--white)}
+.towns li.home{background:var(--navy);color:var(--white);border-color:var(--navy)}
+
+/* contact */
+.contact{background:var(--navy);color:var(--white);padding-bottom:0;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:34px 34px}
+.contact .eyebrow{color:var(--volt)}
+.contact .grid{display:grid;gap:28px}
+.bigtel{display:block;margin-top:18px;font-size:clamp(2.5rem,12.5vw,4.6rem);font-weight:900;letter-spacing:-.04em;line-height:1;color:var(--volt);text-decoration:none;min-height:48px}
+.contact .sub{color:#d5def2}
+.rows{list-style:none;margin:0;padding:0;background:var(--white);color:var(--ink);border-radius:12px;overflow:hidden}
+.rows li{display:grid;grid-template-columns:44px 1fr;gap:6px;align-items:center;padding:14px 16px;border-top:1px solid var(--line);min-height:64px}
+.rows li:first-child{border-top:0}
+.rows small{display:block;font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#56627f}
+.rows a,.rows span.v{font-weight:700;color:var(--ink);text-decoration:none;font-size:1rem;display:inline-block;padding:4px 0;overflow-wrap:anywhere}
+.rows a{color:var(--blue);min-height:44px;display:inline-flex;align-items:center}
+.foot{margin-top:52px;border-top:1px solid rgba(255,255,255,.18);padding:22px 0 30px;font-size:.88rem;color:#c3cde6}
+.foot .wrap{display:grid;gap:8px}
+.foot strong{color:var(--white)}
+
+@media (min-width:620px){
+  .strip .lic{display:inline}
+  .cta{flex-direction:row;flex-wrap:wrap}
+  .cards{grid-template-columns:1fr 1fr}
+  .facts ul{grid-template-columns:repeat(4,1fr)}
+  .facts li,.facts li:nth-child(even){padding:24px 18px;border-bottom:0;border-left:1px solid rgba(255,255,255,.2)}
+  .facts li:first-child{border-left:0;padding-left:0}
+  .gal{grid-template-columns:1fr 1fr}
+  .emerg{grid-template-columns:1fr auto;padding:22px 26px}
+  .duo{grid-template-columns:1fr 1fr}
+}
+@media (min-width:940px){
+  body{font-size:18px}
+  .wrap{padding:0 32px}
+  section{padding:92px 0}
+  .head .logo img{width:190px}
+  .nav{display:flex;gap:28px;margin-left:auto;margin-right:12px}
+  .nav a{color:var(--ink);text-decoration:none;font-weight:700;font-size:.95rem;min-height:44px;display:inline-flex;align-items:center;border-bottom:3px solid transparent}
+  .nav a:hover{border-bottom-color:var(--volt)}
+  .hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:54px;align-items:center;padding-top:70px;padding-bottom:78px}
+  .shot{margin:0}
+  .shot img{height:520px;border-radius:12px;object-position:62% 30%}
+  .shot::before{left:-14px;right:auto;top:26px;bottom:26px;width:8px;height:auto;background:repeating-linear-gradient(-45deg,var(--volt) 0 14px,var(--navy2) 14px 28px);border-radius:4px}
+  .tag{left:-34px;bottom:34px;font-size:.92rem;padding:14px 18px}
+  .cards{grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+  .card{padding:28px 26px 24px}
+  .power .grid{grid-template-columns:.95fr 1.05fr;gap:64px;align-items:center}
+  .why .grid{grid-template-columns:1.2fr .8fr;gap:70px;align-items:center}
+  .disc .grid{grid-template-columns:auto 1fr;gap:60px}
+  .disc{padding:60px 0}
+  .ten{font-size:8rem}
+  .gal{gap:24px;margin-top:40px}
+  .gal img{height:380px}
+  .area .grid{grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+  .contact .grid{grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
+  .contact{padding-top:92px}
+  .foot{margin-top:84px}
+  .foot .wrap{grid-template-columns:1fr auto;align-items:center}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="strip">
+  <div class="wrap">
+    <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#081a40" d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg>
+    <span>24-hour emergency service, seven days a week<span class="lic"> &nbsp;·&nbsp; TECL# 32445</span></span>
+  </div>
+</div>
+
+<header class="head light">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Complete Electrical Solutions, top of page"><img src="img/logo.png" alt="Complete Electrical Solutions logo" width="359" height="120"></a>
+    <nav class="nav" aria-label="Page sections">
+      <a href="#services">Services</a>
+      <a href="#generators">Generators</a>
+      <a href="#why">Why us</a>
+      <a href="#area">Service area</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="callsm" href="tel:281-272-6125">
+      <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffc61a" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+      281-272-6125
+    </a>
+  </div>
+</header>
+
+<main id="main">
+<div class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Complete Electrical Solutions · Since 2016</p>
+      <h1>Electricians and <em>generator installers</em> for Pearland, Texas</h1>
+      <p class="lede">Residential and commercial electrical work across the greater Houston area, from small repairs to major reworks. Licensed, insured, and free estimates.</p>
+      <div class="cta">
+        <a class="btn btn-volt" href="tel:281-272-6125">
+          <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path fill="#081a40" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          <span><small>Call for a free estimate</small>281-272-6125</span>
+        </a>
+        <a class="btn btn-ghost" href="mailto:Office@completeelectricalsolutionstx.com">Email the office</a>
+      </div>
+      <ul class="ticks">
+        <li><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#ffc61a"/><path d="m7 12.5 3.2 3.2L17 9" fill="none" stroke="#081a40" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Lifetime workmanship guarantee</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#ffc61a"/><path d="m7 12.5 3.2 3.2L17 9" fill="none" stroke="#081a40" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>No work done without confirming costs first</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#ffc61a"/><path d="m7 12.5 3.2 3.2L17 9" fill="none" stroke="#081a40" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Sales and installation of Generac generators</li>
+      </ul>
+    </div>
+    <div class="shot">
+      <img src="img/07.jpg" alt="A technician in a Complete Electrical Solutions shirt working beside a white standby generator in a garden" width="768" height="600">
+      <p class="tag"><span>Licensed in Texas</span>TMEL# 388338 · TECL# 32445</p>
+    </div>
+  </div>
+</div>
+
+<div class="facts">
+  <div class="wrap">
+    <ul>
+      <li><b>2016</b><span>Serving Pearland since</span></li>
+      <li><b>24/7</b><span>Emergency service</span></li>
+      <li><b>Free</b><span>Estimates on every job</span></li>
+      <li><b>10%</b><span>Discount for those who serve</span></li>
+    </ul>
+  </div>
+</div>
+
+<section class="services light" id="services">
+  <div class="wrap">
+    <p class="eyebrow">What we do</p>
+    <h2>A full range of electrical services, for homes and businesses</h2>
+    <p class="sub">Trusted, certified and licensed technicians who are professional and on time.</p>
+
+    <div class="cards">
+      <article class="card gen">
+        <span class="num">01</span>
+        <div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffc61a" d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg></div>
+        <h3>Generators</h3>
+        <ul><li>Generator install</li><li>Transfer switch install</li><li>Generator maintenance</li></ul>
+      </article>
+      <article class="card">
+        <span class="num">02</span>
+        <div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2" fill="none" stroke="#0b3ea8" stroke-width="2"/><path d="M9 7h2v4H9zM13 7h2v4h-2zM9 13h2v4H9zM13 13h2v4h-2z" fill="#0b3ea8"/></svg></div>
+        <h3>Panels and circuits</h3>
+        <ul><li>Electrical panel upgrades</li><li>Dedicated 120 to 220 volt circuits</li><li>Disconnect and A/C disconnect</li></ul>
+      </article>
+      <article class="card">
+        <span class="num">03</span>
+        <div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#0b3ea8" stroke-width="2"/><path d="m15.5 15.5 5.5 5.5" stroke="#0b3ea8" stroke-width="2.6" stroke-linecap="round"/><path d="M11.5 6.5 8 11h2.5l-.6 3.5L13.5 10H11z" fill="#0b3ea8"/></svg></div>
+        <h3>Repairs and safety</h3>
+        <ul><li>Electrical troubleshooting</li><li>Electrical safety inspection</li><li>Rewiring</li></ul>
+      </article>
+      <article class="card">
+        <span class="num">04</span>
+        <div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a6.5 6.5 0 0 0-4 11.6V17h8v-2.900A6.5 6.5 0 0 0 12 2.500z" fill="none" stroke="#0b3ea8" stroke-width="2" stroke-linejoin="round"/><path d="M9 20h6M10 22.300h4" stroke="#0b3ea8" stroke-width="2" stroke-linecap="round"/></svg></div>
+        <h3>Lighting and fixtures</h3>
+        <ul><li>Indoor and outdoor lighting</li><li>Ceiling fan installation</li><li>Dimmers, switches and plugs</li></ul>
+      </article>
+      <article class="card">
+        <span class="num">05</span>
+        <div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="10" height="18" rx="2" fill="none" stroke="#0b3ea8" stroke-width="2"/><path d="M9.800 7 7 12h2l-.6 4 3.100-5H9.300z" fill="#0b3ea8"/><path d="M14 9h2.500a2 2 0 0 1 2 2v5.500a1.500 1.500 0 0 0 3 0V8l-2.500-2.500" fill="none" stroke="#0b3ea8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>EV charging</h3>
+        <ul><li>EV charging station</li></ul>
+      </article>
+      <article class="card">
+        <span class="num">06</span>
+        <div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.500 12 4l9 7.500" fill="none" stroke="#0b3ea8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.500 10v10h13V10" fill="none" stroke="#0b3ea8" stroke-width="2" stroke-linejoin="round"/><path d="M10 20v-6h4v6" fill="none" stroke="#0b3ea8" stroke-width="2" stroke-linejoin="round"/></svg></div>
+        <h3>Remodels and underground</h3>
+        <ul><li>Electrical remodeling and renovation</li><li>Underground trenching and boring</li></ul>
+      </article>
+    </div>
+
+    <div class="emerg">
+      <div>
+        <strong>Power out or something not right?</strong>
+        <p>24 hr emergency services are available seven days a week.</p>
+      </div>
+      <a class="btn btn-navy" href="tel:281-272-6125">Call 281-272-6125</a>
+    </div>
+  </div>
+</section>
+
+<section class="power light" id="generators">
+  <div class="wrap grid">
+    <div class="frame">
+      <img src="img/06.jpg" alt="Commercial electrical room with an open breaker panel, a large grey distribution cabinet and a transformer" width="760" height="614" loading="lazy">
+    </div>
+    <div>
+      <p class="eyebrow">Backup power</p>
+      <h2>Keep the lights on when the grid goes down</h2>
+      <p class="sub">We specialize in the sales and installation of Generac generators and transfer switches, for residential and commercial properties.</p>
+      <div class="duo">
+        <div>
+          <h3>Generac generators</h3>
+          <p>Installed to power your home or business during power outages.</p>
+        </div>
+        <div>
+          <h3>Transfer switches</h3>
+          <p>Connect the main power grid with a backup generator for a smooth transition of electricity during an outage.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap grid">
+    <div>
+      <p class="eyebrow">Why choose us</p>
+      <h2>Done right the first time, to national and local electrical code</h2>
+      <ol>
+        <li>Safety and honesty are our priorities.</li>
+        <li>Quick response to inquiries, and arriving on time for scheduled appointments.</li>
+        <li>Transparent pricing. No work is done without confirming costs with you first.</li>
+        <li>Uniformed technicians who wear shoe covers and clean up the job site at the end of every work day.</li>
+        <li>Each team member is trained, certified, licensed and insured.</li>
+      </ol>
+    </div>
+    <div>
+      <div class="van">
+        <img src="img/01.jpg" alt="Rear of the blue Complete Electrical Solutions van, lettered Residential and Commercial with the phone number 281-272-6125" width="832" height="928" loading="lazy">
+      </div>
+      <div class="promise">
+        <div><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffc61a" d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg>Upfront pricing</div>
+        <div><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffc61a" d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg>Same-day services</div>
+        <div><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffc61a" d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg>100% satisfaction guarantee</div>
+        <div><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffc61a" d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg>Certified technicians</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="disc">
+  <div class="wrap grid">
+    <p class="ten">10%<small>Exclusive discount</small></p>
+    <div>
+      <h2 style="font-size:clamp(1.4rem,4.6vw,2rem)">Our thanks to the people who serve the community</h2>
+      <ul class="who" style="margin-top:18px">
+        <li>Veterans</li><li>Active duty military</li><li>Police officers</li><li>Firefighters</li><li>Senior citizens</li><li>Teachers</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<section class="work light" id="work">
+  <div class="wrap">
+    <p class="eyebrow">On the job</p>
+    <h2>Work we are proud to put our name on</h2>
+    <p class="sub">We don't cut corners, and we don't rig things up to save time.</p>
+    <div class="gal">
+      <figure>
+        <img src="img/08.jpg" alt="A neatly wired breaker panel fitted between the wall studs of a building under construction" width="768" height="600" loading="lazy">
+        <figcaption>Breaker panel in new construction</figcaption>
+      </figure>
+      <figure style="display:grid;align-content:center;background:var(--navy);border-color:var(--navy);color:#fff;padding:28px 24px">
+        <svg width="46" height="46" viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffc61a" d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg>
+        <p style="font-size:1.45rem;font-weight:800;line-height:1.2;margin-top:14px;letter-spacing:-.02em">From lights not working to a total loss of power, we will restore your daily life.</p>
+        <p style="margin-top:14px;color:#d5def2;font-size:.98rem">Residential and commercial customers across the greater Houston area.</p>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="area light" id="area">
+  <div class="wrap grid">
+    <div>
+      <p class="eyebrow">Service area</p>
+      <h2>Pearland and the entire greater Houston area</h2>
+      <p class="sub">We are happy to come out to your location. Find your city in the list.</p>
+      <div class="pin">
+        <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z" fill="#0b3ea8"/><circle cx="12" cy="9" r="2.600" fill="#ffc61a"/></svg>
+        <div><b>Based in Pearland</b><span>1135 W. Brompton Dr, Pearland, TX 77584</span></div>
+      </div>
+    </div>
+    <ul class="towns">
+      <li class="home">Pearland</li><li>Alief</li><li>Atascocita</li><li>Baytown</li><li>Bellaire</li><li>Braeswood</li><li>Brookside Village</li><li>Bunker Hill</li><li>Champions</li><li>Channelview</li><li>Cinco Ranch</li><li>Clear Creek</li><li>Clear Lake City</li><li>Clear Lake Shores</li><li>Cypress</li><li>Deer Park</li><li>El Lago</li><li>Energy Corridor</li><li>Fondren Southwest</li><li>Fresno</li><li>Friendswood</li><li>Galena Park</li><li>Galleria</li><li>Highlands</li><li>Houston</li><li>Houston Heights</li><li>Humble</li><li>Hunters Creek</li><li>Jacinto City</li><li>Jersey Village</li><li>Katy</li><li>Kemah</li><li>Klein</li><li>La Porte</li><li>League City</li><li>Manvel</li><li>Meadows Place</li><li>Med Center</li><li>Memorial Villages</li><li>Meyerland</li><li>Midtown</li><li>Missouri City</li><li>Montrose</li><li>Morgan’s Point</li><li>Nassau Bay</li><li>New Territory</li><li>North Shore</li><li>Pasadena</li><li>Piney Point</li><li>Rice Village</li><li>Richmond</li><li>River Oaks</li><li>Rosharon</li><li>Seabrook</li><li>Shoreacres</li><li>South Shore Harbor</li><li>Southside Place</li><li>Spring</li><li>Spring Branch</li><li>Spring Valley</li><li>Stafford</li><li>Sugar Land</li><li>Summerwood</li><li>Taylor Lake</li><li>Tomball</li><li>Webster</li><li>West Houston</li><li>West University Place</li><li>Westbury</li><li>Westchase District</li>
+    </ul>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap grid">
+    <div>
+      <p class="eyebrow">Schedule a free consultation</p>
+      <h2>Call us today for a free estimate</h2>
+      <a class="bigtel" href="tel:281-272-6125">281-272-6125</a>
+      <p class="sub" style="margin-top:16px">Emergency service is available 24 hours a day, seven days a week.</p>
+    </div>
+    <ul class="rows light">
+      <li>
+        <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path fill="#0b3ea8" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+        <div><small>Phone</small><a href="tel:281-272-6125">281-272-6125</a></div>
+      </li>
+      <li>
+        <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.500" y="5" width="19" height="14" rx="2" fill="none" stroke="#0b3ea8" stroke-width="2"/><path d="m3.500 7 8.500 6 8.500-6" fill="none" stroke="#0b3ea8" stroke-width="2"/></svg>
+        <div><small>Email</small><a href="mailto:Office@completeelectricalsolutionstx.com">Office@completeelectricalsolutionstx.com</a></div>
+      </li>
+      <li>
+        <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z" fill="#0b3ea8"/><circle cx="12" cy="9" r="2.600" fill="#fff"/></svg>
+        <div><small>Location</small><span class="v">1135 W. Brompton Dr, Pearland, TX 77584</span></div>
+      </li>
+      <li>
+        <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.500 4 5.500v6c0 5 3.400 8.600 8 10 4.600-1.400 8-5 8-10v-6z" fill="none" stroke="#0b3ea8" stroke-width="2" stroke-linejoin="round"/><path d="m8.500 12 2.500 2.500 4.500-5" fill="none" stroke="#0b3ea8" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div><small>Licenses</small><span class="v">Master Electrician TMEL# 388338<br>TX Electrical Contractor TECL# 32445</span></div>
+      </li>
+    </ul>
+  </div>
+  <footer class="foot">
+    <div class="wrap">
+      <p><strong>Complete Electrical Solutions</strong> · Pearland, Texas · Licensed and insured</p>
+      <p>Demo concept. Not the live website of Complete Electrical Solutions.</p>
+    </div>
+  </footer>
+</section>
+</main>
+</body>
+</html>
