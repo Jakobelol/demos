@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nova Hair Salon | Hair Salon in Sugar Land, TX</title>
+<meta name="description" content="Nova Hair Salon on Southwest Freeway in Sugar Land: cuts, colour, highlights, balayage, keratin, waxing and kids' cuts. Call (713) 299-4025.">
+<style>
+  :root {
+    --ink: #24261c;
+    --olive: #434a32;
+    --olive-deep: #2e3323;
+    --lilac: #ecebf3;
+    --lilac-2: #dedcea;
+    --paper: #fbfaf7;
+    --gold: #8a6a2f;
+    --gold-soft: #c9a96a;
+    --muted: #55584c;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  a { color: inherit; }
+  a:focus-visible, .btn:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+  .serif { font-family: Georgia, "Palatino Linotype", "Book Antiqua", serif; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 22px; }
+  .skip { position: absolute; left: -9999px; }
+  .skip:focus { left: 12px; top: 12px; background: #fff; padding: 10px 14px; z-index: 10; }
+
+  /* Header */
+  header.top {
+    background: var(--paper);
+    border-bottom: 1px solid var(--lilac-2);
+  }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 64px; gap: 12px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+  .brand svg { width: 30px; height: 30px; flex: none; }
+  .brand span { font-family: Georgia, serif; letter-spacing: .18em; text-transform: uppercase; font-size: 15px; color: var(--olive-deep); }
+  .top-call {
+    display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px;
+    color: var(--olive-deep); font-weight: 600; text-decoration: none; font-size: 15px;
+    border: 1px solid var(--olive); border-radius: 999px;
+  }
+  .top-call:hover { background: var(--olive); color: #fff; }
+
+  /* Hero */
+  .hero {
+    position: relative; overflow: hidden;
+    background:
+      radial-gradient(circle at 85% 20%, rgba(201,169,106,.22), transparent 45%),
+      radial-gradient(circle at 10% 90%, rgba(67,74,50,.10), transparent 50%),
+      linear-gradient(180deg, var(--lilac) 0%, var(--paper) 100%);
+    padding: 56px 0 64px;
+    text-align: center;
+  }
+  .hero .star-big { width: 120px; height: 120px; margin: 0 auto 18px; display: block; }
+  .eyebrow { text-transform: uppercase; letter-spacing: .28em; font-size: 12.5px; color: var(--gold); font-weight: 600; margin: 0 0 12px; }
+  .hero h1 {
+    font-family: Georgia, "Palatino Linotype", serif; font-weight: normal;
+    font-size: clamp(38px, 10vw, 68px); line-height: 1.05; margin: 0 0 6px;
+    letter-spacing: .06em; text-transform: uppercase; color: var(--olive-deep);
+  }
+  .tagline { font-family: Georgia, serif; font-style: italic; font-size: 20px; color: var(--gold); margin: 0 0 18px; }
+  .rule { width: 160px; height: 1px; background: var(--gold-soft); margin: 0 auto 18px; border: 0; }
+  .hero p.lead { max-width: 34em; margin: 0 auto 28px; color: var(--muted); }
+  .actions { display: flex; flex-direction: column; gap: 12px; align-items: center; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    min-height: 52px; padding: 0 28px; border-radius: 999px;
+    font-weight: 600; text-decoration: none; font-size: 17px; width: 100%; max-width: 320px;
+  }
+  .btn svg { width: 20px; height: 20px; }
+  .btn-main { background: var(--olive-deep); color: #fff; }
+  .btn-main:hover { background: var(--olive); }
+  .btn-ghost { border: 1.5px solid var(--olive-deep); color: var(--olive-deep); background: transparent; }
+  .btn-ghost:hover { background: rgba(67,74,50,.08); }
+
+  /* Quick facts band */
+  .band { background: var(--olive-deep); color: #f4f2ea; }
+  .band .wrap { display: grid; gap: 0; padding-top: 6px; padding-bottom: 6px; }
+  .fact { display: flex; gap: 14px; align-items: flex-start; padding: 18px 0; border-bottom: 1px solid rgba(255,255,255,.12); }
+  .fact:last-child { border-bottom: 0; }
+  .fact svg { width: 26px; height: 26px; flex: none; margin-top: 2px; color: var(--gold-soft); }
+  .fact h2 { font-size: 12.5px; letter-spacing: .22em; text-transform: uppercase; margin: 0 0 2px; color: var(--gold-soft); font-weight: 600; }
+  .fact p { margin: 0; }
+  .fact a { color: #fff; text-decoration-color: var(--gold-soft); text-underline-offset: 3px; }
+
+  /* Sections */
+  section.block { padding: 64px 0; }
+  .sec-head { text-align: center; margin-bottom: 34px; }
+  .sec-head h2 { font-family: Georgia, serif; font-weight: normal; font-size: clamp(30px, 7vw, 42px); margin: 0 0 6px; color: var(--olive-deep); }
+  .sec-head p { margin: 0 auto; color: var(--muted); max-width: 32em; }
+
+  /* Price menu */
+  .menus { display: grid; gap: 22px; }
+  .menu-card {
+    background: #fff; border: 1px solid var(--lilac-2); border-radius: 18px;
+    padding: 26px 22px; box-shadow: 0 10px 30px -22px rgba(36,38,28,.45);
+  }
+  .menu-card.lilac { background: var(--lilac); border-color: var(--lilac-2); }
+  .menu-card > h3 {
+    font-family: Georgia, serif; font-weight: normal; text-transform: uppercase;
+    letter-spacing: .2em; font-size: 18px; margin: 0 0 4px; color: var(--olive-deep);
+    display: flex; align-items: center; gap: 10px;
+  }
+  .menu-card > h3 svg { width: 20px; height: 20px; color: var(--gold); }
+  .menu-card > .note { margin: 0 0 14px; color: var(--muted); font-size: 15px; }
+  .group { padding: 14px 0 6px; border-top: 1px dashed #c7c4d6; }
+  .group:first-of-type { border-top: 0; }
+  .group h4 { margin: 0 0 6px; font-size: 13px; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
+  .row { display: flex; align-items: baseline; gap: 10px; padding: 4px 0; }
+  .row .name { flex: 1 1 auto; }
+  .row .name small { display: block; color: var(--muted); font-size: 14px; line-height: 1.4; }
+  .row .price { white-space: nowrap; font-family: Georgia, serif; font-size: 17px; color: var(--olive-deep); text-align: right; }
+  .row .price em { font-style: normal; font-size: 13px; color: var(--muted); font-family: "Segoe UI", system-ui, sans-serif; }
+  .legend { font-size: 14px; color: var(--muted); margin: 18px 0 0; text-align: center; }
+  .seniors {
+    margin: 28px auto 0; max-width: 560px; text-align: center;
+    background: linear-gradient(135deg, var(--olive-deep), var(--olive));
+    color: #fff; border-radius: 18px; padding: 22px;
+  }
+  .seniors strong { display: block; font-family: Georgia, serif; font-size: 26px; font-weight: normal; color: #f1dfb6; }
+
+  /* Visit */
+  .visit { background: var(--lilac); }
+  .visit-grid { display: grid; gap: 22px; }
+  .panel { background: #fff; border-radius: 18px; padding: 26px 22px; border: 1px solid var(--lilac-2); }
+  .panel h3 { font-family: Georgia, serif; font-weight: normal; font-size: 24px; margin: 0 0 12px; color: var(--olive-deep); }
+  .hours { width: 100%; border-collapse: collapse; }
+  .hours th, .hours td { text-align: left; padding: 9px 0; border-bottom: 1px solid var(--lilac-2); font-weight: normal; }
+  .hours td { text-align: right; }
+  .hours tr:last-child th, .hours tr:last-child td { border-bottom: 0; }
+  address { font-style: normal; margin-bottom: 18px; }
+  .panel .btn { max-width: none; }
+
+  /* Footer */
+  footer { background: var(--ink); color: #d9d8cf; padding: 34px 0 40px; text-align: center; font-size: 15px; }
+  footer .star-small { width: 26px; height: 26px; color: var(--gold-soft); }
+  footer p { margin: 8px 0; }
+  footer a { color: #fff; }
+
+  .top-call .num { display: none; }
+  .brand span { white-space: nowrap; font-size: 14px; letter-spacing: .14em; }
+  @media (max-width: 479px) {
+    .row { flex-wrap: wrap; gap: 0 10px; }
+    .row .name { flex: 1 1 60%; }
+    .row .price { margin-left: auto; }
+  }
+  @media (min-width: 480px) {
+    .top-call .num { display: inline; }
+    .brand span { font-size: 15px; letter-spacing: .18em; }
+  }
+  @media (min-width: 760px) {
+    .actions { flex-direction: row; justify-content: center; }
+    .btn { width: auto; }
+    .band .wrap { grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .fact { border-bottom: 0; padding: 24px 0; }
+    .menus { grid-template-columns: 1.15fr 1fr; align-items: start; }
+    .visit-grid { grid-template-columns: 1fr 1fr; }
+    .hero { padding: 80px 0 90px; }
+    .hero .star-big { width: 140px; height: 140px; }
+    .menu-card, .panel { padding: 32px; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#prices">Skip to prices</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="star" viewBox="0 0 100 100">
+      <g fill="currentColor">
+        <path d="M50 2 L54 42 L50 50 L46 42 Z"/><path d="M50 98 L46 58 L50 50 L54 58 Z"/>
+        <path d="M2 50 L42 46 L50 50 L42 54 Z"/><path d="M98 50 L58 54 L50 50 L58 46 Z"/>
+        <path d="M16 16 L45 43 L50 50 L43 45 Z"/><path d="M84 84 L55 57 L50 50 L57 55 Z"/>
+        <path d="M84 16 L57 45 L50 50 L55 43 Z"/><path d="M16 84 L43 55 L50 50 L45 57 Z"/>
+        <path d="M50 14 L52 44 L50 50 L48 44 Z" transform="rotate(22.5 50 50)"/>
+        <path d="M50 14 L52 44 L50 50 L48 44 Z" transform="rotate(67.5 50 50)"/>
+        <path d="M50 14 L52 44 L50 50 L48 44 Z" transform="rotate(112.5 50 50)"/>
+        <path d="M50 14 L52 44 L50 50 L48 44 Z" transform="rotate(157.5 50 50)"/>
+        <path d="M50 14 L52 44 L50 50 L48 44 Z" transform="rotate(202.5 50 50)"/>
+        <path d="M50 14 L52 44 L50 50 L48 44 Z" transform="rotate(247.5 50 50)"/>
+        <path d="M50 14 L52 44 L50 50 L48 44 Z" transform="rotate(292.5 50 50)"/>
+        <path d="M50 14 L52 44 L50 50 L48 44 Z" transform="rotate(337.5 50 50)"/>
+      </g>
+      <circle cx="50" cy="50" r="5" fill="#fff"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Nova Hair Salon, back to top">
+      <svg style="color:#434a32" aria-hidden="true"><use href="#star"/></svg>
+      <span>Nova Hair Salon</span>
+    </a>
+    <a class="top-call" href="tel:+17132994025" aria-label="Call (713) 299-4025">Call<span class="num">&nbsp;(713) 299-4025</span></a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <svg class="star-big" style="color:#434a32" aria-hidden="true"><use href="#star"/></svg>
+      <p class="eyebrow">Hair salon &middot; Sugar Land, Texas</p>
+      <h1>Nova Hair Salon</h1>
+      <p class="tagline">Shine like a star</p>
+      <hr class="rule">
+      <p class="lead">Cuts, colour, highlights, balayage, keratin and Brazilian blow dry, updos, waxing and kids' cuts, on Southwest Freeway in Sugar Land. Every price is right here on the page.</p>
+      <div class="actions">
+        <a class="btn btn-main" href="tel:+17132994025">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+          Call to book
+        </a>
+        <a class="btn btn-ghost" href="https://www.novasalonsugarlandtx.com/s/appointments">Book online</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="band">
+    <div class="wrap">
+      <div class="fact">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+        <div><h2>Find us</h2><p>19875 Southwest Freeway, Suite 105<br>Sugar Land, TX 77479</p></div>
+      </div>
+      <div class="fact">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        <div><h2>Open</h2><p>Mon 10&ndash;6 &middot; Tue&ndash;Fri 10&ndash;7<br>Sat 9&ndash;4 &middot; Sun by appointment</p></div>
+      </div>
+      <div class="fact">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+        <div><h2>Call</h2><p><a href="tel:+17132994025">(713) 299-4025</a></p></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="block" id="prices" aria-labelledby="prices-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="prices-h">Services &amp; prices</h2>
+        <p>Where a price changes with hair length, it is shown as Short / Mid / Long.</p>
+      </div>
+
+      <div class="menus">
+        <article class="menu-card lilac" aria-labelledby="ladies-h">
+          <h3 id="ladies-h"><svg aria-hidden="true"><use href="#star"/></svg>Ladies</h3>
+          <p class="note">Cut, colour and care</p>
+
+          <div class="group">
+            <h4>NovaStar</h4>
+            <div class="row"><span class="name">Shampoo, cut &amp; blow dry</span><span class="price">$38 <em>S</em> &middot; $43 <em>M</em> &middot; $45+ <em>L</em></span></div>
+          </div>
+          <div class="group">
+            <h4>Nova Express</h4>
+            <div class="row"><span class="name">Shampoo, blow dry &amp; style</span><span class="price">$21 <em>S</em> &middot; $30 <em>M</em> &middot; $35+ <em>L</em></span></div>
+            <div class="row"><span class="name">Add-on roller set</span><span class="price">$20+</span></div>
+          </div>
+          <div class="group">
+            <h4>New Nova &middot; Colour</h4>
+            <div class="row"><span class="name">Root touch-up</span><span class="price">$70</span></div>
+            <div class="row"><span class="name">All-over colour</span><span class="price">$75 &middot; $90 &middot; $110+</span></div>
+            <div class="row"><span class="name">Partial highlights</span><span class="price">$90 &middot; $110 &middot; $125+</span></div>
+            <div class="row"><span class="name">Full highlights</span><span class="price">$120 &middot; $145 &middot; $160+</span></div>
+            <div class="row"><span class="name">Balayage / ombr&eacute;<small>Mid / Long</small></span><span class="price">$185 &middot; $225+</span></div>
+          </div>
+          <div class="group">
+            <h4>NovaShine &middot; Treatments</h4>
+            <div class="row"><span class="name">Hair treatments</span><span class="price">$40 &middot; $45 &middot; $55+</span></div>
+          </div>
+          <div class="group">
+            <h4>NovaMiracles</h4>
+            <div class="row"><span class="name">Perms</span><span class="price">$65 &middot; $90 &middot; $120+</span></div>
+            <div class="row"><span class="name">Brazilian blow dry</span><span class="price">$165 &middot; $230 &middot; $275</span></div>
+            <div class="row"><span class="name">Keratin treatments</span><span class="price">$150 &middot; $175 &middot; $185+</span></div>
+          </div>
+          <div class="group">
+            <h4>NovaWax</h4>
+            <div class="row"><span class="name">Eyebrow</span><span class="price">$10</span></div>
+            <div class="row"><span class="name">Lip</span><span class="price">$6</span></div>
+            <div class="row"><span class="name">Chin</span><span class="price">$8</span></div>
+            <div class="row"><span class="name">Underarm</span><span class="price">$24</span></div>
+            <div class="row"><span class="name">Combo: eyebrow &amp; lip</span><span class="price">$12</span></div>
+          </div>
+          <div class="group">
+            <h4>Special occasions &middot; by appointment only</h4>
+            <div class="row"><span class="name">Updo</span><span class="price">$90+</span></div>
+            <div class="row"><span class="name">Makeup</span><span class="price">$95+</span></div>
+            <div class="row"><span class="name">Hair extensions</span><span class="price">By appointment</span></div>
+          </div>
+        </article>
+
+        <div>
+          <article class="menu-card" aria-labelledby="gents-h">
+            <h3 id="gents-h"><svg aria-hidden="true"><use href="#star"/></svg>Gentlemen</h3>
+            <p class="note">Cuts, colour and a proper hot towel</p>
+            <div class="group">
+              <h4>CasaNova</h4>
+              <div class="row"><span class="name">Shampoo, cut &amp; style<small>with hot towel treatment</small></span><span class="price">$25</span></div>
+            </div>
+            <div class="group">
+              <h4>Extras</h4>
+              <div class="row"><span class="name">Beard trim</span><span class="price">$10</span></div>
+              <div class="row"><span class="name">Men's colour</span><span class="price">$55</span></div>
+              <div class="row"><span class="name">Men's highlights</span><span class="price">$80</span></div>
+            </div>
+            <div class="group">
+              <h4>Deluxe shampoo</h4>
+              <div class="row"><span class="name">15-minute shampoo with hot towel<small>Choice of deep-cleansing shampoo or detox treatment</small></span><span class="price">$18</span></div>
+            </div>
+          </article>
+
+          <article class="menu-card" style="margin-top:22px" aria-labelledby="kids-h">
+            <h3 id="kids-h"><svg aria-hidden="true"><use href="#star"/></svg>MiniNovas</h3>
+            <p class="note">Kids 10 and under: shampoo, cut, blow dry &amp; style</p>
+            <div class="row"><span class="name">Boys</span><span class="price">$22</span></div>
+            <div class="row"><span class="name">Girls</span><span class="price">$18+</span></div>
+          </article>
+        </div>
+      </div>
+
+      <div class="seniors">
+        <strong>Seniors: 25% off</strong>
+        NOVA Seniors get 25% off all services.
+      </div>
+      <p class="legend">Prices as published by the salon. A &ldquo;+&rdquo; means the price can be higher for longer or thicker hair.</p>
+    </div>
+  </section>
+
+  <section class="block visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="visit-h">Visit the salon</h2>
+        <p>Call to book a time, or book online.</p>
+      </div>
+      <div class="visit-grid">
+        <div class="panel">
+          <h3>Opening hours</h3>
+          <table class="hours">
+            <tbody>
+              <tr><th scope="row">Monday</th><td>10:00 AM &ndash; 6:00 PM</td></tr>
+              <tr><th scope="row">Tuesday &ndash; Friday</th><td>10:00 AM &ndash; 7:00 PM</td></tr>
+              <tr><th scope="row">Saturday</th><td>9:00 AM &ndash; 4:00 PM</td></tr>
+              <tr><th scope="row">Sunday</th><td>By appointment only</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="panel">
+          <h3>Where to find us</h3>
+          <address>
+            Nova Hair Salon<br>
+            19875 Southwest Freeway, Suite 105<br>
+            Sugar Land, TX 77479
+          </address>
+          <div class="actions" style="flex-direction:column;align-items:stretch">
+            <a class="btn btn-main" href="tel:+17132994025">Call (713) 299-4025</a>
+            <a class="btn btn-ghost" href="https://www.novasalonsugarlandtx.com/s/appointments">Book online</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <svg class="star-small" aria-hidden="true"><use href="#star"/></svg>
+    <p class="serif">Nova Hair Salon &middot; Shine like a star</p>
+    <p>19875 Southwest Freeway, Suite 105, Sugar Land, TX 77479 &middot; <a href="tel:+17132994025">(713) 299-4025</a></p>
+    <p>Demo concept. Not the live website of Nova Hair Salon.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>McKay's Automotive | Auto Repair in Spring &amp; The Woodlands, TX</title>
+<style>
+:root{--ink:#16181c;--coal:#202329;--steel:#2c3038;--red:#c8202b;--red-d:#a3141e;--paper:#f4f2ee;--muted:#4a4f58;--line:#dcd8d0}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+a{color:var(--red-d)}
+a:focus-visible,.btn:focus-visible{outline:3px solid #ffd23f;outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header.top{background:var(--ink);color:#fff;position:sticky;top:0;z-index:5;border-bottom:3px solid var(--red)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+header.top img{display:block;height:40px;width:auto}
+.callmini{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:6px;background:var(--red);color:#fff;text-decoration:none;font-weight:700;font-size:15px;white-space:nowrap}
+.callmini svg{width:18px;height:18px}
+.hero{position:relative;color:#fff;background:
+ repeating-linear-gradient(135deg,rgba(255,255,255,.035) 0 14px,transparent 14px 28px),
+ linear-gradient(160deg,#2a2e36 0%,#16181c 70%);overflow:hidden}
+.hero::after{content:"";position:absolute;right:-60px;bottom:-60px;width:320px;height:320px;border:28px solid rgba(200,32,43,.55);border-radius:50%;}
+.hero .wrap{position:relative;z-index:1;padding:56px 20px 64px}
+.kicker{display:inline-block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#ffb3b8;margin:0 0 14px}
+h1{font-size:clamp(34px,8.5vw,62px);line-height:1.04;margin:0 0 18px;font-weight:800;letter-spacing:-.02em;max-width:14ch}
+h1 span{color:#ff5a64}
+.lead{font-size:clamp(17px,2.4vw,20px);color:#e3e5ea;max-width:38ch;margin:0 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 24px;border-radius:8px;font-weight:800;font-size:18px;text-decoration:none}
+.btn svg{width:22px;height:22px;flex:none}
+.btn.red{background:var(--red);color:#fff;box-shadow:0 6px 0 var(--red-d)}
+.btn.ghost{border:2px solid #fff;color:#fff}
+.btn small{font-weight:600;opacity:.9;font-size:14px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border-bottom:1px solid var(--line)}
+.facts div{background:#fff;padding:18px 16px;text-align:center}
+.facts b{display:block;font-size:22px;color:var(--red-d);line-height:1.2}
+.facts span{font-size:14px;color:var(--muted)}
+section{padding:60px 0}
+h2{font-size:clamp(26px,5vw,38px);line-height:1.15;margin:0 0 10px;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0 0 30px;max-width:60ch}
+.cards{display:grid;grid-template-columns:1fr;gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px;border-top:4px solid var(--red)}
+.card svg{width:40px;height:40px;color:var(--red)}
+.card h3{margin:10px 0 6px;font-size:19px}
+.card p{margin:0;color:var(--muted);font-size:16px}
+.all{margin-top:28px;background:var(--coal);color:#e8e9ec;border-radius:10px;padding:22px}
+.all h3{margin:0 0 12px;color:#fff;font-size:18px}
+.all ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.all li{border:1px solid #4b505a;border-radius:999px;padding:5px 12px;font-size:14px}
+.band{background:var(--red);color:#fff}
+.band .wrap{display:grid;gap:22px}
+.band h2{color:#fff}
+.band p{margin:0;color:#fff;max-width:60ch}
+.locs{display:grid;gap:14px}
+.loc{background:#fff;color:var(--ink);border-radius:10px;padding:20px;display:flex;flex-direction:column;gap:6px}
+.loc h3{margin:0;font-size:20px}
+.loc a{font-size:24px;font-weight:800;text-decoration:none;color:var(--red-d);min-height:44px;display:inline-flex;align-items:center}
+.loc span{color:var(--muted);font-size:15px}
+.split{display:grid;gap:28px}
+.fleet{background:var(--coal);color:#fff;border-radius:12px;padding:26px;position:relative;overflow:hidden}
+.fleet h3{margin:0 0 8px;font-size:22px}
+.fleet p{margin:0;color:#d9dbe0}
+.fleet svg{position:absolute;right:-10px;top:-10px;width:120px;height:120px;color:rgba(255,255,255,.07)}
+.steps{counter-reset:s;list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.steps li{counter-increment:s;background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 16px 16px 64px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:16px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;display:grid;place-items:center}
+.steps b{display:block}
+.quotes{display:grid;gap:14px}
+blockquote{margin:0;background:#fff;border-left:5px solid var(--red);border-radius:0 10px 10px 0;padding:20px 22px;font-size:17px}
+blockquote footer{margin-top:10px;font-size:14px;color:var(--muted);font-weight:700}
+.hours{display:grid;gap:4px;font-size:18px}
+.hours b{color:var(--ink)}
+.cta{background:var(--ink);color:#fff;text-align:center}
+.cta h2{color:#fff}
+.cta p{color:#d9dbe0;margin:0 auto 26px;max-width:46ch}
+.cta .btns{justify-content:center}
+footer.site{background:#0e0f12;color:#b9bcc4;padding:28px 0;font-size:14px}
+footer.site p{margin:4px 0}
+@media (min-width:720px){
+ .facts{grid-template-columns:repeat(4,1fr)}
+ .cards{grid-template-columns:repeat(3,1fr)}
+ .band .wrap{grid-template-columns:1.1fr 1fr;align-items:center}
+ .locs{grid-template-columns:1fr 1fr}
+ .split{grid-template-columns:1fr 1fr;align-items:start}
+ .quotes{grid-template-columns:repeat(3,1fr)}
+ .hero .wrap{padding:96px 20px 104px}
+ .hero::after{width:520px;height:520px;right:-120px;bottom:-160px;border-width:44px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="wrap">
+  <a href="#top" aria-label="McKay's Automotive, back to top"><img src="img/logo.png" alt="McKay's Automotive" width="259" height="64"></a>
+  <a class="callmini" href="tel:+12814659410"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call us</a>
+ </div>
+</header>
+
+<main id="top">
+ <section class="hero" aria-labelledby="h1">
+  <div class="wrap">
+   <p class="kicker">Spring &amp; The Woodlands, TX</p>
+   <h1 id="h1">Your one-stop <span>auto repair</span> shop.</h1>
+   <p class="lead">Honest repairs and maintenance for all makes and models, at two neighborhood shops. Most repairs done in one business day.</p>
+   <div class="btns">
+    <a class="btn red" href="tel:+12814659410"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>The Woodlands <small>281-465-9410</small></a>
+    <a class="btn ghost" href="tel:+12813707900">Champions <small>281-370-7900</small></a>
+   </div>
+  </div>
+ </section>
+
+ <div class="facts" role="list">
+  <div role="listitem"><b>2</b><span>neighborhood locations</span></div>
+  <div role="listitem"><b>1 day</b><span>for most repairs</span></div>
+  <div role="listitem"><b>All</b><span>makes &amp; models</span></div>
+  <div role="listitem"><b>Free</b><span>check, no strings attached</span></div>
+ </div>
+
+ <section aria-labelledby="fix">
+  <div class="wrap">
+   <h2 id="fix">What we fix</h2>
+   <p class="sub">From a routine oil change to engine and transmission work, our technicians handle it with care, and tell you what needs doing now and what can wait.</p>
+   <div class="cards">
+    <article class="card">
+     <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="7"/><path d="M24 6v6M24 36v6M6 24h6M36 24h6"/></svg>
+     <h3>Brake repair</h3>
+     <p>Comprehensive brake repair and brake fluid flushes to keep you stopping safely.</p>
+    </article>
+    <article class="card">
+     <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M24 6c6 8 10 13 10 19a10 10 0 0 1-20 0c0-6 4-11 10-19z"/></svg>
+     <h3>Oil &amp; filter change</h3>
+     <p>Routine oil changes and the maintenance that keeps your car in great condition.</p>
+    </article>
+    <article class="card">
+     <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M24 4v40M8 14l32 20M8 34l32-20"/><circle cx="24" cy="24" r="4"/></svg>
+     <h3>Auto A/C repair</h3>
+     <p>Air conditioning, heating and cooling systems, for Texas summers and winters.</p>
+    </article>
+    <article class="card">
+     <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><circle cx="16" cy="24" r="9"/><circle cx="34" cy="24" r="6"/><path d="M16 15v-4M16 37v-4M7 24H3M34 18v-3M34 33v-3"/></svg>
+     <h3>Transmission &amp; driveline</h3>
+     <p>Driveline gear boxes need service, typically between 30,000 and 60,000 miles, before worn parts break.</p>
+    </article>
+    <article class="card">
+     <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M27 4 10 27h13l-3 17 18-24H24z"/></svg>
+     <h3>Starting, charging &amp; electrical</h3>
+     <p>Ignition, starting and charging, and electrical power problems diagnosed and fixed.</p>
+    </article>
+    <article class="card">
+     <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="10"/><path d="M24 14v20M14 24h20"/></svg>
+     <h3>Tires, steering &amp; suspension</h3>
+     <p>Tire mounting and balancing, steering, suspension and power steering service.</p>
+    </article>
+   </div>
+   <div class="all">
+    <h3>Also on the list</h3>
+    <ul>
+     <li>Engine cooling system</li><li>Fuel system</li><li>Fuel injector service</li><li>Fuel filter</li><li>Exhaust system</li><li>Drive train</li><li>Heating &amp; cooling</li><li>Fleet services</li>
+    </ul>
+   </div>
+  </div>
+ </section>
+
+ <section class="band" aria-labelledby="where">
+  <div class="wrap">
+   <div>
+    <h2 id="where">Two shops, one call away</h2>
+    <p>Pick the McKay's nearest you. Call ahead and we'll get your car in and back on the road quickly.</p>
+   </div>
+   <div class="locs">
+    <div class="loc">
+     <h3>The Woodlands</h3>
+     <a href="tel:+12814659410">281-465-9410</a>
+     <span>[Your shop address]</span>
+    </div>
+    <div class="loc">
+     <h3>Champions</h3>
+     <a href="tel:+12813707900">281-370-7900</a>
+     <span>[Your shop address]</span>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section aria-labelledby="how">
+  <div class="wrap split">
+   <div>
+    <h2 id="how">No pressure. Just straight answers.</h2>
+    <p class="sub">McKay's has built its reputation on honesty and integrity. Here is how a visit works.</p>
+    <ol class="steps">
+     <li><b>Call either shop</b>Tell us what your car is doing and pick a drop-off time.</li>
+     <li><b>We check it over</b>A free check, no strings attached.</li>
+     <li><b>You decide</b>We explain what needs fixing now and what can wait.</li>
+     <li><b>Back on the road</b>Most repairs are finished in one business day.</li>
+    </ol>
+   </div>
+   <div>
+    <div class="fleet">
+     <svg viewBox="0 0 48 48" fill="currentColor" aria-hidden="true"><path d="M4 12h24v20H4zM28 18h8l8 8v6H28z"/><circle cx="12" cy="36" r="5"/><circle cx="36" cy="36" r="5"/></svg>
+     <h3>Fleet services</h3>
+     <p>Quality fleet service for large and small accounts, with fleet and corporate pricing and flexible payment terms. With access to O.E.M. and other top-quality parts, we keep your vehicles working.</p>
+    </div>
+    <h2 style="margin-top:36px;font-size:26px" id="hrs">Hours</h2>
+    <div class="hours" aria-labelledby="hrs">
+     <div><b>Monday – Friday</b> 7:00am – 6:00pm</div>
+     <div><b>Saturday</b> 8:00am – 3:00pm</div>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section aria-labelledby="say" style="padding-top:0">
+  <div class="wrap">
+   <h2 id="say">What customers say</h2>
+   <p class="sub">From reviews shared on the McKay's website.</p>
+   <div class="quotes">
+    <blockquote>“I recommend your shop to everyone. I love the trustworthiness that you put forward. You don't push us to fix things that aren't urgent.”<footer>Debbier</footer></blockquote>
+    <blockquote>“This was a great experience. The atmosphere and the guys that work there made this a positive experience. Great attitudes. I will be back!”<footer>Mikep</footer></blockquote>
+    <blockquote>“They are always honest and straight forward. They go above and beyond. They will even tell you what needs to be done and what can wait.”<footer>jennifer/markc</footer></blockquote>
+   </div>
+  </div>
+ </section>
+
+ <section class="cta" aria-labelledby="go">
+  <div class="wrap">
+   <h2 id="go">Car acting up? Call McKay's.</h2>
+   <p>Two neighborhood shops serving Spring and The Woodlands, TX.</p>
+   <div class="btns">
+    <a class="btn red" href="tel:+12814659410">The Woodlands <small>281-465-9410</small></a>
+    <a class="btn ghost" href="tel:+12813707900">Champions <small>281-370-7900</small></a>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer class="site">
+ <div class="wrap">
+  <p><strong>McKay's Automotive</strong> · Auto repair in Spring &amp; The Woodlands, TX</p>
+  <p>Demo concept. Not the live website of McKay's Automotive.</p>
+ </div>
+</footer>
+</body>
+</html>

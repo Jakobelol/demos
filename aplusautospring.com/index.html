@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Plus Auto Repair | Family-Owned Auto Repair in Spring, TX</title>
+<meta name="description" content="A Plus Auto Repair, an independent, family-owned auto repair shop at 5011 FM 2920 in Spring, TX since 1998. Call (281) 353-0088.">
+<style>
+  :root {
+    --blue: #0f3a8a;
+    --blue-deep: #0a2659;
+    --red: #c8102e;
+    --red-dark: #a00d25;
+    --ink: #121826;
+    --muted: #4b5468;
+    --line: #dfe3ea;
+    --bg: #f4f6fa;
+    --white: #fff;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.55; }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; }
+  a:focus-visible { outline: 3px solid #ffb000; outline-offset: 3px; border-radius: 6px; }
+  .wrap { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+
+  .top { background: var(--white); border-bottom: 4px solid var(--red); position: sticky; top: 0; z-index: 10; }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 68px; }
+  .logo { display: block; }
+  .logo img { width: 120px; height: 60px; object-fit: contain; }
+  .call-mini { display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0 16px; background: var(--red); color: #fff; text-decoration: none; font-weight: 800; border-radius: 6px; white-space: nowrap; }
+  .call-mini:hover { background: var(--red-dark); }
+  .call-mini .long { display: none; }
+
+  .hero { position: relative; color: #fff; background: var(--blue-deep); }
+  .hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 45% 30%; }
+  .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8,24,60,.72) 0%, rgba(8,24,60,.88) 55%, rgba(8,24,60,.97) 100%); }
+  .hero .wrap { position: relative; z-index: 1; padding-top: 64px; padding-bottom: 56px; }
+  .tag { display: inline-block; font-size: .78rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #fff; background: var(--red); padding: 6px 10px; border-radius: 3px; margin: 0 0 16px; }
+  h1 { font-size: clamp(2.3rem, 9.5vw, 4.6rem); line-height: 1; margin: 0 0 16px; font-weight: 900; letter-spacing: -.02em; text-transform: uppercase; }
+  .lede { font-size: clamp(1.08rem, 4vw, 1.35rem); max-width: 36ch; margin: 0 0 26px; color: #e7ecf7; }
+  .btns { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 0 24px; border-radius: 8px; font-weight: 800; font-size: 1.1rem; text-decoration: none; }
+  .btn-red { background: var(--red); color: #fff; box-shadow: 0 10px 24px rgba(0,0,0,.35); }
+  .btn-red:hover { background: var(--red-dark); }
+  .btn-ghost { border: 2px solid rgba(255,255,255,.8); color: #fff; }
+  .btn-ghost:hover { background: rgba(255,255,255,.12); }
+  .facts { list-style: none; padding: 0; margin: 30px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; max-width: 560px; }
+  .facts li { border-left: 3px solid var(--red); padding: 4px 0 4px 10px; font-size: .92rem; color: #dbe3f3; }
+  .facts strong { display: block; color: #fff; font-size: 1.25rem; line-height: 1.1; }
+
+  .stripe { height: 10px; background: repeating-linear-gradient(-45deg, var(--red) 0 14px, var(--white) 14px 28px, var(--blue) 28px 42px); }
+
+  section { padding: 56px 0; }
+  h2 { font-size: clamp(1.7rem, 6vw, 2.5rem); line-height: 1.1; margin: 0 0 10px; color: var(--blue-deep); text-transform: uppercase; letter-spacing: -.01em; }
+  .kicker { color: var(--red); font-weight: 800; letter-spacing: .12em; text-transform: uppercase; font-size: .8rem; margin: 0 0 6px; }
+  .sub { color: var(--muted); max-width: 56ch; margin: 0 0 28px; font-size: 1.05rem; }
+
+  .grid { display: grid; gap: 14px; grid-template-columns: 1fr; }
+  .svc { background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 20px; display: flex; gap: 16px; align-items: flex-start; }
+  .svc .ic { flex: none; width: 52px; height: 52px; border-radius: 10px; background: var(--blue); display: grid; place-items: center; }
+  .svc h3 { margin: 2px 0 4px; font-size: 1.15rem; color: var(--blue-deep); }
+  .svc p { margin: 0; color: var(--muted); font-size: .98rem; }
+
+  .about { background: var(--white); }
+  .about-grid { display: grid; gap: 28px; }
+  .about p { margin: 0 0 14px; font-size: 1.06rem; }
+  .badges { list-style: none; padding: 0; margin: 20px 0 0; display: grid; gap: 10px; }
+  .badges li { display: flex; gap: 12px; align-items: center; background: var(--bg); border-radius: 8px; padding: 12px 14px; font-weight: 700; color: var(--blue-deep); }
+  .badges svg { flex: none; }
+  .panel { background: linear-gradient(160deg, var(--blue) 0%, var(--blue-deep) 100%); color: #fff; border-radius: 14px; padding: 28px 24px; position: relative; overflow: hidden; }
+  .panel::before { content: ""; position: absolute; right: -40px; top: -40px; width: 160px; height: 160px; border: 18px solid rgba(255,255,255,.07); border-radius: 50%; }
+  .panel h3 { margin: 0 0 8px; font-size: 1.5rem; text-transform: uppercase; }
+  .panel p { margin: 0 0 18px; color: #dbe3f3; }
+
+  .inspect { background: var(--red); color: #fff; }
+  .inspect .wrap { display: grid; gap: 18px; align-items: center; }
+  .inspect h2 { color: #fff; margin: 0 0 6px; }
+  .inspect p { margin: 0; font-size: 1.08rem; }
+  .btn-white { background: #fff; color: var(--red-dark); }
+  .btn-white:hover { background: #ffecef; }
+
+  .visit-grid { display: grid; gap: 18px; }
+  .card { background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 24px 22px; }
+  .card h3 { margin: 0 0 12px; color: var(--blue-deep); font-size: 1.2rem; text-transform: uppercase; letter-spacing: .02em; }
+  .card p { margin: 0 0 6px; font-size: 1.06rem; }
+  .card a.big { font-size: 1.4rem; font-weight: 900; color: var(--red-dark); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+  .hours { list-style: none; margin: 0; padding: 0; }
+  .hours li { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px dashed var(--line); font-size: 1.04rem; }
+  .hours li:last-child { border-bottom: 0; }
+
+  footer { background: var(--blue-deep); color: #c9d4ea; padding: 32px 0 40px; font-size: .95rem; }
+  footer p { margin: 0 0 6px; }
+  footer a { color: #fff; }
+
+  @media (min-width: 760px) {
+    .call-mini .long { display: inline; }
+    .call-mini .short { display: none; }
+    .logo img { width: 140px; height: 70px; }
+    .hero .wrap { padding-top: 120px; padding-bottom: 100px; }
+    .grid { grid-template-columns: repeat(2, 1fr); }
+    .about-grid { grid-template-columns: 1.3fr 1fr; align-items: start; }
+    .inspect .wrap { grid-template-columns: 1fr auto; }
+    .visit-grid { grid-template-columns: repeat(3, 1fr); }
+    section { padding: 80px 0; }
+  }
+  @media (min-width: 1000px) {
+    .grid { grid-template-columns: repeat(3, 1fr); }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top"><img src="img/logo.png" width="354" height="177" alt="A Plus Auto Repair logo: a blue wrench with red 'A Plus' lettering"></a>
+    <a class="call-mini" href="tel:+12813530088">
+      <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+      <span class="short">Call</span><span class="long">(281) 353-0088</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title" style="padding:0">
+    <img class="hero-img" src="img/01.jpg" width="1600" height="965" alt="The A Plus Auto Repair shop front with open service bays and cars parked outside">
+    <div class="wrap">
+      <p class="tag">Spring, TX &middot; Since 1998</p>
+      <h1 id="hero-title">A Plus Auto Repair</h1>
+      <p class="lede">Independent, family-owned auto repair on FM 2920, serving Spring, The Woodlands, Tomball and the surrounding areas.</p>
+      <div class="btns">
+        <a class="btn btn-red" href="tel:+12813530088">
+          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          Call (281) 353-0088
+        </a>
+        <a class="btn btn-ghost" href="#visit">Hours &amp; directions</a>
+      </div>
+      <ul class="facts">
+        <li><strong>1998</strong>serving Spring</li>
+        <li><strong>ASE</strong>certified technicians</li>
+        <li><strong>NAPA</strong>AutoCare Center</li>
+      </ul>
+    </div>
+  </section>
+  <div class="stripe" aria-hidden="true"></div>
+
+  <section aria-labelledby="svc-title">
+    <div class="wrap">
+      <p class="kicker">Repairs you can trust</p>
+      <h2 id="svc-title">What we fix</h2>
+      <p class="sub">From routine maintenance to a problem that needs diagnosing, bring it to the shop on FM 2920.</p>
+      <div class="grid">
+        <article class="svc">
+          <div class="ic" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.3 5.3L3 18l3 3 6.4-6.4a4 4 0 0 0 5.3-5.3l-2.5 2.5-2.4-.6-.6-2.4z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg></div>
+          <div><h3>Auto repair &amp; diagnosis</h3><p>When something is wrong, have the problem diagnosed and repaired.</p></div>
+        </article>
+        <article class="svc">
+          <div class="ic" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24"><path d="M12 3c3 4.5 5 7.3 5 10a5 5 0 0 1-10 0c0-2.7 2-5.5 5-10z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg></div>
+          <div><h3>Oil changes</h3><p>Your next oil change, done at the shop.</p></div>
+        </article>
+        <article class="svc">
+          <div class="ic" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="#fff" stroke-width="2"/><circle cx="12" cy="12" r="3" fill="none" stroke="#fff" stroke-width="2"/></svg></div>
+          <div><h3>Brake services</h3><p>Brake work for your car or truck.</p></div>
+        </article>
+        <article class="svc">
+          <div class="ic" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4" stroke="#fff" stroke-width="1.2"/></svg></div>
+          <div><h3>Tires &amp; wheels</h3><p>Tires and wheels as part of keeping your vehicle on the road.</p></div>
+        </article>
+        <article class="svc">
+          <div class="ic" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24"><path d="M4 12h3l2-5 4 10 2-5h5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div><h3>Preventive maintenance</h3><p>Regular maintenance to keep small problems from becoming big ones.</p></div>
+        </article>
+        <article class="svc">
+          <div class="ic" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24"><path d="M3 12c3-3 6-3 9 0s6 3 9 0M3 17c3-3 6-3 9 0s6 3 9 0M3 7c3-3 6-3 9 0s6 3 9 0" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></div>
+          <div><h3>A/C repair</h3><p>Having a hard time staying cool in your vehicle? Give us a call.</p></div>
+        </article>
+        <article class="svc">
+          <div class="ic" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24"><rect x="4" y="9" width="16" height="9" rx="2" fill="none" stroke="#fff" stroke-width="2"/><path d="M8 9V6h8v3M8 13h2M14 13h2" stroke="#fff" stroke-width="2"/></svg></div>
+          <div><h3>Diesel performance</h3><p>Diesel performance services, right here in the shop.</p></div>
+        </article>
+        <article class="svc">
+          <div class="ic" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24"><path d="M5 18h14M7 18v-4h10v4M9 14V8M15 14V8M6 8h12" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></div>
+          <div><h3>Lift kits</h3><p>Lift kits for trucks, installed at the shop.</p></div>
+        </article>
+        <article class="svc">
+          <div class="ic" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg></div>
+          <div><h3>State inspections</h3><p>For new and long-time customers.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="inspect" aria-labelledby="tx-title">
+    <div class="wrap">
+      <div>
+        <h2 id="tx-title">New to Texas?</h2>
+        <p>Call us today about a state inspection.</p>
+      </div>
+      <a class="btn btn-white" href="tel:+12813530088">Call (281) 353-0088</a>
+    </div>
+  </section>
+
+  <section class="about" aria-labelledby="about-title">
+    <div class="wrap about-grid">
+      <div>
+        <p class="kicker">About the shop</p>
+        <h2 id="about-title">Family-owned since 1998</h2>
+        <p>A Plus Auto Repair is an independent, family-owned auto repair shop serving Spring, Woodlands, Tomball and the surrounding areas.</p>
+        <p>Our ASE-certified technicians keep up with continuous training, so your vehicle is looked after with up-to-date repair practices.</p>
+        <ul class="badges">
+          <li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10" fill="none" stroke="#c8102e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Independent and family-owned</li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10" fill="none" stroke="#c8102e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>ASE-certified technicians on staff</li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10" fill="none" stroke="#c8102e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>A NAPA AutoCare Center</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>Need it looked at?</h3>
+        <p>Call the shop to talk through what your vehicle needs.</p>
+        <a class="btn btn-red" href="tel:+12813530088">Call (281) 353-0088</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <p class="kicker">Visit</p>
+      <h2 id="visit-title">Find the shop</h2>
+      <div class="visit-grid">
+        <div class="card">
+          <h3>Address</h3>
+          <p>5011 FM 2920<br>Spring, TX 77388</p>
+        </div>
+        <div class="card">
+          <h3>Phone</h3>
+          <p><a class="big" href="tel:+12813530088">(281) 353-0088</a></p>
+        </div>
+        <div class="card">
+          <h3>Hours</h3>
+          <ul class="hours">
+            <li><span>Monday &ndash; Friday</span><strong>8:00 AM &ndash; 5:00 PM</strong></li>
+            <li><span>Saturday &ndash; Sunday</span><strong>Closed</strong></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>A Plus Auto Repair</strong> &middot; 5011 FM 2920, Spring, TX 77388 &middot; <a href="tel:+12813530088">(281) 353-0088</a></p>
+    <p>Demo concept. Not the live website of A Plus Auto Repair.</p>
+  </div>
+</footer>
+</body>
+</html>

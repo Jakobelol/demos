@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creations Salon | Hair, Facials &amp; Waxing on Grant Rd, Cypress TX</title>
+<meta name="description" content="Creations Salon at 12215 Grant Rd #G, Cypress, TX 77429. Haircuts, highlights, color, keratin, facials, waxing and makeup. Call 832-698-2284.">
+<style>
+  :root{
+    --ink:#16131a; --ink-2:#2a2430; --cream:#f8f3ec; --paper:#fffdf9;
+    --gold:#c9a45c; --gold-deep:#7a5a1e; --plum:#7b1650; --plum-dark:#5c0f3b;
+    --muted:#5a5160; --line:#e6dccd;
+    --serif: Georgia, "Palatino Linotype", "Book Antiqua", Palatino, serif;
+    --sans: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+  img{max-width:100%;display:block}
+  a{color:var(--plum)}
+  a:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+  .wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+  .skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:10px 14px;z-index:10}
+  .skip:focus{left:10px;top:10px}
+
+  /* header */
+  header.top{position:sticky;top:0;z-index:5;background:rgba(255,253,249,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+  .brand img{height:44px;width:auto}
+  .callpill{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap}
+  .callpill svg{width:16px;height:16px}
+  nav.links{display:none}
+  nav.links a{color:var(--ink);text-decoration:none;font-size:15px;padding:12px 10px;min-height:44px;display:inline-flex;align-items:center}
+  nav.links a:hover{color:var(--plum)}
+
+  /* hero */
+  .hero{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background:
+     radial-gradient(600px 300px at 90% -10%,rgba(201,164,92,.25),transparent 70%),
+     radial-gradient(500px 300px at -10% 110%,rgba(123,22,80,.45),transparent 70%)}
+  .hero .wrap{position:relative;display:grid;gap:28px;padding:40px 0 48px}
+  .eyebrow{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin:0 0 12px;font-weight:600}
+  .hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.3rem,9vw,4.2rem);line-height:1.05;margin:0 0 16px}
+  .hero h1 em{font-style:italic;color:var(--gold)}
+  .hero p.lead{font-size:1.1rem;color:#e9e2ea;margin:0 0 26px;max-width:34ch}
+  .actions{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px}
+  .btn svg{width:18px;height:18px}
+  .btn.gold{background:var(--gold);color:var(--ink)}
+  .btn.gold:hover{background:#d9b778}
+  .btn.ghost{border:1.5px solid rgba(255,255,255,.55);color:#fff}
+  .btn.ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+  .hero figure{margin:0;position:relative}
+  .hero figure img{width:100%;height:340px;object-fit:cover;object-position:50% 62%;border-radius:200px 200px 18px 18px;border:1px solid rgba(201,164,92,.5)}
+  .hero figure figcaption{position:absolute;left:14px;bottom:14px;background:rgba(22,19,26,.85);color:#fff;font-size:13px;padding:6px 12px;border-radius:999px}
+  .facts{display:grid;grid-template-columns:1fr;gap:10px;margin-top:28px;padding:0;list-style:none;font-size:15px;color:#e9e2ea}
+  .facts li{display:flex;gap:10px;align-items:flex-start}
+  .facts svg{flex:none;width:18px;height:18px;margin-top:3px;color:var(--gold)}
+
+  /* ribbon */
+  .ribbon{background:var(--plum);color:#fff}
+  .ribbon ul{list-style:none;margin:0;padding:14px 0;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;font-family:var(--serif);font-style:italic;font-size:1.05rem}
+  .ribbon li::before{content:"\2726";color:var(--gold);font-style:normal;margin-right:8px;font-size:.8em}
+
+  section{padding:64px 0}
+  h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,6vw,2.7rem);line-height:1.15;margin:0 0 10px}
+  .kicker{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--plum);font-weight:700;margin:0 0 8px}
+  .intro{color:var(--muted);max-width:60ch;margin:0 0 32px}
+
+  /* about */
+  .about{background:var(--cream)}
+  .about .grid{display:grid;gap:28px;align-items:center}
+  .about .pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .about .pair img{width:100%;height:240px;object-fit:cover;border-radius:14px}
+  .about .pair img:last-child{margin-top:36px}
+  .about p{margin:0 0 14px}
+
+  /* menu */
+  .tabs-note{font-size:14px;color:var(--muted);margin-top:-18px;margin-bottom:28px}
+  .menu{display:grid;gap:22px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px 22px;position:relative}
+  .card .icon{width:46px;height:46px;border-radius:50%;background:var(--ink);color:var(--gold);display:grid;place-items:center;margin-bottom:14px}
+  .card .icon svg{width:24px;height:24px}
+  .card h3{font-family:var(--serif);font-weight:400;font-size:1.5rem;margin:0 0 14px}
+  .prices{list-style:none;margin:0;padding:0}
+  .prices li{display:flex;align-items:baseline;gap:8px;padding:7px 0;font-size:16px}
+  .prices li span.n{flex:none;max-width:70%}
+  .prices li::after{content:"";order:2;flex:1;border-bottom:1px dotted #b9ad9e;transform:translateY(-4px)}
+  .prices li b{order:3;font-weight:700;white-space:nowrap;color:var(--plum-dark)}
+  .prices small{color:var(--muted);display:block;font-size:13px}
+
+  /* facials band */
+  .facials{background:var(--ink);color:#fff}
+  .facials .grid{display:grid;gap:26px}
+  .facials .kicker{color:var(--gold)}
+  .facials img{width:100%;height:300px;object-fit:cover;object-position:50% 55%;border-radius:18px}
+  .treat{border-top:1px solid rgba(201,164,92,.4);padding:20px 0}
+  .treat h3{font-family:var(--serif);font-weight:400;font-size:1.45rem;margin:0;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .treat h3 b{font-family:var(--sans);color:var(--gold);font-size:1.15rem}
+  .treat .dur{font-size:14px;color:#cfc4d2;margin:2px 0 10px}
+  .treat p{margin:0;color:#e9e2ea}
+  .steps{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+  .steps li{font-size:13px;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:4px 12px;color:#efe8f0}
+
+  /* gallery */
+  .gallery-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .gallery-grid figure{margin:0;position:relative;overflow:hidden;border-radius:14px;background:var(--cream)}
+  .gallery-grid img{width:100%;height:220px;object-fit:cover}
+  .gallery-grid figure.tall img{height:450px}
+  .gallery-grid figure.tall{grid-row:span 2}
+  .gallery-grid figcaption{position:absolute;left:8px;bottom:8px;background:rgba(22,19,26,.82);color:#fff;font-size:12.5px;padding:4px 10px;border-radius:999px}
+
+  /* team */
+  .team{background:var(--cream)}
+  .people{display:grid;gap:14px}
+  .person{display:flex;align-items:center;justify-content:space-between;gap:14px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px;flex-wrap:wrap}
+  .person h3{font-family:var(--serif);font-weight:400;font-size:1.35rem;margin:0}
+  .person p{margin:0;color:var(--muted);font-size:15px}
+  .person .btn{min-height:46px;padding:0 18px;font-size:15px;background:var(--plum);color:#fff}
+  .person .btn:hover{background:var(--plum-dark)}
+
+  /* visit */
+  .visit .grid{display:grid;gap:22px}
+  .hours{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff}
+  .hours li{display:flex;justify-content:space-between;padding:12px 20px;border-bottom:1px solid var(--line)}
+  .hours li:last-child{border-bottom:0}
+  .hours li.closed{color:var(--muted);background:#faf6f0}
+  .contact-list{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:14px}
+  .contact-list li{display:flex;gap:12px;align-items:flex-start}
+  .contact-list svg{flex:none;width:22px;height:22px;color:var(--plum);margin-top:2px}
+  .contact-list a{font-weight:600;word-break:break-word}
+
+  footer{background:var(--ink);color:#d8d0da;padding:36px 0 96px;font-size:14px}
+  footer .wrap{display:grid;gap:10px}
+  footer strong{color:#fff;font-family:var(--serif);font-weight:400;font-size:1.2rem}
+  footer .demo{color:var(--gold);font-weight:600}
+
+  /* sticky phone bar on small screens: sits at the bottom, never over text */
+  .mbar{position:fixed;left:0;right:0;bottom:0;z-index:6;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(22,19,26,.97);border-top:1px solid rgba(201,164,92,.4)}
+  .mbar .btn{min-height:48px;padding:0 10px;font-size:15px}
+
+  @media (min-width:700px){
+    .facts{grid-template-columns:1fr 1fr}
+    .menu{grid-template-columns:1fr 1fr}
+    .people{grid-template-columns:1fr 1fr}
+    .gallery-grid{grid-template-columns:repeat(3,1fr)}
+    .gallery-grid img{height:260px}
+    .gallery-grid figure.tall img{height:530px}
+  }
+  @media (min-width:960px){
+    nav.links{display:flex;gap:4px}
+    .mbar{display:none}
+    footer{padding-bottom:36px}
+    .hero .wrap{grid-template-columns:1.1fr .9fr;align-items:center;padding:72px 0 80px;gap:56px}
+    .hero figure{max-width:380px;justify-self:end;width:100%}
+    .hero figure img{height:520px}
+    .about .grid{grid-template-columns:1fr 1fr;gap:56px}
+    .about .pair img{height:340px}
+    .facials .grid{grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}
+    .facials img{height:620px;position:sticky;top:90px}
+    .visit .grid{grid-template-columns:1fr 1fr;gap:48px}
+    section{padding:88px 0}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Creations Salon, back to top"><img src="img/logo.png" alt="Creations Salon logo" width="355" height="165"></a>
+    <nav class="links" aria-label="Main">
+      <a href="#about">About</a><a href="#services">Services &amp; prices</a><a href="#facials">Facials</a><a href="#gallery">Gallery</a><a href="#visit">Hours &amp; visit</a>
+    </nav>
+    <a class="callpill" href="tel:+18326982284"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>832-698-2284</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" style="padding:0">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Hair salon &middot; Cypress, Texas</p>
+      <h1>Creations <em>Salon</em></h1>
+      <p class="lead">Haircuts, highlights, color, keratin, facials and waxing, all under one roof on Grant Rd.</p>
+      <div class="actions">
+        <a class="btn gold" href="https://booking.gocheckin.net/v2/14499"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Book an appointment</a>
+        <a class="btn ghost" href="tel:+18326982284">Call 832-698-2284</a>
+      </div>
+      <ul class="facts">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>12215 Grant Rd #G, Cypress, TX 77429</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Tuesday to Saturday, 10 am to 7 pm</li>
+      </ul>
+    </div>
+    <figure>
+      <img src="img/06.jpg" alt="Inside the salon: a silver tufted sofa, a black reception desk under a chandelier and styling stations along both walls" width="1600" height="1200">
+      <figcaption>Our salon on Grant Rd</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="ribbon" aria-label="What we offer">
+  <ul class="wrap">
+    <li>Haircuts</li><li>Highlights</li><li>Color</li><li>Keratin &amp; Brazilian Blowout</li><li>Facials</li><li>Waxing &amp; threading</li><li>Makeup</li>
+  </ul>
+</div>
+
+<section class="about" id="about">
+  <div class="wrap grid">
+    <div>
+      <p class="kicker">About us</p>
+      <h2>A one-stop destination for a complete, rejuvenating experience</h2>
+      <p>Creations Salons is dedicated to bringing top-of-the-line products together with expert techniques. Haircuts, highlights, colors, facials, waxing, a relaxing shampoo and much more, from a whole-hearted, creative and professional staff.</p>
+      <p>Our friendly team creates an atmosphere of urban relaxation, and we are always keeping up with what is new in design and trends.</p>
+      <div class="actions" style="margin-top:22px">
+        <a class="btn" style="background:var(--ink);color:#fff" href="#services">See services &amp; prices</a>
+      </div>
+    </div>
+    <div class="pair">
+      <img src="img/08.jpg" alt="Two black shampoo chairs with basins in front of a painted wall with a pink neon Relaxation sign" width="1600" height="1200" loading="lazy">
+      <img src="img/05.jpg" alt="The salon's black reception desk with fresh flowers, shelves of hair products and chandeliers overhead" width="1600" height="1200" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <p class="kicker">Services &amp; prices</p>
+    <h2>Our menu</h2>
+    <p class="intro">Prices marked &ldquo;&amp; up&rdquo; depend on hair length and the work involved. Ask us for a quote when you call.</p>
+    <div class="menu">
+      <article class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.1 8.1 20 20M8.1 15.9 20 4"/></svg></div>
+        <h3>Cuts &amp; styling</h3>
+        <ul class="prices">
+          <li><span class="n">Women hair cut</span><b>$40 &amp; up</b></li>
+          <li><span class="n">Men hair cut</span><b>$22 &amp; up</b></li>
+          <li><span class="n">Kid hair cut</span><b>$18 &amp; up</b></li>
+          <li><span class="n">Shampoo &amp; style</span><b>$25 &amp; up</b></li>
+          <li><span class="n">Relax shampoo <small>30 minutes</small></span><b>$40</b></li>
+          <li><span class="n">Up do</span><b>$50 &amp; up</b></li>
+          <li><span class="n">Makeup</span><b>$50 &amp; up</b></li>
+        </ul>
+      </article>
+      <article class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11z"/></svg></div>
+        <h3>Color &amp; treatments</h3>
+        <ul class="prices">
+          <li><span class="n">Full highlight</span><b>$120 &amp; up</b></li>
+          <li><span class="n">Partial highlight</span><b>$80 &amp; up</b></li>
+          <li><span class="n">Permanent color</span><b>$60 &amp; up</b></li>
+          <li><span class="n">Corrective color</span><b>$185 &amp; up</b></li>
+          <li><span class="n">Brazilian Blowout</span><b>$185 &amp; up</b></li>
+          <li><span class="n">Keratin Complex treatment</span><b>$185 &amp; up</b></li>
+          <li><span class="n">Straightening, Korean style</span><b>$200 &amp; up</b></li>
+          <li><span class="n">Perm</span><b>$60 &amp; up</b></li>
+          <li><span class="n">Hair treatment</span><b>$60</b></li>
+        </ul>
+      </article>
+      <article class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12c3-5 15-5 18 0-3 5-15 5-18 0z"/><circle cx="12" cy="12" r="2.5"/></svg></div>
+        <h3>Waxing <small style="font-family:var(--sans);font-size:.85rem;color:var(--muted)">threading at the same price</small></h3>
+        <ul class="prices">
+          <li><span class="n">Eyebrow</span><b>$10</b></li>
+          <li><span class="n">Lip</span><b>$10</b></li>
+          <li><span class="n">Chin</span><b>$10</b></li>
+          <li><span class="n">Underarm</span><b>$20</b></li>
+          <li><span class="n">Face</span><b>$30</b></li>
+          <li><span class="n">Chest</span><b>$50</b></li>
+          <li><span class="n">Full arm</span><b>$60</b></li>
+          <li><span class="n">Full leg</span><b>$80</b></li>
+          <li><span class="n">Back</span><b>$100</b></li>
+        </ul>
+      </article>
+      <article class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"/></svg></div>
+        <h3>Eyes, lips &amp; extras</h3>
+        <ul class="prices">
+          <li><span class="n">Eyebrow tint</span><b>$10</b></li>
+          <li><span class="n">Eyelash tint</span><b>$25</b></li>
+          <li><span class="n">Eyelash &amp; eyebrow tint</span><b>$30</b></li>
+          <li><span class="n">Eyelash perm</span><b>$50</b></li>
+          <li><span class="n">Eyelash perm and tint</span><b>$55</b></li>
+          <li><span class="n">De-stress eye treatment</span><b>$15</b></li>
+          <li><span class="n">Youthful lips treatment</span><b>$15</b></li>
+          <li><span class="n">Makeup for all occasions</span><b>$55 &amp; up</b></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="facials" id="facials">
+  <div class="wrap grid">
+    <img src="img/07.jpg" alt="The facial room: a treatment bed, a steamer and skincare machines, a towel warmer and soft coloured lights on the ceiling" width="1600" height="1200" loading="lazy">
+    <div>
+      <p class="kicker">Facials</p>
+      <h2>Time to relax and unwind</h2>
+      <div class="treat">
+        <h3>Classic Facial <b>$90</b></h3>
+        <p class="dur">60 minutes &middot; 9 steps</p>
+        <p>A soothing and purifying facial designed to relieve stress and rejuvenate your mind and spirit.</p>
+        <ul class="steps"><li>Skin analysis &amp; cleansing</li><li>Warm steam</li><li>Exfoliation</li><li>10-minute massage</li><li>Deep pore cleansing</li><li>Mask for your skin type</li><li>Moisturize</li><li>Ultrasonic cooling finish</li></ul>
+      </div>
+      <div class="treat">
+        <h3>Timeless Facial <b>$120</b></h3>
+        <p class="dur">80 minutes &middot; 12 steps</p>
+        <p>The Classic Facial combined with an age-defying treatment to restore your radiant glow, including a lavish arm and hand massage.</p>
+        <ul class="steps"><li>Ultrasonic deep cleansing</li><li>15-minute massage</li><li>Anti-aging serum</li><li>Firming &amp; lifting</li><li>Arm &amp; hand massage</li></ul>
+      </div>
+      <div class="actions" style="margin-top:12px">
+        <a class="btn gold" href="https://booking.gocheckin.net/v2/14499">Book a facial</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <p class="kicker">Gallery</p>
+    <h2>Recent work</h2>
+    <p class="intro">Color, highlights and soft waves, done in our chairs.</p>
+    <div class="gallery-grid">
+      <figure class="tall"><img src="img/03.jpg" alt="A collage of three finished color jobs: warm copper waves, bouncy copper curls and a soft ash blonde" width="1600" height="1940" loading="lazy"><figcaption>Copper &amp; ash blonde</figcaption></figure>
+      <figure><img src="img/02.jpg" alt="Long dark brown hair with subtle caramel highlights, styled in loose waves" width="1600" height="1600" loading="lazy"><figcaption>By Rachel</figcaption></figure>
+      <figure><img src="img/01.jpg" alt="Long blonde balayage with loose waves, seen from the side" width="1600" height="1600" loading="lazy"><figcaption>By Rachel</figcaption></figure>
+      <figure><img src="img/04.jpg" alt="A stylist working on a client in the salon, seen past the reception desk and a pot of orchids" width="1600" height="1200" loading="lazy"><figcaption>In the salon</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="team" id="team">
+  <div class="wrap">
+    <p class="kicker">Call your stylist</p>
+    <h2>Talk to us directly</h2>
+    <p class="intro">Reach the salon, or call Ms Rachel or Ms Tammy on their own lines.</p>
+    <div class="people">
+      <div class="person"><div><h3>The salon</h3><p>Front desk</p></div><a class="btn" href="tel:+18326982284">832-698-2284</a></div>
+      <div class="person"><div><h3>Ms Rachel</h3><p>Direct line</p></div><a class="btn" href="tel:+12068868905">206-886-8905</a></div>
+      <div class="person"><div><h3>Ms Tammy</h3><p>Direct line</p></div><a class="btn" href="tel:+18328770223">832-877-0223</a></div>
+      <div class="person"><div><h3>Book online</h3><p>Pick a time that suits you</p></div><a class="btn" href="https://booking.gocheckin.net/v2/14499">Booking</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap grid">
+    <div>
+      <p class="kicker">Visit</p>
+      <h2>Find us on Grant Rd</h2>
+      <ul class="contact-list">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span>12215 Grant Rd #G<br>Cypress, TX 77429</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+18326982284">832-698-2284</a></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><a href="mailto:creationsalonscypress@gmail.com">creationsalonscypress@gmail.com</a></li>
+      </ul>
+      <a class="btn gold" href="https://booking.gocheckin.net/v2/14499">Book an appointment</a>
+    </div>
+    <div>
+      <h3 style="font-family:var(--serif);font-weight:400;font-size:1.5rem;margin:0 0 12px">Opening hours</h3>
+      <ul class="hours">
+        <li class="closed"><span>Monday</span><span>Closed</span></li>
+        <li><span>Tuesday</span><span>10:00 am &ndash; 7:00 pm</span></li>
+        <li><span>Wednesday</span><span>10:00 am &ndash; 7:00 pm</span></li>
+        <li><span>Thursday</span><span>10:00 am &ndash; 7:00 pm</span></li>
+        <li><span>Friday</span><span>10:00 am &ndash; 7:00 pm</span></li>
+        <li><span>Saturday</span><span>10:00 am &ndash; 7:00 pm</span></li>
+        <li class="closed"><span>Sunday</span><span>Closed</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <strong>Creations Salon</strong>
+    <span>12215 Grant Rd #G, Cypress, TX 77429 &middot; <a href="tel:+18326982284" style="color:#fff">832-698-2284</a></span>
+    <span class="demo">Demo concept. Not the live website of CREATIONS SALONS.</span>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Quick actions">
+  <a class="btn ghost" href="tel:+18326982284">Call</a>
+  <a class="btn gold" href="https://booking.gocheckin.net/v2/14499">Book now</a>
+</nav>
+</body>
+</html>
