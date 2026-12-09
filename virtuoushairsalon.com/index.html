@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Virtuous Hair Salon | Shadow Creek, Pearland TX</title>
+<meta name="description" content="Virtuous Hair Salon in Shadow Creek, Pearland. Healthy hair, precision cuts, color, natural styling, braids, locs and extensions. Walk-ins welcome. Call (713) 436-6563.">
+<style>
+:root{
+  --ink:#0f211a; --ink-2:#17382b; --ivory:#f8f4ec; --paper:#fffdf9; --sand:#eadfcc; --champ:#c9a877;
+  --green:#17722f; --neon:#4be36a; --text:#23302b; --muted:#56635d; --line:#dccfb8;
+  --serif:"Didot","Bodoni MT","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --sans:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ivory);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-text-size-adjust:100%}
+img{max-width:100%;display:block}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:4px}
+.dark a:focus-visible{outline-color:var(--neon)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;line-height:1.08}
+h2{font-size:clamp(2rem,7.4vw,3.2rem);letter-spacing:-.01em}
+h2 i,h1 i{font-style:italic}
+.kicker{font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;font-weight:700;color:var(--green);margin:0 0 14px}
+.dark .kicker{color:var(--neon)}
+
+/* header */
+.top{background:#fff;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:8px;padding-bottom:8px}
+.top img{height:54px;width:auto}
+.top a.logo{display:block}
+.pill{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:.95rem;white-space:nowrap}
+.pill svg{width:16px;height:16px}
+
+/* hero */
+.hero{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.hero svg.strands{position:absolute;right:-90px;top:-20px;height:118%;width:auto;opacity:.9;pointer-events:none}
+.hero .wrap{position:relative;padding-top:54px;padding-bottom:64px}
+.hero h1{font-size:clamp(2.6rem,12.4vw,6.6rem);letter-spacing:-.02em;max-width:9.5em;margin-bottom:20px}
+.hero h1 i{color:var(--neon)}
+.hero p.lead{font-size:1.12rem;max-width:30em;margin:0 0 30px;color:#e7efe9}
+.btns{display:flex;flex-direction:column;gap:12px;max-width:420px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:10px 26px;border-radius:999px;text-decoration:none;font-weight:700;font-size:1.08rem;text-align:center}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-main{background:var(--neon);color:var(--ink)}
+.btn-line{border:1.5px solid rgba(255,255,255,.7);color:#fff;font-weight:600;font-size:1rem;min-height:52px}
+.hero .where{margin:34px 0 0;padding-top:20px;border-top:1px solid rgba(255,255,255,.22);font-size:.95rem;color:#d6e2db;max-width:420px}
+.hero .where b{color:#fff;font-weight:600}
+
+/* walk-in band */
+.walk{background:var(--sand);padding:34px 0}
+.walk .wrap{display:grid;gap:14px}
+.walk h2{font-size:clamp(1.7rem,6.4vw,2.4rem)}
+.walk p{margin:0;max-width:34em}
+.walk .cut{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.walk .cut span{background:var(--paper);border:1px solid var(--champ);border-radius:999px;padding:7px 16px;font-size:.93rem}
+.walk .cut b{font-weight:700}
+
+section{padding:64px 0}
+.lede{color:var(--muted);max-width:36em;margin:16px 0 0}
+
+/* services menu */
+.menu{margin-top:36px;display:grid;gap:0;border-top:1px solid var(--ink)}
+.cat{display:grid;gap:8px;align-content:start;padding:24px 0;border-bottom:1px solid var(--line)}
+.cat header{display:flex;align-items:baseline;gap:14px}
+.cat .n{font-family:var(--serif);font-style:italic;color:var(--green);font-size:1.05rem;min-width:1.6em}
+.cat h3{font-size:1.65rem}
+.cat ul{list-style:none;margin:0;padding:0 0 0 calc(1.6em + 14px);font-size:.99rem;color:var(--text)}
+.cat li{display:inline}
+.cat li:not(:last-child)::after{content:" \00B7 ";color:var(--champ);font-weight:700;padding:0 3px}
+.cat .note{margin:4px 0 0;padding-left:calc(1.6em + 14px);font-size:.86rem;color:var(--muted);font-style:italic}
+.rates{margin-top:28px;background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--green);padding:18px 20px;border-radius:0 10px 10px 0;display:grid;gap:14px}
+.rates p{margin:0}
+.rates a{font-weight:700;color:var(--green)}
+
+/* about */
+.about{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.about .wrap{display:grid;gap:36px;position:relative}
+.about p{color:#dde8e1;margin:18px 0 0;max-width:34em}
+.spec{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.spec li{border:1px solid rgba(255,255,255,.25);border-radius:10px;padding:14px 14px;font-family:var(--serif);font-size:1.15rem;line-height:1.2}
+.spec li small{display:block;font-family:var(--sans);font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--neon);margin-bottom:6px;font-weight:700}
+.team h3{font-size:1.5rem;margin-bottom:18px}
+.team ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:16px 14px}
+.team li{display:flex;align-items:center;gap:12px;font-family:var(--serif);font-size:1.3rem}
+.team li span{width:52px;height:52px;border-radius:50%;border:1.5px solid var(--neon);display:grid;place-items:center;font-style:italic;font-size:1.4rem;color:var(--neon);flex:none}
+
+/* quote */
+.quote{background:var(--paper);text-align:center;padding:70px 0;border-bottom:1px solid var(--line)}
+.quote svg{width:44px;height:44px;color:var(--green);margin:0 auto 18px;display:block}
+.quote p{font-family:var(--serif);font-size:clamp(1.8rem,7vw,3.1rem);line-height:1.15;margin:0 auto;max-width:17em}
+.quote p i{color:var(--green)}
+.quote small{display:block;margin-top:18px;letter-spacing:.24em;text-transform:uppercase;font-size:.72rem;font-weight:700;color:var(--muted)}
+
+/* visit */
+.visit-grid{display:grid;gap:30px;margin-top:30px}
+.hours{width:100%;border-collapse:collapse;font-size:1rem}
+.hours th,.hours td{padding:13px 0;border-bottom:1px solid var(--line);text-align:left;font-weight:400}
+.hours th{font-family:var(--serif);font-size:1.18rem}
+.hours td{text-align:right;white-space:nowrap}
+.hours tr.closed td,.hours tr.closed th{color:var(--muted)}
+.hours caption{text-align:left;font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;font-weight:700;color:var(--green);padding-bottom:6px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:26px 22px}
+.card h3{font-size:1.6rem;margin-bottom:6px}
+.card address{font-style:normal;margin:0 0 20px;color:var(--text)}
+.card .btn-main{background:var(--ink);color:#fff}
+.card .btn-line{border-color:var(--ink);color:var(--ink);word-break:break-word}
+.card .btns{max-width:none}
+.card .fine{font-size:.88rem;color:var(--muted);margin:16px 0 0}
+
+footer{background:var(--ink);color:#cfdcd4;padding:30px 0 34px;font-size:.9rem}
+footer .wrap{display:grid;gap:6px}
+footer b{font-family:var(--serif);font-weight:400;font-size:1.3rem;color:#fff}
+footer .demo{margin-top:10px;padding-top:14px;border-top:1px solid rgba(255,255,255,.2);color:#fff}
+
+@media (min-width:640px){
+  .btns{flex-direction:row;max-width:none;flex-wrap:wrap}
+  .hero .where{max-width:none}
+  .walk .wrap{grid-template-columns:1fr 1fr;align-items:center;gap:40px}
+  .spec{grid-template-columns:repeat(4,1fr)}
+}
+@media (min-width:900px){
+  body{font-size:18px}
+  section{padding:96px 0}
+  .top img{height:66px}
+  .hero .wrap{padding-top:96px;padding-bottom:104px}
+  .hero svg.strands{right:0}
+  .menu{grid-template-columns:1fr 1fr;column-gap:64px}
+  .menu .cat:nth-child(2){border-top:0}
+  .about .wrap{grid-template-columns:1.25fr .75fr;gap:80px;align-items:start}
+  .spec{grid-template-columns:1fr 1fr}
+  .team ul{grid-template-columns:1fr}
+  .visit-grid{grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+  .rates{grid-template-columns:1fr auto;align-items:center}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Virtuous Hair Salon, top of page"><img src="img/logo.png" alt="Virtuous Hair Salon logo: the letters VHS in a green brushed circle above the salon name" width="520" height="306"></a>
+    <a class="pill" href="tel:+17134366563">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.6 21 3 13.4 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8z"/></svg>
+      (713) 436-6563
+    </a>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero dark">
+  <svg class="strands" viewBox="0 0 400 700" fill="none" aria-hidden="true" stroke-linecap="round">
+    <path d="M330 -20C250 120 420 220 330 380S230 600 320 740" stroke="#4be36a" stroke-width="1.6" opacity=".55"/>
+    <path d="M300 -20C220 130 390 230 300 390S200 610 290 740" stroke="#c9a877" stroke-width="1.2" opacity=".6"/>
+    <path d="M360 -20C285 110 450 215 362 372S262 596 352 740" stroke="#4be36a" stroke-width="1" opacity=".35"/>
+    <path d="M270 -20C195 140 360 240 272 398S172 618 262 740" stroke="#ffffff" stroke-width="1" opacity=".22"/>
+    <path d="M388 -20C318 100 478 208 392 364S294 590 382 740" stroke="#c9a877" stroke-width="1" opacity=".35"/>
+    <path d="M240 -20C170 150 332 250 244 406S146 626 234 740" stroke="#4be36a" stroke-width="1" opacity=".2"/>
+  </svg>
+  <div class="wrap">
+    <p class="kicker">Virtuous Hair Salon &middot; Shadow Creek, Pearland TX</p>
+    <h1>Showstopping styles <i>start here.</i></h1>
+    <p class="lead">Experienced, friendly, and reliable. Whether you need an up-do or extensions, we are here for all of your cut, styling and color treatment needs.</p>
+    <div class="btns">
+      <a class="btn btn-main" href="tel:+17134366563">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.6 21 3 13.4 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8z"/></svg>
+        Call (713) 436-6563
+      </a>
+      <a class="btn btn-line" href="#services">See all services</a>
+    </div>
+    <p class="where"><b>Walk-ins welcome.</b> Tuesday to Saturday at 2510 Smith Ranch Rd, Unit #106.</p>
+  </div>
+</div>
+
+<div class="walk">
+  <div class="wrap">
+    <div>
+      <p class="kicker">No appointment?</p>
+      <h2>Walk-ins <i>welcome.</i></h2>
+    </div>
+    <div>
+      <p>We take walk-ins up until an hour before closing.</p>
+      <div class="cut"><span>Tuesday&ndash;Friday: <b>by 5:00 PM</b></span><span>Saturday: <b>by 2:00 PM</b></span></div>
+    </div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <p class="kicker">Our services</p>
+    <h2>What we do, <i>all of it.</i></h2>
+    <p class="lede">Healthy hair first. Then the cut, the color and the style that makes it yours.</p>
+
+    <div class="menu">
+      <article class="cat"><header><span class="n">01</span><h3>Haircuts</h3></header>
+        <ul><li>Haircut</li><li>Curly Cut</li><li>Clipper Cut</li><li>Fringe/Bang Trim</li><li>Neck Trim</li><li>Loc Trim</li></ul></article>
+      <article class="cat"><header><span class="n">02</span><h3>Color</h3></header>
+        <ul><li>All Over Color</li><li>Full Root Touch Up</li><li>Accent Highlights</li><li>Partial Highlights</li><li>Full Highlights</li><li>Total Blonde</li><li>Grey Root Touch Up*</li><li>Express Partial Root Touch Up*</li><li>Gloss*</li><li>Eyebrow Tint*</li></ul>
+        <p class="note">Color services include styling. *Add-on services that don&rsquo;t include styling.</p></article>
+      <article class="cat"><header><span class="n">03</span><h3>Natural styling</h3></header>
+        <ul><li>Silk Press</li><li>Kid Press (4&ndash;10)</li><li>Wash and Go</li><li>Two Strand Twist</li><li>Mini Twist</li><li>Flat Twist</li><li>Flat Twist w/ Rod Set</li><li>Flat Twist and Two Strand Up-do</li><li>Rod Set</li><li>Coils</li><li>Braided Style</li><li>Basic Braided Up-do</li><li>Natural Up-do</li></ul></article>
+      <article class="cat"><header><span class="n">04</span><h3>Braids</h3></header>
+        <ul><li>Box Braids</li><li>Knotless Braids</li><li>Feed-in Braids (2 to 15)</li><li>Lemonade Braids</li><li>Fulanis</li><li>Fulani Quickweave</li><li>Crochet Braids</li><li>Faux Locs</li><li>Butterfly Locs</li><li>Marley/Senegalese Twist</li></ul></article>
+      <article class="cat"><header><span class="n">05</span><h3>Locs</h3></header>
+        <ul><li>Starter Locs</li><li>Retwist</li><li>Kid Retwist</li><li>Interlocking</li><li>Micro Interlocking</li><li>Micro Loc Retightening</li><li>Sisterloc Retightening</li><li>Loc Maintenance</li><li>Loc Detox</li><li>Loc Styling</li></ul></article>
+      <article class="cat"><header><span class="n">06</span><h3>Extensions</h3></header>
+        <ul><li>Sew-in</li><li>Closure Sew-in</li><li>Frontal Sew-in</li><li>Quick Weave</li><li>Half Up Half Down Quick Weave/Sew-in</li><li>Closure Unit Install</li><li>Frontal Unit Install</li><li>Unit Maintenance</li><li>Microlinks</li><li>Tape-ins</li><li>Ponytail</li><li>Take Down</li></ul></article>
+      <article class="cat"><header><span class="n">07</span><h3>Styling</h3></header>
+        <ul><li>Blowout</li><li>Wash &amp; Blowdry</li><li>Shampoo &amp; Set</li><li>Shampoo &amp; Style w/ Extensions</li></ul></article>
+      <article class="cat"><header><span class="n">08</span><h3>Chemical</h3></header>
+        <ul><li>Virgin Relaxer</li><li>Relaxer Retouch</li><li>Area Relaxer</li><li>Texturizer</li><li>Texturizer Retouch</li><li>Texture Wave</li><li>Chi Enviro Straightening System</li></ul></article>
+      <article class="cat"><header><span class="n">09</span><h3>Treatments</h3></header>
+        <ul><li>Deep Condition Treatment</li><li>Olaplex Treatment</li><li>Protein Treatment</li><li>Post Color Treatment</li><li>Scalp Renewal Treatment</li></ul></article>
+      <article class="cat"><header><span class="n">10</span><h3>Men&rsquo;s</h3></header>
+        <ul><li>Men&rsquo;s Cuts</li><li>Men&rsquo;s Colouring</li></ul></article>
+    </div>
+
+    <div class="rates">
+      <p><b>About rates.</b> Prices are starting prices and vary by stylist and person. Call us and we will give you a starting price for your service.</p>
+      <p><a href="tel:+17134366563">(713) 436-6563</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="about dark">
+  <div class="wrap">
+    <div>
+      <p class="kicker">About us</p>
+      <h2>We are a cut <i>above the rest.</i></h2>
+      <p>Virtuous Hair Salon specializes in healthy hair, precision cuts, color and designer styles, using the industry&rsquo;s top quality products. A relaxed atmosphere, personalized attention and quality service come together to bring your ultimate satisfaction.</p>
+      <ul class="spec">
+        <li><small>Specialty</small>Healthy hair</li>
+        <li><small>Specialty</small>Precision cuts</li>
+        <li><small>Specialty</small>Color</li>
+        <li><small>Specialty</small>Designer styles</li>
+      </ul>
+    </div>
+    <div class="team">
+      <p class="kicker">Meet our staff</p>
+      <ul>
+        <li><span aria-hidden="true">F</span>Farrah</li>
+        <li><span aria-hidden="true">F</span>Felcia</li>
+        <li><span aria-hidden="true">P</span>Paris</li>
+        <li><span aria-hidden="true">T</span>Tianna</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="quote">
+  <div class="wrap">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><circle cx="6" cy="6.500" r="2.600"/><circle cx="6" cy="17.500" r="2.600"/><path d="M8.200 8l12.300 9.500M8.200 16L20.500 6.500"/></svg>
+    <p>Everything is possible when we start with <i>you.</i></p>
+    <small>Stunning, timeless styles</small>
+  </div>
+</div>
+
+<section id="visit">
+  <div class="wrap">
+    <p class="kicker">Visit our salon</p>
+    <h2>Shadow Creek, <i>Pearland.</i></h2>
+    <div class="visit-grid">
+      <table class="hours">
+        <caption>Hours of operation</caption>
+        <tbody>
+          <tr class="closed"><th scope="row">Sunday &amp; Monday</th><td>Closed</td></tr>
+          <tr><th scope="row">Tuesday</th><td>12:00 pm &ndash; 6:00 pm</td></tr>
+          <tr><th scope="row">Wednesday &ndash; Friday</th><td>10:00 am &ndash; 6:00 pm</td></tr>
+          <tr><th scope="row">Saturday</th><td>8:00 am &ndash; 3:00 pm</td></tr>
+        </tbody>
+      </table>
+      <div class="card">
+        <h3>Book an appointment</h3>
+        <address>2510 Smith Ranch Rd, Unit #106<br>Pearland, TX 77584</address>
+        <div class="btns" style="flex-direction:column">
+          <a class="btn btn-main" href="tel:+17134366563">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.6 21 3 13.4 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8z"/></svg>
+            Call (713) 436-6563
+          </a>
+          <a class="btn btn-line" href="mailto:admin@virtuoushairsalon.com">admin@virtuoushairsalon.com</a>
+        </div>
+        <p class="fine">Book online or give us a call today. Color appointments start with a short questionnaire about your hair.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>Virtuous Hair Salon</b>
+    <span>2510 Smith Ranch Rd, Unit #106, Pearland, TX 77584</span>
+    <span>(713) 436-6563 &middot; admin@virtuoushairsalon.com</span>
+    <span class="demo">Demo concept. Not the live website of Virtuous Hair Salon.</span>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Innovative Pools | Pool cleaning, repair and remodeling in Deer Park, TX</title>
+<meta name="description" content="Innovative Pools, Deer Park TX. Weekly pool cleaning, equipment repair and pool remodeling across the Houston area. Call 281-435-9231 for a free quote.">
+<style>
+:root{
+  --deep:#15235e;
+  --tile:#1d4fb8;
+  --water:#0a6fa8;
+  --sky:#27a9e1;
+  --shallow:#e4f5fb;
+  --foam:#f5fbfd;
+  --sand:#f7f0e3;
+  --coping:#e9dcc3;
+  --buoy:#c9302c;
+  --ink:#16213f;
+  --mute:#4c5876;
+  --head:"Trebuchet MS","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --body:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --serif:Georgia,"Palatino Linotype","Times New Roman",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-text-size-adjust:100%;padding-bottom:68px}
+img,svg{max-width:100%;display:block}
+img{height:auto}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--buoy);outline-offset:3px;border-radius:6px}
+p{margin:0}
+h1,h2,h3{font-family:var(--head);margin:0;color:var(--deep);line-height:1.08;letter-spacing:-.02em}
+h2{font-size:clamp(32px,8.6vw,52px);font-weight:800}
+h1 em{display:block}
+h2 em,h1 em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--water);letter-spacing:-.01em}
+.wrap{width:100%;max-width:1140px;margin:0 auto;padding:0 20px}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--water);margin-bottom:12px}
+.sub{color:var(--mute);margin-top:14px;max-width:36em}
+section{padding:60px 0}
+
+/* waterline tile strip, like the blue tile round a pool */
+.tiles{height:18px;background:
+  linear-gradient(90deg,rgba(255,255,255,.55) 0 2px,transparent 2px) 0 0/18px 18px,
+  linear-gradient(90deg,var(--tile) 0 18px,#2a63d4 18px 36px,#173f97 36px 54px) 0 0/54px 18px;
+  border-top:5px solid var(--coping)}
+
+/* header */
+.top{background:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+.top img{height:54px;width:auto}
+.top-nav{display:none}
+.top-call{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;background:var(--shallow);color:var(--deep);font-weight:700;text-decoration:none;font-size:15px;white-space:nowrap}
+.top-call svg{width:16px;height:16px}
+
+/* hero */
+.hero{background:linear-gradient(180deg,var(--shallow) 0,#cfeef9 100%);position:relative;overflow:hidden}
+.hero .wrap{padding-top:34px;padding-bottom:0;position:relative}
+.hero h1{font-size:clamp(42px,12.6vw,84px);font-weight:800}
+.hero h1 small{display:block;font-family:var(--body);font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--water);margin-bottom:14px;line-height:1.4}
+.lede{margin-top:18px;font-size:18px;color:#2b3759;max-width:31em}
+.cta{display:flex;flex-direction:column;gap:12px;margin-top:24px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:0 26px;border-radius:999px;text-decoration:none;font-weight:800;font-size:18px}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-call{background:var(--deep);color:#fff;box-shadow:0 10px 24px rgba(21,35,94,.28)}
+.btn-soft{background:#fff;color:var(--deep);border:2px solid rgba(21,35,94,.18);font-size:17px;min-height:54px}
+.hours{margin-top:16px;font-size:15px;color:var(--mute);display:flex;align-items:center;gap:8px}
+.hours svg{width:18px;height:18px;flex:none;stroke:var(--water);fill:none;stroke-width:2;stroke-linecap:round}
+.pool{margin:34px auto 0;position:relative;max-width:520px}
+.pool img{width:100%;aspect-ratio:4/3.3;object-fit:cover;border-radius:56% 44% 52% 48% / 46% 54% 46% 54%;border:10px solid var(--coping);box-shadow:0 0 0 6px var(--tile),0 26px 50px rgba(10,60,110,.28)}
+.buoy{position:absolute;left:-4px;bottom:6px;width:84px;height:84px;filter:drop-shadow(0 8px 12px rgba(10,60,110,.3))}
+.wave{display:block;width:100%;height:46px;margin-top:26px}
+
+/* promise strip */
+.promise{background:var(--deep);color:#fff}
+.promise ul{list-style:none;margin:0;padding:8px 0;display:grid}
+.promise li{padding:16px 0;display:flex;gap:14px;align-items:flex-start;border-bottom:1px solid rgba(255,255,255,.14)}
+.promise li:last-child{border-bottom:0}
+.promise b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:34px;line-height:1;color:#8fd8f5;flex:none;min-width:2.2em}
+.promise span{font-size:16px;line-height:1.4;color:#e3ebff}
+.promise span strong{display:block;color:#fff;font-size:17px}
+
+/* weekly plans */
+.plans{display:grid;gap:16px;margin-top:30px}
+.plan{border-radius:22px;padding:26px 22px 28px;background:var(--foam);border:1px solid #cfe6f0;position:relative}
+.plan.full{background:var(--deep);border-color:var(--deep);color:#e3ebff}
+.plan .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--water);background:#fff;border-radius:999px;padding:5px 12px}
+.plan.full .tag{background:#8fd8f5;color:var(--deep)}
+.plan h3{font-size:28px;margin-top:14px;font-weight:800}
+.plan.full h3{color:#fff}
+.plan p{margin-top:8px;color:var(--mute);font-size:16px}
+.plan.full p{color:#c9d6f7}
+.ticks{list-style:none;margin:18px 0 0;padding:0}
+.ticks li{position:relative;padding:9px 0 9px 34px;border-top:1px solid rgba(21,35,94,.1);font-size:16px;line-height:1.4}
+.plan.full .ticks li{border-top-color:rgba(255,255,255,.14)}
+.ticks li::before{content:"";position:absolute;left:2px;top:12px;width:18px;height:18px;border-radius:50%;background:var(--sky)}
+.ticks li::after{content:"";position:absolute;left:8px;top:16px;width:5px;height:9px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.also{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.also li{padding:9px 14px;border-radius:999px;background:var(--sand);font-size:15px;font-weight:600;color:#4a3d1f}
+
+/* deep cleans */
+.cleans{background:var(--shallow)}
+.three{display:grid;gap:14px;margin-top:28px}
+.drop{background:#fff;border-radius:20px;padding:24px 22px;box-shadow:0 8px 24px rgba(10,60,110,.08)}
+.drop svg{width:40px;height:40px;stroke:var(--water);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.drop h3{font-size:23px;margin-top:14px;font-weight:800}
+.drop p{color:var(--mute);margin-top:8px;font-size:16px}
+
+/* repairs */
+.repairs{background:var(--deep);color:#e3ebff;position:relative;overflow:hidden}
+.repairs h2{color:#fff}
+.repairs h2 em{color:#8fd8f5}
+.repairs .eyebrow{color:#8fd8f5}
+.repairs .sub{color:#c9d6f7}
+.fix{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fix li{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:16px 14px;font-weight:700;font-size:16px;line-height:1.25;color:#fff;display:flex;flex-direction:column;gap:6px}
+.fix li i{font-style:normal;font-family:var(--serif);font-size:14px;color:#8fd8f5;font-weight:400}
+.fix li:last-child{grid-column:1/-1}
+.repairs .btn{margin-top:26px;background:#fff;color:var(--deep)}
+
+/* remodel */
+.remodel{background:var(--sand)}
+.shots{display:grid;gap:14px;margin-top:28px}
+.shots figure{margin:0}
+.shots img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px;border:6px solid #fff;box-shadow:0 10px 26px rgba(70,50,10,.16)}
+.shots figcaption{font-size:14px;color:#5d5136;margin-top:8px}
+.rem-text{margin-top:40px}
+.ideas{list-style:none;margin:26px 0 0;padding:0;border-top:2px solid var(--deep)}
+.ideas li{padding:15px 0;border-bottom:1px solid #d9cba9;display:flex;gap:14px;align-items:baseline}
+.ideas b{font-family:var(--head);font-size:20px;color:var(--deep);flex:none;width:7.2em}
+.ideas span{color:#4f4630;font-size:16px;line-height:1.4}
+.quote{margin-top:26px;background:#fff;border-radius:20px;padding:24px 22px;border-left:8px solid var(--sky)}
+.quote p{font-family:var(--serif);font-style:italic;font-size:21px;line-height:1.4;color:var(--deep)}
+.quote a{display:inline-flex;align-items:center;min-height:48px;margin-top:10px;font-weight:800;font-size:19px;color:var(--water);text-underline-offset:4px}
+
+/* area */
+.towns{list-style:none;margin:26px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.towns li{padding:8px 14px;border-radius:999px;border:1px solid #cfe0ea;font-size:15px;font-weight:600;color:var(--deep);background:var(--foam)}
+.towns li.home{background:var(--deep);color:#fff;border-color:var(--deep)}
+
+/* contact */
+.contact{background:linear-gradient(180deg,#cfeef9,var(--shallow))}
+.cgrid{display:grid;gap:14px;margin-top:28px}
+.c{background:#fff;border-radius:18px;padding:20px 22px}
+.c dt{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--water)}
+.c dd{margin:6px 0 0;font-size:19px;font-weight:700;color:var(--deep);line-height:1.35;overflow-wrap:anywhere}
+.c dd small{display:block;font-weight:400;font-size:15px;color:var(--mute)}
+.c a{display:inline-block;padding:10px 0;margin:-10px 0;text-underline-offset:4px}
+dl{margin:0}
+
+footer{background:var(--deep);color:#c9d6f7;padding:30px 0 34px;font-size:14px}
+footer b{color:#fff;font-family:var(--head);font-size:20px}
+footer p+p{margin-top:6px}
+
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--deep);color:#fff;display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;font-weight:800;font-size:17px;text-decoration:none;box-shadow:0 -6px 20px rgba(10,30,80,.3)}
+.bar svg{width:18px;height:18px}
+
+@media (max-width:420px){.top-call span{display:none}.top-call{padding:0 14px}}
+@media (min-width:640px){
+  .plans{grid-template-columns:1fr 1fr}
+  .three{grid-template-columns:repeat(3,1fr)}
+  .shots{grid-template-columns:1fr 1fr}
+  .fix{grid-template-columns:repeat(3,1fr)}
+  .fix li:last-child{grid-column:auto}
+  .cgrid{grid-template-columns:1fr 1fr}
+  .cta{flex-direction:row}
+  .promise ul{grid-template-columns:repeat(3,1fr);gap:28px}
+  .promise li{border-bottom:0;flex-direction:column;gap:6px}
+}
+@media (min-width:940px){
+  body{font-size:18px;padding-bottom:0}
+  .bar{display:none}
+  .wrap{padding:0 36px}
+  section{padding:100px 0}
+  .top img{height:72px}
+  .top-nav{display:flex;gap:28px;margin-left:auto;margin-right:14px;font-size:15px;font-weight:600}
+  .top-nav a{text-decoration:none;color:var(--mute);min-height:44px;display:inline-flex;align-items:center}
+  .top-nav a:hover{color:var(--deep)}
+  .top-call{background:var(--deep);color:#fff;padding:0 22px;font-size:16px}
+  .hero .wrap{padding-top:64px}
+  .hero-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+  .lede{font-size:21px}
+  .pool{margin-top:0;max-width:none}
+  .buoy{width:120px;height:120px;left:-22px;bottom:0}
+  .wave{height:90px;margin-top:48px}
+  .promise ul{padding:26px 0}
+  .promise b{font-size:44px}
+  .plans{gap:24px;margin-top:44px}
+  .plan{padding:38px 36px 40px}
+  .plan h3{font-size:34px}
+  .three{gap:22px;margin-top:44px}
+  .drop{padding:32px 28px}
+  .rep-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:64px;align-items:center}
+  .fix{margin-top:0}
+  .fix li{padding:20px 18px;font-size:17px}
+  .rem-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+  .shots{margin-top:0;grid-template-columns:1fr;gap:22px}
+  .rem-text{margin-top:0}
+  .hero h1{font-size:clamp(52px,5.3vw,68px)}
+  .shots figure:nth-child(2){margin-left:60px}
+  .shots figure:first-child{margin-right:60px}
+  .cgrid{grid-template-columns:1.2fr .9fr 1fr 1.3fr;gap:18px;margin-top:44px}
+  .c dd{font-size:18px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="#top" aria-label="Innovative Pools, top of page"><img src="img/logo.png" width="520" height="181" alt="Innovative Pools logo: a blue pool above the name, with the line For All Your Pool Needs"></a>
+    <nav class="top-nav" aria-label="Sections">
+      <a href="#weekly">Weekly service</a>
+      <a href="#repairs">Repairs</a>
+      <a href="#remodel">Remodeling</a>
+      <a href="#area">Where we work</a>
+    </nav>
+    <a class="top-call" href="tel:+12814359231" aria-label="Call 281-435-9231">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.800a15.100 15.100 0 0 0 6.600 6.600l2.200-2.200a1 1 0 0 1 1-.250c1.100.370 2.300.570 3.600.570a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.500a1 1 0 0 1 1 1c0 1.250.200 2.450.570 3.570a1 1 0 0 1-.250 1z"/></svg>
+      <span>281-435-9231</span>
+    </a>
+  </div>
+</header>
+<div class="tiles" aria-hidden="true"></div>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1><small>Innovative Pools &middot; Deer Park, TX</small>A pool you can <em>just swim in.</em></h1>
+        <p class="lede">We clean, service, repair and remodel pools and spas across the Houston area, with over 20 years of experience. Homes and commercial pools.</p>
+        <div class="cta">
+          <a class="btn btn-call" href="tel:+12814359231">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.800a15.100 15.100 0 0 0 6.600 6.600l2.200-2.200a1 1 0 0 1 1-.250c1.100.370 2.300.570 3.600.570a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.500a1 1 0 0 1 1 1c0 1.250.200 2.450.570 3.570a1 1 0 0 1-.250 1z"/></svg>
+            Call 281-435-9231
+          </a>
+          <a class="btn btn-soft" href="#weekly">See weekly service</a>
+        </div>
+        <p class="hours"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Monday to Friday, 8 to 5. Free quotes.</p>
+      </div>
+      <div class="pool">
+        <img src="img/04.jpg" width="640" height="480" alt="A freeform backyard pool with clear blue water, blue waterline tile and tan coping, with shrubs behind it">
+        <svg class="buoy" viewBox="0 0 100 100" aria-hidden="true">
+          <circle cx="50" cy="50" r="36" fill="none" stroke="#fff" stroke-width="22"/>
+          <circle cx="50" cy="50" r="36" fill="none" stroke="#c9302c" stroke-width="22" stroke-dasharray="28.270 28.270" stroke-dashoffset="14"/>
+          <circle cx="50" cy="50" r="47" fill="none" stroke="rgba(21,35,94,.25)" stroke-width="1.500"/>
+          <circle cx="50" cy="50" r="25" fill="none" stroke="rgba(21,35,94,.25)" stroke-width="1.500"/>
+        </svg>
+      </div>
+    </div>
+    <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 40c120-30 240-30 360 0s240 30 360 0 240-30 360 0 240 30 360 0v50H0z" fill="#27a9e1" opacity=".35"/>
+      <path d="M0 58c120-24 240-24 360 0s240 24 360 0 240-24 360 0 240 24 360 0v32H0z" fill="#15235e"/>
+    </svg>
+  </div>
+
+  <div class="promise">
+    <div class="wrap">
+      <ul>
+        <li><b>20+</b><span><strong>Years of experience</strong>Cleaning, maintaining, upgrading and remodeling pools in the Houston area.</span></li>
+        <li><b>All in</b><span><strong>Chemicals provided</strong>Swimming pool chemicals come with the service, so you do not store them at home.</span></li>
+        <li><b>Free</b><span><strong>Quotes</strong>We are happy to give you a free quote, with ideas for a remodel if you want them.</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="weekly">
+    <div class="wrap">
+      <p class="eyebrow">Every week</p>
+      <h2>Weekly service, <em>two ways</em></h2>
+      <p class="sub">Pool care is labor intensive. Pick how much of it you want off your hands.</p>
+      <div class="plans">
+        <article class="plan">
+          <span class="tag">Weekly</span>
+          <h3>Basic Chemical Service</h3>
+          <p>For owners who would rather not handle and store chemicals.</p>
+          <ul class="ticks">
+            <li>Water tested every visit</li>
+            <li>Chemicals added to balance the water</li>
+            <li>You empty your own baskets</li>
+          </ul>
+        </article>
+        <article class="plan full">
+          <span class="tag">Weekly &middot; the whole job</span>
+          <h3>Full Service Pool Cleaning</h3>
+          <p>Everything, done for you.</p>
+          <ul class="ticks">
+            <li>Bottom vacuumed</li>
+            <li>Surface skimmed</li>
+            <li>All baskets emptied</li>
+            <li>Walls brushed</li>
+            <li>Water tested and chemicals balanced</li>
+            <li>Equipment and pool checked by eye, and any issue reported to you</li>
+          </ul>
+        </article>
+      </div>
+      <ul class="also" aria-label="Also offered">
+        <li>Commercial and residential pools</li>
+        <li>Salt water system maintenance</li>
+        <li>Stain removal</li>
+        <li>Spas too</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="cleans" id="cleans">
+    <div class="wrap">
+      <p class="eyebrow">When it needs more</p>
+      <h2>Green, stained or <em>slow to clear?</em></h2>
+      <div class="three">
+        <article class="drop">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 5c6 8 10 13 10 19a10 10 0 0 1-20 0c0-6 4-11 10-19z"/><path d="M15 25a5 5 0 0 0 5 5"/></svg>
+          <h3>Algae removal</h3>
+          <p>The pool is shocked with high chlorine and algaecides, then the dead algae is vacuumed out. It takes between two days and two weeks, depending on how bad it is.</p>
+        </article>
+        <article class="drop">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="18" width="28" height="14" rx="3"/><path d="M6 24c4-3 6 3 10 0s6 3 9 0 5 3 9 0M14 12l2-5M22 12l2-5"/></svg>
+          <h3>Acid wash</h3>
+          <p>The pool is drained and the plaster scrubbed with a water and muriatic acid mix to lift stains and yellowing.</p>
+        </article>
+        <article class="drop">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="11" y="6" width="18" height="28" rx="5"/><path d="M16 12v16M20 12v16M24 12v16"/></svg>
+          <h3>Filter cleaning</h3>
+          <p>Grids or cartridges and the inside of the filter are rinsed and inspected, damaged ones replaced, and the filter put back together and recharged.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="repairs" id="repairs">
+    <div class="wrap rep-grid">
+      <div>
+        <p class="eyebrow">Repair and installation</p>
+        <h2>Something humming, leaking or <em>not switching on?</em></h2>
+        <p class="sub">Complete repair and maintenance for the equipment that keeps a pool running. Tell us what it is doing and we will take a look.</p>
+        <a class="btn" href="tel:+12814359231">Call 281-435-9231</a>
+      </div>
+      <ul class="fix">
+        <li><i>01</i>Filters</li>
+        <li><i>02</i>Pumps</li>
+        <li><i>03</i>Heaters</li>
+        <li><i>04</i>Automatic pool cleaners</li>
+        <li><i>05</i>Pool and spa lights</li>
+        <li><i>06</i>Control systems</li>
+        <li><i>07</i>Equipment leaks</li>
+        <li><i>08</i>Plumbing repairs</li>
+        <li><i>09</i>Skimmer replacement</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="remodel" id="remodel">
+    <div class="wrap rem-grid">
+      <div class="shots">
+        <figure>
+          <img src="img/05.jpg" width="640" height="480" loading="lazy" alt="An empty pool with a smooth new white surface, steps marked with small blue tiles, blue waterline tile, brick coping and a raised round spa">
+          <figcaption>A fresh white surface, tiled steps and a raised spa.</figcaption>
+        </figure>
+        <figure>
+          <img src="img/06.jpg" width="640" height="480" loading="lazy" alt="A rectangular backyard pool with a new white surface starting to fill with water, edged in blue tile and brick coping">
+          <figcaption>A fresh white surface, starting to fill with water.</figcaption>
+        </figure>
+      </div>
+      <div class="rem-text">
+        <p class="eyebrow">Remodeling and construction</p>
+        <h2>Tired pool? <em>Make it new.</em></h2>
+        <p class="sub">A remodel can be as small as new tile or as big as a new look for the whole yard.</p>
+        <ul class="ideas">
+          <li><b>Plaster</b><span>Replace tired, stained plaster with a new plaster design.</span></li>
+          <li><b>Tile and coping</b><span>A tile or coping change to update the look.</span></li>
+          <li><b>Water features</b><span>From a calm fountain to a waterfall.</span></li>
+          <li><b>Lighting</b><span>LED and color changing lighting effects.</span></li>
+          <li><b>Automation</b><span>Complete pool automation and control.</span></li>
+        </ul>
+        <div class="quote">
+          <p>We will be happy to give you a free quote and suggest ideas for a remodel or expansion.</p>
+          <a href="tel:+12814359231">Call 281-435-9231</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="area">
+    <div class="wrap">
+      <p class="eyebrow">Where we work</p>
+      <h2>Deer Park and <em>all around Houston</em></h2>
+      <ul class="towns">
+        <li class="home">Deer Park</li><li>Houston</li><li>Pasadena</li><li>La Porte</li><li>South Houston</li><li>Clear Lake</li><li>Crosby</li><li>Pearland</li><li>Friendswood</li><li>Webster</li><li>Baytown</li><li>Nassau Bay</li><li>Seabrook</li><li>League City</li><li>Jacinto City</li><li>Channelview</li><li>Galena Park</li><li>Humble</li><li>Barrett Station</li><li>Highlands</li><li>Huffman</li><li>Manvel</li><li>Alvin</li><li>Dickinson</li><li>Kemah</li><li>Bacliff</li><li>Taylor Lake Village</li><li>Texas City</li><li>Bellaire</li><li>Missouri City</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <p class="eyebrow">Get in touch</p>
+      <h2>Call for a <em>free quote</em></h2>
+      <dl class="cgrid">
+        <div class="c"><dt>Address</dt><dd>1122 P St<small>Deer Park, TX 77536</small></dd></div>
+        <div class="c"><dt>Phone</dt><dd><a href="tel:+12814359231">281-435-9231</a></dd></div>
+        <div class="c"><dt>Hours</dt><dd>Monday to Friday<small>8 to 5</small></dd></div>
+        <div class="c"><dt>Email</dt><dd><a href="mailto:robert@innovativepools.net">robert@innovativepools.net</a></dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<div class="tiles" aria-hidden="true"></div>
+<footer>
+  <div class="wrap">
+    <p><b>Innovative Pools</b></p>
+    <p>1122 P St, Deer Park, TX 77536</p>
+    <p>Demo concept. Not the live website of Innovative Pools.</p>
+  </div>
+</footer>
+
+<a class="bar" href="tel:+12814359231">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.800a15.100 15.100 0 0 0 6.600 6.600l2.200-2.200a1 1 0 0 1 1-.250c1.100.370 2.300.570 3.600.570a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.500a1 1 0 0 1 1 1c0 1.250.200 2.450.570 3.570a1 1 0 0 1-.250 1z"/></svg>
+  Call 281-435-9231
+</a>
+</body>
+</html>

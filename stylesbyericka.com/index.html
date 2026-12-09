@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hair Iz Hair Salon · Styles by Ericka · Humble, TX</title>
+<meta name="description" content="Hair Iz Hair Salon in Humble, Texas. Stylist and barber on-site. Natural hair care, silk presses, locs, extensions, quick weaves, relaxers, fades and shaves. Walk-ins welcome.">
+<style>
+:root{
+  --wine:#5a1430; --wine-deep:#35091b; --plum:#7b2a5a;
+  --cream:#faf4ea; --sand:#ecdcc6; --tan:#d8b995;
+  --gold:#d9b36c; --copper:#a9562a; --ink:#27161c; --muted:#5d474d;
+  --serif:"Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --sans:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--cream);font-size:17px;line-height:1.6;-webkit-text-size-adjust:100%}
+img,svg{max-width:100%}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+h1,h2,h3,p{margin:0}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 22px}
+.eyebrow{font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;font-weight:600}
+.script{font-family:var(--serif);font-style:italic}
+
+/* ---------- header ---------- */
+.top{background:var(--wine-deep);color:var(--cream)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
+.mark{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:44px}
+.mark svg{flex:none}
+.mark b{font-family:var(--serif);font-size:19px;font-weight:700;letter-spacing:.02em;line-height:1.1;display:block}
+.mark span{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.top nav{display:none}
+.top-call{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1.5px solid var(--gold);border-radius:999px;color:var(--cream);text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap}
+.top-call svg{color:var(--gold)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;background:linear-gradient(160deg,var(--wine) 0%,var(--wine-deep) 70%);color:var(--cream);overflow:hidden}
+.strands{position:absolute;right:-190px;top:0;height:100%;width:340px;opacity:.38;pointer-events:none}
+.hero .wrap{position:relative;padding-top:44px;padding-bottom:64px}
+.hero .eyebrow{color:var(--gold)}
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(46px,13.5vw,96px);line-height:.95;letter-spacing:-.01em;margin-top:14px}
+h1 em{display:block;font-weight:400;font-size:.5em;color:var(--gold);margin-top:10px;letter-spacing:0}
+.lede{margin-top:22px;font-size:19px;max-width:30em;color:#f3e6d6}
+.lede strong{color:#fff;font-weight:600}
+.cta{display:flex;flex-direction:column;gap:12px;margin-top:28px;max-width:420px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:10px 22px;border-radius:999px;text-decoration:none;font-weight:700;font-size:18px;text-align:center}
+.btn-gold{background:var(--gold);color:#2a0a16;box-shadow:0 10px 24px rgba(0,0,0,.28)}
+.btn-line{border:1.5px solid rgba(250,244,234,.55);color:var(--cream);font-weight:600;font-size:16px;min-height:52px}
+.btn small{font-weight:500;font-size:13px;display:block;opacity:.85}
+.chips{list-style:none;margin:30px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{font-size:13.5px;padding:7px 13px;border-radius:999px;background:rgba(250,244,234,.1);border:1px solid rgba(217,179,108,.4);color:#f6ead9}
+
+/* ---------- wave divider ---------- */
+.wave{display:block;width:100%;height:38px}
+
+/* ---------- intro ---------- */
+.intro{padding:56px 0 20px}
+.intro p.big{font-family:var(--serif);font-size:clamp(25px,6.4vw,40px);line-height:1.25;color:var(--wine);max-width:20em}
+.intro p.big i{color:var(--copper)}
+.intro p.small{margin-top:18px;max-width:36em;color:var(--muted)}
+
+/* ---------- sections ---------- */
+section{padding:56px 0}
+.sec-head .eyebrow{color:var(--copper)}
+h2{font-family:var(--serif);font-size:clamp(32px,8vw,48px);line-height:1.08;color:var(--wine-deep);margin-top:8px;font-weight:700}
+h2 i{font-weight:400;color:var(--wine)}
+
+/* services */
+.chairs{display:grid;gap:18px;margin-top:30px}
+.chair{border-radius:22px;padding:28px 24px 26px;position:relative;overflow:hidden}
+.chair.salon{background:var(--sand)}
+.chair.barber{background:var(--wine-deep);color:var(--cream)}
+.chair .ico{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--wine);color:var(--gold)}
+.chair.barber .ico{background:var(--gold);color:var(--wine-deep)}
+.chair h3{font-family:var(--serif);font-size:28px;margin-top:16px;line-height:1.15}
+.chair .with{font-size:14px;letter-spacing:.04em;color:var(--muted);margin-top:2px}
+.chair.barber .with{color:var(--tan)}
+.menu{list-style:none;margin:20px 0 0;padding:0}
+.menu li{display:flex;align-items:baseline;gap:12px;padding:13px 0;border-top:1px solid rgba(39,22,28,.16);font-family:var(--serif);font-size:20px}
+.chair.barber .menu li{border-color:rgba(250,244,234,.2)}
+.menu li span{font-family:var(--sans);font-size:12px;font-weight:700;color:var(--copper);letter-spacing:.08em;min-width:22px}
+.chair.barber .menu li span{color:var(--gold)}
+.chair .note{margin-top:18px;font-size:14.5px;color:var(--muted)}
+.chair.barber .note{color:#e8d6c4}
+
+/* textures band */
+.band{background:var(--wine);color:var(--cream);padding:0;position:relative;overflow:hidden}
+.band .wrap{padding-top:58px;padding-bottom:58px;position:relative}
+.band blockquote{margin:0;font-family:var(--serif);font-style:italic;font-size:clamp(30px,8.4vw,58px);line-height:1.12;max-width:14em}
+.band blockquote b{font-style:normal;color:var(--gold);font-weight:700}
+.band p{margin-top:18px;font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:var(--tan)}
+.swatches{display:flex;gap:0;height:10px}
+.swatches i{flex:1}
+
+/* team */
+.team{display:grid;gap:18px;margin-top:30px}
+.person{background:#fff;border:1px solid #e7d8c4;border-radius:22px;padding:26px 24px}
+.pers-top{display:flex;align-items:center;gap:16px}
+.mono{flex:none;width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-style:italic;font-size:34px;color:var(--cream);background:radial-gradient(circle at 30% 25%,var(--plum),var(--wine-deep))}
+.person.b .mono{background:radial-gradient(circle at 30% 25%,#c9833f,#6d3413)}
+.person h3{font-family:var(--serif);font-size:26px;line-height:1.15;color:var(--wine-deep)}
+.role{font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--copper);font-weight:700;margin-top:4px}
+.person p.say{margin-top:18px;font-family:var(--serif);font-size:19px;line-height:1.5;color:#3d2830}
+.person a.reach{margin-top:20px;display:flex;align-items:center;justify-content:center;gap:9px;min-height:52px;border-radius:999px;background:var(--wine);color:#fff;text-decoration:none;font-weight:700;font-size:16.5px;padding:8px 18px;text-align:center}
+.person.b a.reach{background:var(--wine-deep)}
+.person .fine{margin-top:12px;font-size:14px;color:var(--muted);text-align:center}
+
+/* book steps */
+.book{background:var(--sand)}
+.steps{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:14px;counter-reset:s}
+.steps li{counter-increment:s;background:var(--cream);border-radius:18px;padding:22px 22px 22px 76px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:20px;top:20px;width:40px;height:40px;border-radius:50%;border:1.5px solid var(--wine);color:var(--wine);font-family:var(--serif);font-size:21px;display:grid;place-items:center}
+.steps h3{font-family:var(--serif);font-size:22px;color:var(--wine-deep);line-height:1.2}
+.steps p{margin-top:6px;color:var(--muted);font-size:16px}
+.steps a{color:var(--wine);font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:10px 0;min-height:44px}
+
+/* visit */
+.visit{background:var(--wine-deep);color:var(--cream);padding-bottom:64px}
+.visit h2{color:var(--cream)}
+.visit h2 i{color:var(--gold)}
+.visit .sec-head .eyebrow{color:var(--gold)}
+.vgrid{display:grid;gap:26px;margin-top:30px}
+.vcard{border-top:1px solid rgba(217,179,108,.45);padding-top:18px}
+.vcard h3{font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.vcard p,.vcard address{margin-top:10px;font-style:normal;font-family:var(--serif);font-size:22px;line-height:1.4}
+.vcard .sub{font-family:var(--sans);font-size:15px;color:#e3cfbb;margin-top:6px}
+.tel-list{list-style:none;margin:8px 0 0;padding:0}
+.tel-list li{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid rgba(250,244,234,.14)}
+.tel-list a{font-family:var(--serif);font-size:22px;text-decoration:none;min-height:48px;display:inline-flex;align-items:center}
+.tel-list span{font-size:13px;color:var(--tan);letter-spacing:.06em;text-transform:uppercase}
+.ph{display:inline-block;border:1px dashed var(--gold);border-radius:8px;padding:2px 10px;color:var(--gold)}
+.visit .btn{margin-top:34px;max-width:420px}
+
+footer{background:#1f050f;color:#e6d5c5;padding:26px 0 30px;font-size:14px;text-align:center}
+footer p+p{margin-top:6px;color:#c7ae9c}
+
+/* ---------- desktop ---------- */
+@media (min-width:760px){
+  body{font-size:18px}
+  .wrap{padding:0 40px}
+  .top nav{display:flex;gap:28px;font-size:15px}
+  .top nav a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center;color:#f1e3d2}
+  .top nav a:hover{color:var(--gold)}
+  .strands{right:0;width:46%;opacity:.85}
+  .hero .wrap{padding-top:84px;padding-bottom:110px}
+  .hero-copy{max-width:60%}
+  .cta{flex-direction:row;max-width:none}
+  .cta .btn{padding-left:30px;padding-right:30px}
+  .wave{height:64px}
+  .intro{padding:84px 0 30px}
+  section{padding:84px 0}
+  .chairs{grid-template-columns:1.25fr 1fr;gap:24px;align-items:start}
+  .chair{padding:40px 38px}
+  .chair.salon .menu{columns:2;column-gap:34px}
+  .chair.salon .menu li{break-inside:avoid}
+  .chair.barber{margin-top:48px}
+  .band .wrap{padding-top:96px;padding-bottom:96px}
+  .team{grid-template-columns:1fr 1fr;gap:24px}
+  .person{padding:36px 34px;display:flex;flex-direction:column}
+  .person a.reach{margin-top:auto}
+  .person p.say{margin-bottom:24px}
+  .steps{grid-template-columns:repeat(3,1fr);gap:20px}
+  .steps li{padding:78px 26px 28px}
+  .steps li::before{left:26px;top:24px}
+  .vgrid{grid-template-columns:1.1fr 1fr 1fr;gap:44px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Hair Iz Hair Salon, top of page">
+      <svg width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="#d9b36c" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="25" r="4.2"/><circle cx="25" cy="25" r="4.2"/><path d="M11.6 21.6 24 4M22.4 21.6 10 4"/></svg>
+      <div><b>Hair Iz Hair</b><span>Salon · Humble</span></div>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#services">Services</a>
+      <a href="#team">Stylist &amp; barber</a>
+      <a href="#book">How to book</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="top-call" href="tel:+18328000672">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+      Call
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+<div class="hero">
+  <svg class="strands" viewBox="0 0 400 600" preserveAspectRatio="xMidYMid slice" fill="none" stroke-linecap="round" aria-hidden="true">
+    <g stroke-width="26">
+      <path d="M60 -20C150 120-20 300 80 620" stroke="#f0d9a0"/>
+      <path d="M110 -20C200 130 30 310 130 620" stroke="#e2b961"/>
+      <path d="M165 -20C255 140 85 320 185 620" stroke="#c98a45"/>
+      <path d="M220 -20C310 150 140 330 240 620" stroke="#b3541f"/>
+      <path d="M275 -20C365 160 195 340 295 620" stroke="#6b2f1c"/>
+      <path d="M330 -20C420 170 250 350 350 620" stroke="#8a2f68"/>
+      <path d="M385 -20C475 180 305 360 405 620" stroke="#6a1e52"/>
+    </g>
+    <g stroke-width="1.5" stroke="#fff" opacity=".35">
+      <path d="M52 -20C142 120-28 300 72 620"/><path d="M118 -20C208 130 38 310 138 620"/>
+      <path d="M172 -20C262 140 92 320 192 620"/><path d="M228 -20C318 150 148 330 248 620"/>
+      <path d="M283 -20C373 160 203 340 303 620"/><path d="M338 -20C428 170 258 350 358 620"/>
+    </g>
+  </svg>
+  <div class="wrap">
+    <div class="hero-copy">
+      <p class="eyebrow">Stylist &amp; barber on-site · Humble, Texas</p>
+      <h1>Hair Iz Hair Salon <em class="script">Styles by Ericka</em></h1>
+      <p class="lede">Silk presses, natural hair care, locs, extensions and sharp barber fades, <strong>where all hair textures are welcome.</strong></p>
+      <div class="cta">
+        <a class="btn btn-gold" href="tel:+18328000672">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          Call (832) 800-0672
+        </a>
+        <a class="btn btn-line" href="#book">How to book</a>
+      </div>
+      <ul class="chips" aria-label="Good to know">
+        <li>Walk-ins welcome</li>
+        <li>Call or text</li>
+        <li>7825 FM 1960 Business #C</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="intro">
+  <div class="wrap">
+    <p class="big">Stunning hairstyles, realistic extensions and expert hair care, <i>in a friendly room on FM 1960.</i></p>
+    <p class="small">Hair Iz Hair is a salon and barber under one roof in Humble. Come for the latest styles, tailored chemical treatments and natural hair care, or sit down with the barber for a fade and a shave.</p>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Services</p>
+      <h2>Two chairs, <i>one salon</i></h2>
+    </div>
+    <div class="chairs">
+      <article class="chair salon">
+        <div class="ico" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="25" r="4.2"/><circle cx="25" cy="25" r="4.2"/><path d="M11.6 21.6 24 4M22.4 21.6 10 4"/></svg>
+        </div>
+        <h3>The salon chair</h3>
+        <p class="with">with Ericka, master stylist</p>
+        <ul class="menu">
+          <li><span>01</span>Silk presses</li>
+          <li><span>02</span>Natural hair care</li>
+          <li><span>03</span>Dreadlocks</li>
+          <li><span>04</span>Hair extensions</li>
+          <li><span>05</span>Quick weaves</li>
+          <li><span>06</span>Relaxers</li>
+          <li><span>07</span>Chemical treatments</li>
+          <li><span>08</span>The latest styles</li>
+        </ul>
+        <p class="note">Not sure what your hair needs? Call and talk it through before you book.</p>
+      </article>
+      <article class="chair barber">
+        <div class="ico" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2.5" width="8" height="19" rx="3"/><path d="M8 8l8 4M8 13l8 4"/></svg>
+        </div>
+        <h3>The barber chair</h3>
+        <p class="with">with E. The Barber, master barber</p>
+        <ul class="menu">
+          <li><span>01</span>Precision fades</li>
+          <li><span>02</span>Shaves</li>
+        </ul>
+        <p class="note">Top-notch fades and shaves in a relaxed environment. After-hours appointments available.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="band">
+  <div class="swatches" aria-hidden="true"><i style="background:#f0d9a0"></i><i style="background:#e2b961"></i><i style="background:#c98a45"></i><i style="background:#b3541f"></i><i style="background:#6b2f1c"></i><i style="background:#8a2f68"></i></div>
+  <div class="wrap">
+    <blockquote>A welcoming space that celebrates <b>all hair textures.</b></blockquote>
+    <p>Ericka, salon owner</p>
+  </div>
+</div>
+
+<section id="team">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Meet the team</p>
+      <h2>Who you will <i>sit with</i></h2>
+    </div>
+    <div class="team">
+      <article class="person">
+        <div class="pers-top">
+          <div class="mono" aria-hidden="true">E</div>
+          <div>
+            <h3>Ericka</h3>
+            <p class="role">Salon owner &amp; master stylist</p>
+          </div>
+        </div>
+        <p class="say">The owner of Hair Iz Hair and the name behind Styles by Ericka, with over 20 years of experience behind the chair.</p>
+        <a class="reach" href="tel:+18328000672">Call the salon · (832) 800-0672</a>
+      </article>
+      <article class="person b">
+        <div class="pers-top">
+          <div class="mono" aria-hidden="true">E.</div>
+          <div>
+            <h3>E. The Barber <span style="font-weight:400;font-style:italic">(Ethan)</span></h3>
+            <p class="role">Master barber</p>
+          </div>
+        </div>
+        <p class="say">&ldquo;Let&rsquo;s make sure you look and feel your best.&rdquo; Fades and shaves, with after-hours appointments available.</p>
+        <a class="reach" href="tel:+18325617047">Call or text E. · (832) 561-7047</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">How to book</p>
+      <h2>Three easy <i>ways in</i></h2>
+    </div>
+    <ol class="steps">
+      <li>
+        <h3>Call the salon</h3>
+        <p>Tell us what you want done and we will find you a time.</p>
+        <a href="tel:+18328000672">(832) 800-0672</a>
+      </li>
+      <li>
+        <h3>Send a text</h3>
+        <p>Easier to type than talk? Text Ericka&rsquo;s cell.</p>
+        <a href="sms:+18322456806">(832) 245-6806</a>
+      </li>
+      <li>
+        <h3>Just walk in</h3>
+        <p>Walk-ins are welcome. Call ahead if you want to be sure of a chair.</p>
+        <a href="#visit">Find the salon</a>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Visit</p>
+      <h2>Find us <i>in Humble</i></h2>
+    </div>
+    <div class="vgrid">
+      <div class="vcard">
+        <h3>Address</h3>
+        <address>7825 FM 1960 Business #C<br>Humble, TX 77338</address>
+        <p class="sub">Walk-ins welcome.</p>
+      </div>
+      <div class="vcard">
+        <h3>Call or text</h3>
+        <ul class="tel-list">
+          <li><a href="tel:+18328000672">(832) 800-0672</a><span>Salon</span></li>
+          <li><a href="tel:+18322456806">(832) 245-6806</a><span>Ericka&rsquo;s cell</span></li>
+          <li><a href="tel:+18325617047">(832) 561-7047</a><span>Barber</span></li>
+        </ul>
+      </div>
+      <div class="vcard">
+        <h3>Hours</h3>
+        <p><span class="ph">[Opening hours]</span></p>
+        <p class="sub">After-hours barber appointments available.</p>
+      </div>
+    </div>
+    <a class="btn btn-gold" href="tel:+18328000672">Call (832) 800-0672</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Demo concept. Not the live website of Hair Iz Hair Salon Suites By Ericka.</p>
+    <p>7825 FM 1960 Business #C, Humble, TX 77338</p>
+  </div>
+</footer>
+
+</body>
+</html>

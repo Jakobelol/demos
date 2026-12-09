@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Bug Stoppers Pest Control | Conroe, The Woodlands and greater Houston</title>
+<meta name="description" content="Pest control for homes and businesses in Conroe, The Woodlands, Houston, Austin and College Station. Call 281-363-3000 for a free estimate.">
+<style>
+:root{
+  --teal:#0b5d66; --teal-deep:#073f46; --teal-ink:#052c31;
+  --cream:#fbf4e2; --paper:#fffaf0; --sun:#f6c928; --sun-deep:#d9a90c;
+  --red:#b92a23; --ink:#17252a; --muted:#4a5a5e; --line:#e4d9bd;
+  --slab:Rockwell,"Rockwell Nova","Roboto Slab","DejaVu Serif",Georgia,serif;
+  --sans:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--cream);font-size:17px;line-height:1.55;-webkit-text-size-adjust:100%}
+img{max-width:100%;display:block}
+a{color:inherit}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--slab);line-height:1.08;margin:0}
+h2{font-size:clamp(1.8rem,6vw,2.7rem);letter-spacing:-.01em}
+.eyebrow{font-family:var(--sans);font-weight:800;font-size:.76rem;letter-spacing:.16em;text-transform:uppercase}
+.rule{display:flex;align-items:center;gap:10px;margin:0 0 14px;color:var(--red)}
+.rule::before{content:"";width:34px;height:4px;background:var(--red);border-radius:2px}
+
+/* header */
+.top{background:var(--paper);border-bottom:3px solid var(--ink)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:8px;padding-bottom:8px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:48px}
+.brand img{width:58px;height:44px;object-fit:contain}
+.brand b{font-family:var(--slab);font-size:1.12rem;line-height:1.05;display:block}
+.brand small{display:block;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red);font-weight:800}
+.top-call{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;background:var(--ink);color:#fff;border-radius:8px;text-decoration:none;font-weight:800;font-size:.95rem;white-space:nowrap}
+.top-call svg{width:17px;height:17px;flex:none}
+.top-call span{display:none}
+
+/* hero */
+.hero{background:var(--teal);color:#fff;position:relative;overflow:hidden;
+  background-image:radial-gradient(rgba(255,255,255,.07) 1.5px,transparent 1.6px);background-size:22px 22px}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:14px;
+  background:repeating-linear-gradient(-45deg,var(--sun) 0 16px,var(--ink) 16px 32px)}
+.hero .wrap{padding-top:38px;padding-bottom:58px;display:grid;gap:34px}
+.hero .eyebrow{color:var(--sun)}
+.hero h1{font-size:clamp(2.9rem,13.5vw,5.6rem);letter-spacing:-.02em;margin:12px 0 16px;text-shadow:0 3px 0 var(--teal-ink)}
+.hero h1 em{font-style:normal;color:var(--sun)}
+.hero p.lead{font-size:1.12rem;max-width:34em;margin:0 0 24px;color:#eaf6f6}
+.btns{display:flex;flex-direction:column;gap:12px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:60px;padding:10px 22px;border-radius:10px;text-decoration:none;font-weight:800;font-size:1.15rem;text-align:center}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-call{background:var(--sun);color:var(--ink);box-shadow:0 5px 0 var(--teal-ink)}
+.btn-call small{display:block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:800;opacity:.8;line-height:1.2}
+.btn-call strong{display:block;font-family:var(--slab);font-size:1.45rem;line-height:1.1}
+.btn-ghost{border:2px solid rgba(255,255,255,.75);color:#fff;font-size:1rem;min-height:52px}
+.patch{justify-self:center;width:min(250px,70%);background:var(--paper);padding:10px 10px 12px;border-radius:6px;transform:rotate(3deg);box-shadow:0 14px 30px rgba(0,0,0,.35);margin:0}
+.patch img{width:100%;height:auto;aspect-ratio:560/660;object-fit:cover;border-radius:3px}
+.patch figcaption{font-family:var(--slab);color:var(--ink);font-size:.92rem;text-align:center;padding-top:9px;line-height:1.25}
+
+/* proof strip */
+.proof{background:var(--ink);color:#fff}
+.proof ul{list-style:none;margin:0;padding:22px 0;display:grid;grid-template-columns:1fr 1fr;gap:18px 16px}
+.proof li{display:flex;gap:10px;align-items:flex-start;font-size:.92rem;line-height:1.3}
+.proof svg{width:26px;height:26px;flex:none;color:var(--sun)}
+.proof b{display:block;font-family:var(--slab);font-size:1.02rem;color:var(--sun)}
+
+section{padding:58px 0}
+.intro{max-width:40em;color:var(--muted);margin:12px 0 0}
+
+/* pests */
+.pests ul{list-style:none;padding:0;margin:26px 0 0;display:flex;flex-wrap:wrap;gap:9px}
+.pests li{background:var(--paper);border:2px solid var(--ink);border-radius:999px;padding:8px 15px;font-weight:700;font-size:.97rem}
+.pests li:nth-child(3n+1){background:var(--sun)}
+.pests .more{border-style:dashed;background:transparent;color:var(--muted)}
+
+/* services */
+.services{background:var(--paper);border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)}
+.cards{display:grid;gap:16px;margin-top:30px}
+.card{background:#fff;border:2px solid var(--ink);border-radius:12px;padding:22px 20px 20px;box-shadow:5px 5px 0 var(--teal);position:relative}
+.card .ico{width:50px;height:50px;border-radius:10px;background:var(--teal);color:var(--sun);display:grid;place-items:center;margin-bottom:14px}
+.card .ico svg{width:28px;height:28px}
+.card h3{font-size:1.35rem;margin-bottom:10px}
+.card ul{margin:0;padding:0;list-style:none}
+.card li{padding:7px 0 7px 24px;border-top:1px dashed var(--line);position:relative;font-size:.98rem}
+.card li::before{content:"";position:absolute;left:2px;top:15px;width:10px;height:10px;background:var(--red);transform:rotate(45deg)}
+.card .note{margin:12px 0 0;font-size:.9rem;font-weight:700;color:var(--teal)}
+.card.dark{background:var(--teal-deep);color:#fff;box-shadow:5px 5px 0 var(--sun)}
+.card.dark .ico{background:var(--sun);color:var(--teal-deep)}
+.card.dark li{border-color:rgba(255,255,255,.25)}
+.card.dark li::before{background:var(--sun)}
+.card.dark .note{color:var(--sun)}
+
+/* rodents steps */
+.steps{background:var(--teal);color:#fff;background-image:radial-gradient(rgba(255,255,255,.07) 1.5px,transparent 1.6px);background-size:22px 22px}
+.steps .rule{color:var(--sun)}.steps .rule::before{background:var(--sun)}
+.steps ol{list-style:none;counter-reset:s;margin:30px 0 0;padding:0;display:grid;gap:22px}
+.steps li{counter-increment:s;padding-left:74px;position:relative;min-height:56px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:56px;height:56px;border-radius:50%;background:var(--sun);color:var(--ink);font-family:var(--slab);font-size:1.7rem;font-weight:700;display:grid;place-items:center;box-shadow:0 4px 0 var(--teal-ink)}
+.steps h3{font-size:1.25rem;margin-bottom:4px}
+.steps p{margin:0;color:#e3f2f2}
+
+/* prices */
+.tickets{display:grid;gap:14px;margin-top:28px}
+.ticket{background:var(--paper);border:2px solid var(--ink);border-radius:12px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px;padding:18px 18px}
+.ticket h3{font-size:1.25rem}
+.ticket p{margin:3px 0 0;color:var(--muted);font-size:.93rem}
+.price{font-family:var(--slab);text-align:right;line-height:1}
+.price small{display:block;font-family:var(--sans);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:var(--red);margin-bottom:4px}
+.price b{font-size:2rem}
+.included{display:inline-block;margin-top:22px;background:var(--ink);color:var(--sun);font-weight:800;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;padding:8px 14px;border-radius:6px}
+.plans{display:grid;gap:16px;margin-top:34px}
+.plan{border:2px solid var(--ink);border-radius:12px;background:#fff;overflow:hidden}
+.plan header{padding:16px 18px;display:flex;justify-content:space-between;align-items:baseline;gap:10px;border-bottom:2px solid var(--ink)}
+.plan.gold header{background:var(--sun)}
+.plan.silver header{background:#dfe5e6}
+.plan.bronze header{background:#e9c7a2}
+.plan h3{font-size:1.3rem}
+.plan header span{font-family:var(--slab);font-weight:700;font-size:1.05rem;white-space:nowrap}
+.plan ul{list-style:none;margin:0;padding:8px 18px 14px}
+.plan li{padding:8px 0;border-bottom:1px dashed var(--line);font-size:.97rem}
+.plan li:last-child{border:0;font-weight:800;color:var(--teal)}
+.extras{display:grid;gap:14px;margin-top:34px}
+.extra{border-left:6px solid var(--red);background:var(--paper);padding:16px 18px;border-radius:0 10px 10px 0}
+.extra h3{font-size:1.15rem;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.extra h3 span{color:var(--red);font-size:1rem}
+.extra p{margin:6px 0 0;font-size:.95rem;color:var(--muted)}
+.fine{font-size:.86rem;color:var(--muted);margin-top:18px}
+
+/* faq */
+.faq{background:var(--paper);border-top:3px solid var(--ink)}
+.faq-grid{display:grid;gap:30px}
+details{border-bottom:2px solid var(--ink)}
+details:first-of-type{border-top:2px solid var(--ink)}
+summary{list-style:none;cursor:pointer;padding:16px 40px 16px 0;font-family:var(--slab);font-size:1.12rem;font-weight:700;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:10px;font-size:1.7rem;color:var(--red);font-family:var(--sans);font-weight:400}
+details[open] summary::after{content:"\2212"}
+details p{margin:0 0 18px;color:var(--muted)}
+
+/* area + contact */
+.area{background:var(--ink);color:#fff;padding:50px 0}
+.area .rule{color:var(--sun)}.area .rule::before{background:var(--sun)}
+.towns{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font-family:var(--slab);font-size:clamp(1.5rem,6.5vw,2.6rem);line-height:1.2}
+.towns li:nth-child(even){color:var(--sun)}
+.contact{background:var(--sun);border-top:3px solid var(--ink)}
+.contact-grid{display:grid;gap:26px}
+.contact h2{font-size:clamp(2.1rem,8vw,3.4rem)}
+.contact p{margin:12px 0 0;max-width:30em}
+.contact .btn-call{background:var(--ink);color:#fff;box-shadow:0 5px 0 var(--sun-deep)}
+.contact .btn-call strong{color:var(--sun)}
+.contact .btn-ghost{border-color:var(--ink);color:var(--ink);word-break:break-word}
+.hours{background:var(--paper);border:2px solid var(--ink);border-radius:12px;padding:16px 18px;font-size:.97rem}
+.hours b{font-family:var(--slab);display:block;font-size:1.05rem;margin-bottom:2px}
+.ph{background:#fff;border:1px dashed var(--red);color:var(--red);padding:1px 7px;border-radius:4px;font-weight:700}
+footer{background:var(--teal-ink);color:#d5e6e7;padding:26px 0 30px;font-size:.9rem}
+footer .wrap{display:grid;gap:8px}
+footer b{font-family:var(--slab);color:#fff;font-size:1.05rem}
+footer .demo{color:#fff;border-top:1px solid rgba(255,255,255,.25);padding-top:12px;margin-top:6px}
+
+@media (min-width:620px){
+  .btns{flex-direction:row;flex-wrap:wrap}
+  .btn{padding:10px 28px}
+  .proof ul{grid-template-columns:repeat(4,1fr)}
+  .cards{grid-template-columns:1fr 1fr}
+  .tickets{grid-template-columns:repeat(3,1fr)}
+  .ticket{grid-template-columns:1fr;align-content:space-between;min-height:190px}
+  .price{text-align:left}
+  .price b{font-size:2.6rem}
+  .steps ol{grid-template-columns:repeat(3,1fr)}
+  .steps li{padding:70px 0 0}
+  .top-call span{display:inline}
+}
+@media (min-width:900px){
+  body{font-size:18px}
+  section{padding:84px 0}
+  .hero .wrap{grid-template-columns:1.35fr .65fr;align-items:center;padding-top:70px;padding-bottom:96px}
+  .patch{width:300px;justify-self:end}
+  .cards{grid-template-columns:repeat(3,1fr);gap:22px}
+  .plans{grid-template-columns:repeat(3,1fr)}
+  .extras{grid-template-columns:repeat(3,1fr)}
+  .faq-grid{grid-template-columns:.8fr 1.2fr;gap:60px}
+  .contact-grid{grid-template-columns:1.1fr .9fr;align-items:center;gap:60px}
+  .brand img{width:70px;height:54px}
+  .brand b{font-size:1.35rem}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="The Bug Stoppers Pest Control, top of page">
+      <img src="img/logo.png" alt="The Bug Stoppers logo: a cartoon cowboy swinging a branding iron marked B" width="157" height="120">
+      <span><b>The Bug Stoppers</b><small>Pest Control</small></span>
+    </a>
+    <a class="top-call" href="tel:+12813633000">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.6 21 3 13.4 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8z"/></svg>
+      <span>Call </span>281-363-3000
+    </a>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">The Bug Stoppers Pest Control &middot; Conroe &amp; greater Houston</p>
+      <h1>What&rsquo;s <em>bugging</em> you?</h1>
+      <p class="lead">Roaches, termites, mosquitoes, rodents. Professionally trained, licensed technicians protecting homes and businesses from The Woodlands and Conroe to Houston, Austin and College Station.</p>
+      <div class="btns">
+        <a class="btn btn-call" href="tel:+12813633000">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.6 21 3 13.4 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8z"/></svg>
+          <span><small>Free estimate today</small><strong>281-363-3000</strong></span>
+        </a>
+        <a class="btn btn-ghost" href="#prices">See plans &amp; prices</a>
+      </div>
+    </div>
+    <figure class="patch">
+      <img src="img/03.jpg" alt="Embroidered cowboy mascot and the words Bug Stoppers stitched in yellow on a teal polo shirt" width="560" height="660">
+      <figcaption>The name stitched on every shirt.</figcaption>
+    </figure>
+  </div>
+</div>
+
+<div class="proof">
+  <div class="wrap">
+    <ul>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.3 8-8 9-4.700-1-8-4.500-8-9V6l8-3z"/><path d="M8.500 12l2.500 2.500 4.500-5" stroke-linecap="round"/></svg><span><b>Licensed</b>Technicians licensed through the Texas Department of Agriculture</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a8 8 0 0 1 16 0z"/><path d="M12 11v7a2 2 0 0 1-4 0"/></svg><span><b>Insured</b>The company is insured</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>30-day warranty</b>From time of service</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.500 14l-1.500 7 5-3 5 3-1.500-7"/></svg><span><b>Avitrol Certified</b>For commercial bird removal</span></li>
+    </ul>
+  </div>
+</div>
+
+<section class="pests">
+  <div class="wrap">
+    <p class="eyebrow rule">What we treat</p>
+    <h2>If it crawls, bites or chews, call us.</h2>
+    <p class="intro">We treat for general pests as well as the ones below, and many more.</p>
+    <ul>
+      <li>Termites</li><li>German roaches</li><li>Mosquitoes</li><li>Rodents</li><li>Scorpions</li><li>Bed bugs</li><li>Fleas</li><li>Fire ants</li><li>Spiders</li><li>Silverfish</li><li>Bagworms</li><li class="more">&hellip;and many more</li>
+    </ul>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <p class="eyebrow rule">Services</p>
+    <h2>A solution for every problem.</h2>
+    <div class="cards">
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div>
+        <h3>Residential</h3>
+        <ul><li>General pest control</li><li>Rodent removal</li><li>Termite treatments</li><li>Mosquito fogging</li><li>Flea control</li><li>German roaches</li></ul>
+      </article>
+      <article class="card dark">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5l8-2v18"/><path d="M12 9l8 2v10"/><path d="M2 21h20M7.500 8v0M7.500 12v0M7.500 16v0M16 14v0M16 17.500v0" stroke-linecap="round"/></svg></div>
+        <h3>Commercial</h3>
+        <ul><li>General pest control</li><li>Rodent control &amp; bait stations</li><li>Termite treatment</li><li>Bird removal &amp; bird control</li><li>Kitchen pest control &amp; fly lights</li><li>After-hours pest control</li></ul>
+        <p class="note">One of the few companies to be Avitrol Certified.</p>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.600 5.600l2.800 2.800M15.600 15.600l2.800 2.800M18.400 5.600l-2.800 2.800M8.400 15.600l-2.800 2.800"/><circle cx="12" cy="12" r="2.500"/></svg></div>
+        <h3>Mosquito control</h3>
+        <ul><li>Mosquito misting system installs</li><li>Misting system refills</li><li>Mosquito fogging</li></ul>
+        <p class="note">Monthly fogging from March through November with Mosquito-Free Summer.</p>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c3 4 5 6.500 5 9.500a5 5 0 0 1-10 0C7 9.500 9 7 12 3z"/><path d="M4 20c2-1.500 4-1.500 6 0s4 1.500 6 0 3-1.200 4-.6"/></svg></div>
+        <h3>Green options</h3>
+        <ul><li>Eco-friendly green products on request</li><li>Works well on insects like spiders</li><li>Your technician recommends where to spray</li></ul>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 9c2-2 4-2 6 0s4 2 6 0 4-2 6 0 2 1 2 1M2 15c2-2 4-2 6 0s4 2 6 0 4-2 6 0 2 1 2 1"/></svg></div>
+        <h3>Pool services</h3>
+        <ul><li>Scheduled pool cleanings</li><li>Filter cleanings</li><li>Pool maintenance &amp; repair</li></ul>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.500 5.500a4 4 0 0 0-5 5L3 17l4 4 6.500-6.500a4 4 0 0 0 5-5L16 12l-3-1-1-3 2.500-2.500z"/></svg></div>
+        <h3>Home services</h3>
+        <ul><li>Fence repair</li><li>Landscaping</li><li>Roof repair</li></ul>
+        <p class="note">Here for all your handyman needs.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="steps">
+  <div class="wrap">
+    <p class="eyebrow rule">Seeing rodents?</p>
+    <h2>Find the hole. Seal the hole. Keep it sealed.</h2>
+    <ol>
+      <li><h3>Thorough inspection</h3><p>We inspect the home to see where and how the rodents are gaining entry.</p></li>
+      <li><h3>Rodent exclusion quote</h3><p>You get a quote to seal those entry points off.</p></li>
+      <li><h3>Annual rodent inspection</h3><p>We check each year that the holes are still sealed, and keep a warranty on them.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="prices">
+  <div class="wrap">
+    <p class="eyebrow rule">Plans &amp; prices</p>
+    <h2>Straight prices, on the page.</h2>
+    <p class="intro">Do a one-time treatment or stay on a schedule. Prices shown are starting prices.</p>
+    <div class="tickets">
+      <div class="ticket"><div><h3>Bi-monthly</h3><p>6 services per year</p></div><div class="price"><small>Starts at</small><b>$90</b></div></div>
+      <div class="ticket"><div><h3>Quarterly</h3><p>4 services per year</p></div><div class="price"><small>Starts at</small><b>$105</b></div></div>
+      <div class="ticket"><div><h3>One-time pest control</h3><p>1 service</p></div><div class="price"><small>Starts at</small><b>$125</b></div></div>
+    </div>
+    <span class="included">All include interior &amp; exterior treatment</span>
+
+    <div class="plans">
+      <article class="plan gold">
+        <header><h3>Gold Plan</h3><span>from $1,050</span></header>
+        <ul><li>Bi-monthly services (6 per year)</li><li>1 Top Choice treatment (guaranteed only for fire ants for 1 year)</li><li>2 mosquito foggings</li><li>Termite protection included</li><li>20% off all other services</li></ul>
+      </article>
+      <article class="plan silver">
+        <header><h3>Silver Plan</h3><span>from $875</span></header>
+        <ul><li>Quarterly service (4 per year)</li><li>3 yard sprays</li><li>1 mosquito fog</li><li>Termite protection (+)</li><li>15% off all other services</li></ul>
+      </article>
+      <article class="plan bronze">
+        <header><h3>Bronze Plan</h3><span>from $600</span></header>
+        <ul><li>Quarterly service (4 per year)</li><li>1 yard spray</li><li>10% off all other services</li></ul>
+      </article>
+    </div>
+
+    <div class="extras">
+      <div class="extra"><h3>Mosquito-Free Summer <span>from $800</span></h3><p>We fog your property once a month for mosquitoes, starting in March and going all the way through November.</p></div>
+      <div class="extra"><h3>Top Choice (fire ants) <span>from $225</span></h3><p>We guarantee 1 year with no fire ants.</p></div>
+      <div class="extra"><h3>Web-Out <span>from $225</span></h3><p>Cleans away old webs on porches and eaves and deters spiders from building new ones. Can be added to an annual plan.</p></div>
+    </div>
+    <p class="fine">Annual plans are &ldquo;call back anytime&rdquo;. Call for an exact quote for your property.</p>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap faq-grid">
+    <div>
+      <p class="eyebrow rule">Good questions</p>
+      <h2>Asked before the first visit.</h2>
+      <p class="intro">Not here? Ask us on <a href="tel:+12813633000"><b>281-363-3000</b></a>.</p>
+    </div>
+    <div>
+      <details open><summary>Are your products safe for pets?</summary><p>Our technicians are professionally trained, so you won&rsquo;t have to worry. A few products we use require relocating your animals for a small amount of time, and we will make you aware if the need arises.</p></details>
+      <details><summary>Are you licensed and insured?</summary><p>Yes. All of our pest control technicians are licensed through the Texas Department of Agriculture and the company is insured.</p></details>
+      <details><summary>Do you offer a guarantee?</summary><p>We offer a 30-day warranty from time of service. Our annual plans are &ldquo;call back anytime.&rdquo;</p></details>
+      <details><summary>Will I need follow-up treatments?</summary><p>A few pests require follow-up treatments to ensure proper extermination. These include, but are not limited to, German roaches, fleas and bed bugs.</p></details>
+      <details><summary>Do you treat lizards or frogs?</summary><p>Not directly. By limiting their food sources with recurring pest control, you will begin to see fewer of them.</p></details>
+      <details><summary>What if I don&rsquo;t want harsh chemicals?</summary><p>We offer various green products as an eco-friendly alternative. It is an oil-based solution, so our technician will discuss with you the areas they recommend spraying.</p></details>
+    </div>
+  </div>
+</section>
+
+<div class="area">
+  <div class="wrap">
+    <p class="eyebrow rule">Where we work</p>
+    <ul class="towns"><li>The Woodlands</li><li>Conroe</li><li>Houston</li><li>Austin</li><li>College Station</li></ul>
+  </div>
+</div>
+
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <h2>Free estimate today.</h2>
+      <p>Tell us what you are seeing and where. We will tell you what it takes to stop it.</p>
+    </div>
+    <div class="btns" style="flex-direction:column">
+      <a class="btn btn-call" href="tel:+12813633000">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.6 21 3 13.4 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8z"/></svg>
+        <span><small>Tap to call</small><strong>281-363-3000</strong></span>
+      </a>
+      <a class="btn btn-ghost" href="mailto:info@bugstopperspest.com">info@bugstopperspest.com</a>
+      <div class="hours"><b>Office hours</b><span class="ph">[Your office hours]</span></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>The Bug Stoppers Pest Control</b>
+    <span>The Woodlands &middot; Conroe &middot; Houston &middot; Austin &middot; College Station</span>
+    <span>281-363-3000 &middot; info@bugstopperspest.com</span>
+    <span class="demo">Demo concept. Not the live website of The Bug Stoppers Pest Control.</span>
+  </div>
+</footer>
+</body>
+</html>

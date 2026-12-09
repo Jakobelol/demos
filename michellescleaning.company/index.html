@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Michelle's Cleaning | House cleaning in Houston, Texas</title>
+<meta name="description" content="Michelle's Cleaning, Houston: house cleaning, apartment cleaning, deep cleans, move in and move out cleans, home organizing and small business cleaning. Call (832) 790-3801.">
+<style>
+:root{
+  --plum:#3a1b52; --plum2:#55297a; --violet:#7a3fb0; --lav:#f1e9fa; --lav2:#e2d3f3;
+  --cream:#fffaf2; --sun:#f7d667; --ink:#2a1838; --muted:#5d4b6e; --line:#d9c9ec; --white:#fff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;font-size:17px;-webkit-text-size-adjust:100%}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--violet);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:Georgia,"Palatino Linotype","Book Antiqua",serif;font-weight:400;line-height:1.1;margin:0;color:var(--plum)}
+.eyebrow{font-size:.76rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--violet);margin:0 0 14px}
+
+/* header */
+.top{background:var(--cream);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:10px;font-family:Georgia,serif;font-size:1.18rem;color:var(--plum);line-height:1.1}
+.brand svg{width:30px;height:30px;flex:none}
+.top a.tel{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;background:var(--plum);color:var(--white);font-weight:700;text-decoration:none;font-size:.95rem;white-space:nowrap}
+.top a.tel svg{width:16px;height:16px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--lav);
+  background-image:radial-gradient(circle at 105% -5%,var(--lav2) 0 210px,transparent 211px),radial-gradient(circle at -12% 108%,#fff6d6 0 170px,transparent 171px)}
+.hero .wrap{position:relative;padding-top:46px;padding-bottom:56px}
+.hero h1{font-size:clamp(2.9rem,14vw,5.4rem);letter-spacing:-.02em}
+.hero h1 i{display:block;font-size:.5em;color:var(--violet);margin-top:.25em;letter-spacing:0}
+.lede{font-size:1.1rem;max-width:30em;margin:22px 0 28px;color:var(--ink)}
+.cta{display:flex;flex-direction:column;gap:12px;max-width:420px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:10px 24px;border-radius:999px;font-weight:700;font-size:1.1rem;text-decoration:none;text-align:center}
+.btn svg{width:21px;height:21px;flex:none}
+.btn-main{background:var(--plum);color:var(--white);box-shadow:0 10px 24px rgba(58,27,82,.28)}
+.btn-soft{background:var(--white);color:var(--plum);border:2px solid var(--plum)}
+.hero small{display:block;margin-top:18px;color:var(--muted);font-size:.95rem}
+.sparkle{position:absolute;fill:var(--sun);stroke:var(--plum);stroke-width:1.2}
+.sp1{width:40px;right:26px;top:92px}
+.sp2{width:20px;right:74px;top:150px}
+.sp3{width:28px;right:22px;bottom:40px;fill:var(--white)}
+.badge{display:none}
+
+/* promise strip */
+.strip{background:var(--plum);color:var(--white)}
+.strip ul{list-style:none;margin:0;padding:18px 0;display:flex;flex-wrap:wrap;gap:8px 22px;font-weight:600;font-size:.95rem}
+.strip li{display:flex;align-items:center;gap:8px}
+.strip li::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--sun);flex:none}
+
+section{padding:60px 0}
+h2{font-size:clamp(2rem,8.5vw,3.1rem);letter-spacing:-.01em}
+.sub{max-width:36em;margin:14px 0 0;color:var(--muted)}
+
+/* services */
+.svc{display:grid;gap:14px;margin-top:32px}
+.tile{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:22px 20px;display:flex;gap:16px;align-items:flex-start}
+.tile .ic{width:52px;height:52px;border-radius:50%;background:var(--lav);display:grid;place-items:center;flex:none}
+.tile svg{width:28px;height:28px;stroke:var(--plum);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tile h3{font-size:1.3rem;margin-bottom:4px}
+.tile p{margin:0;color:var(--muted);font-size:.98rem;line-height:1.5}
+.tile.biz{background:var(--plum);border-color:var(--plum)}
+.tile.biz h3{color:var(--white)}
+.tile.biz p{color:#eadcf7}
+.tile.biz .ic{background:var(--sun)}
+.also{margin:22px 0 0;font-family:Georgia,serif;font-style:italic;font-size:1.15rem;color:var(--plum)}
+
+/* quote band */
+.band{background:var(--sun);padding:54px 0}
+.band blockquote{margin:0;font-family:Georgia,serif;font-size:clamp(1.7rem,7.4vw,2.9rem);line-height:1.18;color:var(--plum);max-width:18em}
+.band p{margin:18px 0 0;max-width:36em;color:var(--ink)}
+
+/* how */
+.how{background:var(--lav)}
+.steps{list-style:none;margin:34px 0 0;padding:0;counter-reset:s;position:relative}
+.steps::before{content:"";position:absolute;left:21px;top:10px;bottom:10px;width:2px;background:var(--violet);opacity:.35}
+.steps li{counter-increment:s;position:relative;padding:0 0 26px 64px}
+.steps li:last-child{padding-bottom:0}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;background:var(--plum);color:var(--white);display:grid;place-items:center;font-family:Georgia,serif;font-size:1.2rem}
+.steps b{display:block;font-family:Georgia,serif;font-weight:400;font-size:1.28rem;color:var(--plum);line-height:1.2;padding-top:8px}
+.steps span{display:block;color:var(--muted);margin-top:4px}
+
+/* trust */
+.trust .grid{display:grid;gap:14px;margin-top:30px}
+.shield{border-top:4px solid var(--violet);background:var(--white);padding:20px 20px 22px;border-radius:0 0 18px 18px;border-left:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.shield h3{font-size:1.3rem;margin-bottom:6px}
+.shield p{margin:0;color:var(--muted);font-size:.98rem}
+.pets{margin-top:22px;display:flex;gap:14px;align-items:center;background:var(--lav);border-radius:18px;padding:18px 20px}
+.pets svg{width:36px;height:36px;flex:none;fill:var(--plum)}
+.pets p{margin:0}
+
+/* contact */
+.contact{background:var(--plum);color:var(--white);border-radius:34px 34px 0 0}
+.contact h2{color:var(--white)}
+.contact .eyebrow{color:var(--sun)}
+.contact .sub{color:#eadcf7}
+.contact .cta{margin-top:26px}
+.contact .btn-main{background:var(--sun);color:var(--plum);box-shadow:none}
+.contact .btn-soft{background:transparent;color:var(--white);border-color:rgba(255,255,255,.7);font-size:.98rem;overflow-wrap:anywhere}
+.info{display:grid;gap:0;margin:38px 0 0}
+.info div{border-top:1px solid rgba(255,255,255,.28);padding:18px 0}
+.info dt{font-size:.74rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--sun);margin-bottom:6px}
+.info dd{margin:0;font-family:Georgia,serif;font-size:1.22rem;line-height:1.4}
+.info dd small{display:block;font-family:"Segoe UI",system-ui,sans-serif;font-size:.92rem;color:#eadcf7;margin-top:4px}
+
+footer{background:#2a123d;color:#d9c9ec;padding:28px 0 96px;font-size:.92rem}
+footer p{margin:0 0 6px}
+footer .demo{color:var(--white);font-weight:700}
+
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--cream);border-top:1px solid var(--line);padding:8px 12px}
+.callbar a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:48px;border-radius:999px;background:var(--plum);color:var(--white);font-weight:700;text-decoration:none;font-size:1.05rem}
+.callbar svg{width:19px;height:19px}
+
+@media (min-width:780px){
+  body{font-size:18px}
+  .brand{font-size:1.4rem}
+  .hero{background-image:radial-gradient(circle at 100% 0,var(--lav2) 0 420px,transparent 421px),radial-gradient(circle at -6% 112%,#fff6d6 0 300px,transparent 301px)}
+  .hero .wrap{padding-top:92px;padding-bottom:104px;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+  .cta{flex-direction:row;max-width:none}
+  .sp1,.sp2,.sp3{display:none}
+  .badge{display:block;width:100%;max-width:340px;justify-self:center}
+  .strip ul{justify-content:space-between;padding:20px 0}
+  section{padding:96px 0}
+  .svc{grid-template-columns:repeat(3,1fr);gap:18px}
+  .tile{flex-direction:column}
+
+  .band{padding:84px 0}
+  .how .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+  .steps{margin-top:6px}
+  .trust .grid{grid-template-columns:repeat(3,1fr);gap:20px}
+  .contact{border-radius:60px 60px 0 0}
+  .contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+  .contact .cta{flex-direction:column;max-width:420px}
+  .info{margin-top:8px}
+  footer{padding-bottom:34px}
+  .callbar{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2c1.200 7.400 4.600 10.800 12 12-7.400 1.200-10.800 4.600-12 12-1.200-7.400-4.600-10.800-12-12 7.400-1.200 10.800-4.600 12-12z" fill="#f7d667" stroke="#3a1b52" stroke-width="1.4" stroke-linejoin="round"/></svg>
+      <span>Michelle's Cleaning</span>
+    </div>
+    <a class="tel" href="tel:+18327903801" aria-label="Call Michelle's Cleaning on 832 790 3801">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+      Call
+    </a>
+  </div>
+</header>
+
+<main>
+<div class="hero">
+  <svg class="sparkle sp1" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2c1.200 7.400 4.600 10.800 12 12-7.400 1.200-10.800 4.600-12 12-1.200-7.400-4.600-10.800-12-12 7.400-1.200 10.800-4.600 12-12z"/></svg>
+  <svg class="sparkle sp2" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2c1.200 7.400 4.600 10.800 12 12-7.400 1.200-10.800 4.600-12 12-1.200-7.400-4.600-10.800-12-12 7.400-1.200 10.800-4.600 12-12z"/></svg>
+  <svg class="sparkle sp3" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2c1.200 7.400 4.600 10.800 12 12-7.400 1.200-10.800 4.600-12 12-1.200-7.400-4.600-10.800-12-12 7.400-1.200 10.800-4.600 12-12z"/></svg>
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">House cleaning &middot; Houston, Texas</p>
+      <h1>Michelle's Cleaning<i>Clean you can count on.</i></h1>
+      <p class="lede">House cleaning, apartment cleaning, housekeeping and home organizing, shaped around what your home actually needs.</p>
+      <div class="cta">
+        <a class="btn btn-main" href="tel:+18327903801">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          Call (832) 790-3801
+        </a>
+        <a class="btn btn-soft" href="mailto:michelle@michellescleaning.company?subject=Cleaning%20quote">Request a quote</a>
+      </div>
+      <small>Call, text or email for quotes and scheduling. Monday to Friday, 9:00 AM to 5:00 PM.</small>
+    </div>
+    <svg class="badge" viewBox="0 0 340 340" aria-hidden="true">
+      <circle cx="170" cy="170" r="160" fill="#fffaf2" stroke="#3a1b52" stroke-width="3"/>
+      <circle cx="170" cy="170" r="142" fill="none" stroke="#7a3fb0" stroke-width="1.5" stroke-dasharray="2 9" stroke-linecap="round"/>
+      <!-- spray bottle -->
+      <g stroke="#3a1b52" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M132 150h56l14 34v74a12 12 0 0 1-12 12h-60a12 12 0 0 1-12-12v-74z" fill="#e2d3f3"/>
+        <path d="M118 208h84v36h-84z" fill="#fffaf2"/>
+        <path d="M144 122h32v28h-32z" fill="#7a3fb0"/>
+        <path d="M138 96h54l10 12-12 14h-52z" fill="#f7d667"/>
+        <path d="M150 122l-14 22" fill="none"/>
+        <path d="M222 92l22-8M224 108h26M222 124l22 8" fill="none" stroke="#7a3fb0"/>
+      </g>
+      <path d="M252 190c1.200 7.400 4.600 10.800 12 12-7.400 1.200-10.800 4.600-12 12-1.200-7.400-4.600-10.800-12-12 7.400-1.200 10.800-4.600 12-12z" fill="#f7d667" stroke="#3a1b52" stroke-width="1.5"/>
+      <path d="M84 96c1.200 7.400 4.600 10.800 12 12-7.400 1.200-10.800 4.600-12 12-1.200-7.400-4.600-10.800-12-12 7.400-1.200 10.800-4.600 12-12z" fill="#f7d667" stroke="#3a1b52" stroke-width="1.5"/>
+      <path d="M86 226c1.200 7.400 4.600 10.800 12 12-7.400 1.200-10.800 4.600-12 12-1.200-7.400-4.600-10.800-12-12 7.400-1.200 10.800-4.600 12-12z" fill="#fff" stroke="#3a1b52" stroke-width="1.500"/>
+    </svg>
+  </div>
+</div>
+
+<div class="strip">
+  <div class="wrap">
+    <ul>
+      <li>Fully bonded</li>
+      <li>Commercial liability insurance</li>
+      <li>No boxed checklist</li>
+      <li>Gift certificates</li>
+    </ul>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <p class="eyebrow">Services we provide</p>
+    <h2>A clean that fits your home, not the other way round</h2>
+    <p class="sub">Michelle's Cleaning never misses a detail. Every clean is tailored to the client.</p>
+
+    <div class="svc">
+      <div class="tile">
+        <div class="ic"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15 16 5l12 10"/><path d="M8 13v13h16V13"/><path d="M13 26v-7h6v7"/></svg></div>
+        <div><h3>House cleaning</h3><p>House cleaning service and ongoing housekeeping.</p></div>
+      </div>
+      <div class="tile">
+        <div class="ic"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="8" y="4" width="16" height="24" rx="1"/><path d="M12 9h3M17 9h3M12 14h3M17 14h3M12 19h3M17 19h3M14 28v-4h4v4"/></svg></div>
+        <div><h3>Apartment cleaning</h3><p>Affordable maid service for apartments.</p></div>
+      </div>
+      <div class="tile">
+        <div class="ic"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4c.9 5.200 3.100 7.400 8.300 8.300-5.200.9-7.400 3.100-8.300 8.300-.9-5.200-3.100-7.400-8.300-8.300 5.200-.9 7.400-3.100 8.300-8.300z"/><path d="M24 20v6M21 23h6M7 21v4M5 23h4"/></svg></div>
+        <div><h3>Deep clean</h3><p>For when the whole place needs a thorough going-over.</p></div>
+      </div>
+      <div class="tile">
+        <div class="ic"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 11h22v15H5z"/><path d="M5 11l3-5h16l3 5M13 16h6"/></svg></div>
+        <div><h3>Move out &amp; move in</h3><p>Move out cleans and move in cleans.</p></div>
+      </div>
+      <div class="tile">
+        <div class="ic"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="5" width="22" height="22" rx="2"/><path d="M5 13h22M5 20h22M13 13v14"/></svg></div>
+        <div><h3>Home organizing</h3><p>Professional home organizing services.</p></div>
+      </div>
+      <div class="tile biz">
+        <div class="ic"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 27V12h22v15"/><path d="M3 12l3-6h20l3 6M12 27v-8h8v8M3 27h26"/></svg></div>
+        <div><h3>Small business commercial cleaning</h3><p>We clean small business premises too. Call to talk through what you need.</p></div>
+      </div>
+    </div>
+    <p class="also">Other custom cleaning services are available. Just ask.</p>
+  </div>
+</section>
+
+<div class="band">
+  <div class="wrap">
+    <blockquote>&ldquo;You pay for what you need: not a boxed check off list.&rdquo;</blockquote>
+    <p>There is no preset checklist. Tell us what matters in your home and that is what gets cleaned.</p>
+  </div>
+</div>
+
+<section class="how">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">How we clean</p>
+      <h2>Top to bottom, left to right</h2>
+      <p class="sub">A set way of working through each room, so nothing gets missed.</p>
+    </div>
+    <ol class="steps">
+      <li><b>Start high</b><span>Cobwebs and ceiling fixtures come first.</span></li>
+      <li><b>Work down and across</b><span>Each room is cleaned top to bottom and left to right.</span></li>
+      <li><b>Wipe the surfaces</b><span>Surfaces are wiped to reduce bacteria, allergens and germs.</span></li>
+      <li><b>Final touches</b><span>Linens straightened and wastebaskets emptied.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="trust">
+  <div class="wrap">
+    <p class="eyebrow">Peace of mind</p>
+    <h2>Bonded and insured</h2>
+    <div class="grid">
+      <div class="shield"><h3>Fully bonded</h3><p>Michelle's Cleaning is a fully bonded cleaning service.</p></div>
+      <div class="shield"><h3>Liability insurance</h3><p>We carry commercial liability insurance for our assistants and for the work they do in your home.</p></div>
+      <div class="shield"><h3>Insured vehicles</h3><p>Vehicles on your property are also commercially insured.</p></div>
+    </div>
+    <div class="pets">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="9" cy="13" r="3"/><circle cx="23" cy="13" r="3"/><circle cx="13" cy="7.500" r="2.800"/><circle cx="19" cy="7.500" r="2.800"/><path d="M16 14c-4 0-8 4.500-8 8.200 0 2.300 1.700 3.800 4 3.800 1.600 0 2.600-.8 4-.8s2.400.8 4 .8c2.300 0 4-1.500 4-3.800 0-3.700-4-8.200-8-8.200z"/></svg>
+      <p><strong>Pets at home?</strong> Let us know how you'd like to handle your pet ahead of time, to keep them safe and happy.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Quotes and scheduling</p>
+      <h2>Call, text or email Michelle's Cleaning</h2>
+      <p class="sub">If you have questions or special requests, just drop us a line.</p>
+      <div class="cta">
+        <a class="btn btn-main" href="tel:+18327903801">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          (832) 790-3801
+        </a>
+        <a class="btn btn-soft" href="mailto:michelle@michellescleaning.company">michelle@michellescleaning.company</a>
+      </div>
+    </div>
+    <dl class="info">
+      <div><dt>Hours of operation</dt><dd>Monday through Friday<br>9:00 AM to 5:00 PM</dd></div>
+      <div><dt>Address</dt><dd>1602 Henninger Street<br>Houston, Texas 77023</dd></div>
+      <div><dt>Payment methods accepted</dt><dd>Cash, Zelle, Google Pay, Apple Pay, credit card<small>Checks accepted after 2 cleanings.</small></dd></div>
+      <div><dt>Gift certificates</dt><dd>Available on request<small>We create the card and deliver it per your instructions.</small></dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Michelle's Cleaning &middot; 1602 Henninger Street, Houston, Texas 77023</p>
+    <p class="demo">Demo concept. Not the live website of Michelle's Cleaning.</p>
+  </div>
+</footer>
+
+<div class="callbar"><a href="tel:+18327903801">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+  Tap to call (832) 790-3801</a></div>
+
+</body>
+</html>

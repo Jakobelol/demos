@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All Stop Tire Shop | Tires and towing, 24 hours a day, Spring TX</title>
+<meta name="description" content="All Stop Tire Shop in Spring, TX. New and used tires, flat repair, alignment and towing, available 24 hours a day. Call 346-228-5836.">
+<style>
+:root{
+  --asphalt:#111316;
+  --tar:#1a1d22;
+  --steel:#262a31;
+  --line:#343943;
+  --paint:#ffc400;
+  --stop:#c8102e;
+  --chalk:#f4f1ea;
+  --mute:#b9bec6;
+  --ink:#15171a;
+  --display:"Haettenschweiler","Impact","Arial Narrow Bold","Franklin Gothic Bold","Arial Black",sans-serif;
+  --body:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--asphalt);color:var(--chalk);font-family:var(--body);font-size:17px;line-height:1.55;-webkit-text-size-adjust:100%;padding-bottom:72px}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+a:focus-visible{outline:3px solid #fff;outline-offset:3px;border-radius:4px}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.02em;line-height:.95;margin:0}
+p{margin:0}
+
+/* header */
+.top{border-bottom:1px solid var(--line);background:var(--asphalt)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.oct{width:38px;height:38px;flex:none;background:var(--stop);clip-path:polygon(30% 0,70% 0,100% 30%,100% 70%,70% 100%,30% 100%,0 70%,0 30%);display:grid;place-items:center;font-family:var(--display);font-size:13px;letter-spacing:.04em;color:#fff;line-height:1}
+.brand b{font-family:var(--display);font-weight:400;font-size:24px;letter-spacing:.04em;text-transform:uppercase;line-height:1}
+.brand small{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin-top:3px}
+.top-call{display:none;align-items:center;gap:8px;min-height:44px;padding:0 18px;border:2px solid var(--paint);color:var(--paint);font-weight:700;text-decoration:none;border-radius:4px}
+.top-nav{display:none}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(120% 80% at 100% 0,#2a2f37 0,transparent 60%),
+  var(--asphalt)}
+.hero .wrap{position:relative;padding-top:36px;padding-bottom:44px}
+.tire{position:absolute;right:-150px;top:-40px;width:420px;height:420px;opacity:.55;pointer-events:none}
+.open{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--paint)}
+.dot{width:10px;height:10px;border-radius:50%;background:#35d07f;box-shadow:0 0 0 4px rgba(53,208,127,.2)}
+.hero h1{font-size:clamp(64px,21vw,150px);margin:16px 0 0;position:relative}
+.hero h1 span{display:block}
+.hero h1 .y{color:var(--paint)}
+.hero h1 .name{font-family:var(--body);font-weight:700;font-size:15px;letter-spacing:.18em;color:var(--mute);line-height:1.3;margin-bottom:10px}
+.lede{margin-top:18px;max-width:34em;color:#dcdfe4;font-size:18px;position:relative}
+.cta{display:flex;flex-direction:column;gap:12px;margin-top:26px;position:relative}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:60px;padding:0 24px;border-radius:6px;text-decoration:none;font-weight:800;font-size:19px;letter-spacing:.01em}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-call{background:var(--paint);color:var(--ink);box-shadow:0 6px 0 #a67f00}
+.btn-ghost{border:2px solid var(--line);color:var(--chalk);font-size:17px;font-weight:700;min-height:54px}
+.note{margin-top:16px;font-size:14px;color:var(--mute);position:relative}
+
+/* hazard stripe */
+.hazard{height:14px;background:repeating-linear-gradient(-45deg,var(--paint) 0 18px,var(--ink) 18px 36px)}
+
+/* quick facts */
+.facts{background:var(--tar);border-bottom:1px solid var(--line)}
+.facts ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr}
+.facts li{padding:20px 14px 20px 0;border-bottom:1px solid var(--line)}
+.facts li:nth-child(odd){border-right:1px solid var(--line)}
+.facts li:nth-child(even){padding-left:16px}
+.facts li:nth-last-child(-n+2){border-bottom:0}
+.facts strong{display:block;font-family:var(--display);font-weight:400;font-size:30px;text-transform:uppercase;letter-spacing:.02em;line-height:1;color:#fff}
+.facts span{display:block;font-size:14px;color:var(--mute);margin-top:6px;line-height:1.35}
+
+/* sections */
+section{padding:64px 0}
+.kicker{font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--paint);margin-bottom:10px}
+h2{font-size:clamp(44px,12vw,76px)}
+.sub{color:var(--mute);margin-top:14px;max-width:36em}
+
+/* tires we sell */
+.sell{display:grid;gap:14px;margin-top:30px}
+.card{background:var(--tar);border:1px solid var(--line);border-radius:10px;padding:22px 20px 24px;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:repeating-linear-gradient(180deg,var(--steel) 0 6px,#0c0d0f 6px 12px)}
+.card .n{font-family:var(--display);font-size:20px;color:var(--paint);letter-spacing:.08em}
+.card h3{font-size:34px;margin-top:6px;color:#fff}
+.card p{color:var(--mute);margin-top:8px;font-size:16px}
+
+/* work we do */
+.work{background:var(--chalk);color:var(--ink)}
+.work .kicker{color:#9a1028}
+.work .sub{color:#4a4f57}
+.jobs{list-style:none;margin:28px 0 0;padding:0;border-top:3px solid var(--ink)}
+.jobs li{display:flex;align-items:center;gap:16px;padding:16px 0;border-bottom:1px solid #cfcabd}
+.jobs .ic{width:46px;height:46px;flex:none;border-radius:50%;background:var(--ink);display:grid;place-items:center}
+.jobs .ic svg{width:24px;height:24px;stroke:var(--paint);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.jobs b{font-family:var(--display);font-weight:400;font-size:28px;text-transform:uppercase;letter-spacing:.02em;line-height:1}
+.jobs small{display:block;font-size:14.5px;color:#4a4f57;margin-top:4px;line-height:1.35}
+.work-side{margin-top:30px;background:var(--ink);color:var(--chalk);border-radius:10px;padding:24px 22px}
+.work-side h3{font-size:34px;color:var(--paint)}
+.work-side p{margin-top:10px;color:#d6d9de}
+.work-side a{display:inline-flex;align-items:center;min-height:48px;margin-top:14px;font-weight:800;color:var(--paint);font-size:20px;text-decoration:underline;text-underline-offset:4px}
+
+/* tow */
+.tow{background:var(--stop);color:#fff;position:relative;overflow:hidden}
+.tow::after{content:"";position:absolute;right:-70px;bottom:-70px;width:260px;height:260px;background:rgba(0,0,0,.16);clip-path:polygon(30% 0,70% 0,100% 30%,100% 70%,70% 100%,30% 100%,0 70%,0 30%)}
+.tow .wrap{position:relative;z-index:1}
+.tow .kicker{color:#fff}
+.tow h2{font-size:clamp(56px,17vw,120px)}
+.tow p{margin-top:16px;max-width:30em;font-size:18px}
+.tow .btn{margin-top:26px;background:#fff;color:var(--ink);box-shadow:0 6px 0 rgba(0,0,0,.3)}
+
+/* money */
+.money{display:grid;gap:14px;margin-top:30px}
+.tag{border:2px dashed var(--paint);border-radius:10px;padding:24px 20px}
+.tag h3{font-size:38px;color:var(--paint)}
+.tag p{margin-top:10px;color:#dcdfe4}
+
+/* brands */
+.brands{background:var(--tar);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:44px 0}
+.brands p{font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+.brands ul{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px}
+.brands li{font-family:var(--display);font-size:38px;text-transform:uppercase;letter-spacing:.03em;line-height:1.1;color:#fff}
+.brands li:nth-child(even){color:var(--paint)}
+
+/* about + area */
+.about-grid{display:grid;gap:36px}
+.about p+p{margin-top:14px}
+.about .body{color:#dcdfe4;margin-top:18px;max-width:34em}
+.area{background:var(--tar);border:1px solid var(--line);border-radius:10px;padding:24px 20px}
+.area h3{font-size:30px;color:#fff}
+.towns{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.towns li{padding:9px 14px;border-radius:999px;background:var(--steel);font-weight:600;font-size:15px}
+.towns li.home{background:var(--paint);color:var(--ink)}
+
+/* visit */
+.visit{background:var(--chalk);color:var(--ink)}
+.visit .kicker{color:#9a1028}
+.vgrid{display:grid;gap:14px;margin-top:28px}
+.v{background:#fff;border:1px solid #d9d4c7;border-radius:10px;padding:20px}
+.v dt{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#6a6f78}
+.v dd{margin:8px 0 0;font-size:19px;font-weight:700;line-height:1.35;overflow-wrap:anywhere}
+.v dd small{display:block;font-weight:400;font-size:15px;color:#4a4f57;margin-top:4px}
+.v a{display:inline-block;padding:10px 0;margin:-10px 0;color:var(--ink);text-underline-offset:4px}
+dl{margin:0}
+
+footer{background:#0b0c0e;color:var(--mute);padding:32px 0 36px;font-size:14px}
+footer b{color:#fff;font-family:var(--display);font-weight:400;font-size:22px;letter-spacing:.04em;text-transform:uppercase}
+footer p+p{margin-top:8px}
+
+/* sticky call bar (phone) */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--paint);color:var(--ink);display:flex;align-items:center;justify-content:center;gap:10px;min-height:60px;font-weight:800;font-size:18px;text-decoration:none;box-shadow:0 -4px 18px rgba(0,0,0,.45)}
+.bar svg{width:20px;height:20px}
+
+@media (min-width:600px){
+  .sell{grid-template-columns:1fr 1fr}
+  .money{grid-template-columns:1fr 1fr}
+  .vgrid{grid-template-columns:1fr 1fr}
+  .cta{flex-direction:row}
+  .btn{padding:0 30px}
+}
+@media (min-width:900px){
+  body{font-size:18px;padding-bottom:0}
+  .bar{display:none}
+  .wrap{padding:0 36px}
+  .top .wrap{min-height:78px}
+  .top-call{display:inline-flex}
+  .top-nav{display:flex;gap:28px;font-size:15px;font-weight:600;margin-left:auto;margin-right:12px}
+  .top-nav a{text-decoration:none;color:var(--mute);min-height:44px;display:inline-flex;align-items:center}
+  .top-nav a:hover{color:#fff}
+  .hero .wrap{padding-top:72px;padding-bottom:84px}
+  .tire{width:760px;height:760px;right:-200px;top:-110px;opacity:.8}
+  .hero h1{font-size:clamp(120px,13.5vw,190px);max-width:8.5em}
+  .lede{font-size:21px}
+  .facts ul{grid-template-columns:repeat(4,1fr)}
+  .facts li{padding:28px 22px;border-bottom:0;border-right:1px solid var(--line)}
+  .facts li:first-child{padding-left:0}
+  .facts li:nth-child(even){padding-left:22px}
+  .facts li:last-child{border-right:0}
+  .facts strong{font-size:38px}
+  section{padding:104px 0}
+  .sell{grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px}
+  .card{padding:28px 24px 32px 30px}
+  .work-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:64px;align-items:start}
+  .jobs{margin-top:0}
+  .work-side{margin-top:0;position:sticky;top:24px;padding:34px 30px}
+  .work-head{margin-bottom:44px}
+  .tow .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:end}
+  .tow::after{width:520px;height:520px;right:-120px;bottom:-160px}
+  .tow .btn{margin-top:0;min-height:72px;font-size:22px}
+  .money{gap:22px;margin-top:44px}
+  .tag{padding:36px 32px}
+  .tag h3{font-size:50px}
+  .brands{padding:60px 0}
+  .brands li{font-size:48px}
+  .brands ul{gap:6px 30px}
+  .about-grid{grid-template-columns:1.2fr 1fr;gap:72px;align-items:start}
+  .area{padding:34px 30px}
+  .vgrid{grid-template-columns:1.1fr .8fr 1fr 1.35fr;gap:18px;margin-top:44px}
+  .v dd{font-size:17px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="All Stop Tire Shop, top of page">
+      <span class="oct" aria-hidden="true">STOP</span>
+      <span><b>All Stop Tire Shop</b><small>Spring, Texas</small></span>
+    </a>
+    <nav class="top-nav" aria-label="Sections">
+      <a href="#tires">Tires</a>
+      <a href="#work">Shop work</a>
+      <a href="#towing">Towing</a>
+      <a href="#visit">Find us</a>
+    </nav>
+    <a class="top-call" href="tel:+13462285836">346-228-5836</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <svg class="tire" viewBox="0 0 400 400" aria-hidden="true">
+      <circle cx="200" cy="200" r="178" fill="none" stroke="#0a0b0c" stroke-width="44"/>
+      <circle cx="200" cy="200" r="190" fill="none" stroke="#3a3f48" stroke-width="18" stroke-dasharray="9 7"/>
+      <circle cx="200" cy="200" r="170" fill="none" stroke="#2c3037" stroke-width="12" stroke-dasharray="16 5"/>
+      <circle cx="200" cy="200" r="154" fill="none" stroke="#3a3f48" stroke-width="3"/>
+      <circle cx="200" cy="200" r="118" fill="#1d2025" stroke="#4a505a" stroke-width="6"/>
+      <g stroke="#4a505a" stroke-width="20" stroke-linecap="round">
+        <path d="M200 200V100M200 200l95 31M200 200l59 81M200 200l-59 81M200 200l-95-31"/>
+      </g>
+      <circle cx="200" cy="200" r="30" fill="#ffc400"/>
+      <circle cx="200" cy="200" r="10" fill="#111316"/>
+    </svg>
+    <div class="wrap">
+      <p class="open"><span class="dot" aria-hidden="true"></span>Available 24 hours a day</p>
+      <h1>
+        <span class="name">All Stop Tire Shop &middot; Spring, TX</span>
+        <span>Tires.</span>
+        <span>Towing.</span>
+        <span class="y">Day &amp; night.</span>
+      </h1>
+      <p class="lede">A local, family owned tire shop and tow service for Spring, Klein, Tomball, Cypress and Houston. New and used tires, with many brands to choose from.</p>
+      <div class="cta">
+        <a class="btn btn-call" href="tel:+13462285836">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          Call 346-228-5836
+        </a>
+        <a class="btn btn-ghost" href="#work">See what we do</a>
+      </div>
+      <p class="note">Please call ahead for availability.</p>
+    </div>
+  </div>
+  <div class="hazard" aria-hidden="true"></div>
+
+  <div class="facts">
+    <div class="wrap">
+      <ul>
+        <li><strong>24 hours</strong><span>Tire shop and tow service, day and night</span></li>
+        <li><strong>New &amp; used</strong><span>Tires and wheels, many brands</span></li>
+        <li><strong>Financing</strong><span>Offered to everyone</span></li>
+        <li><strong>Discounts</strong><span>For veterans and law enforcement</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="tires">
+    <div class="wrap">
+      <p class="kicker">On the rack</p>
+      <h2>Tires we sell</h2>
+      <p class="sub">We work with most budgets. Tell us what you drive and what you want to spend, and we will tell you what we have.</p>
+      <div class="sell">
+        <article class="card"><span class="n">01</span><h3>New tires</h3><p>Many brands to choose from, mounted and balanced here.</p></article>
+        <article class="card"><span class="n">02</span><h3>Used tires</h3><p>A lower cost way to get back on the road.</p></article>
+        <article class="card"><span class="n">03</span><h3>Commercial tires</h3><p>Tires for work trucks and commercial vehicles.</p></article>
+        <article class="card"><span class="n">04</span><h3>Rims &amp; wheels</h3><p>Wheels to go with your tires, fitted in the shop.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="work" id="work">
+    <div class="wrap">
+      <div class="work-head">
+        <p class="kicker">In the bay</p>
+        <h2>Shop work</h2>
+        <p class="sub">The everyday jobs that keep a tire safe and wearing evenly, plus the awkward ones.</p>
+      </div>
+      <div class="work-grid">
+        <ul class="jobs">
+          <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></span><div><b>Tire check &amp; inspection</b><small>A look over your tires before a small problem becomes a flat.</small></div></li>
+          <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4M12 16h.01"/></svg></span><div><b>Flat tire repair</b><small>We repair punctured tires, or tell you straight when it needs replacing.</small></div></li>
+          <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 13.7-5.7L20 8M20 4v4h-4M20 12a8 8 0 0 1-13.7 5.7L4 16M4 20v-4h4"/></svg></span><div><b>Tire rotation</b><small>Moved round so the set wears evenly.</small></div></li>
+          <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg></span><div><b>Tire mounting</b><small>New or used tires fitted to your wheels.</small></div></li>
+          <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v16M5 8h14M5 8l-2 6h4zM19 8l-2 6h4zM8 20h8"/></svg></span><div><b>Tire balancing</b><small>Smooths out the shake in the steering wheel.</small></div></li>
+          <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4v16M18 4v16M6 12h12M3 7h6M15 7h6M3 17h6M15 17h6"/></svg></span><div><b>Wheel alignment</b><small>Keeps the car tracking straight.</small></div></li>
+          <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.8 4.5v9L12 21l-7.800-4.500v-9z"/><circle cx="12" cy="12" r="3"/></svg></span><div><b>Lock removal &amp; stud replacement</b><small>Stripped wheel locks removed and studs replaced.</small></div></li>
+        </ul>
+        <aside class="work-side">
+          <h3>Not sure what it needs?</h3>
+          <p>Call and describe what the car is doing. We also handle other preventive maintenance, so ask.</p>
+          <a href="tel:+13462285836">346-228-5836</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="tow" id="towing">
+    <div class="wrap">
+      <div>
+        <p class="kicker">Stuck on the road</p>
+        <h2>We tow too.</h2>
+        <p>All Stop is a tire shop and a tow service, available 24 hours a day. If the car is not going anywhere on that tire, call us.</p>
+      </div>
+      <a class="btn" href="tel:+13462285836">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+        Call for a tow
+      </a>
+    </div>
+  </section>
+
+  <section id="budget">
+    <div class="wrap">
+      <p class="kicker">Paying for it</p>
+      <h2>Works with most budgets</h2>
+      <div class="money">
+        <div class="tag"><h3>Financing for everyone</h3><p>We offer financing to everyone. Ask about it when you call.</p></div>
+        <div class="tag"><h3>Veterans &amp; law enforcement</h3><p>Discounts for all veterans and law enforcement.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="brands">
+    <div class="wrap">
+      <p>Brands we carry include</p>
+      <ul>
+        <li>Mastercraft</li><li>Kumho</li><li>Cooper</li><li>Kenda</li><li>Vercelli</li>
+      </ul>
+    </div>
+  </div>
+
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div>
+        <p class="kicker">Who we are</p>
+        <h2>Family owned, since 2019</h2>
+        <div class="body">
+          <p>All Stop Tire Shop was founded in 2019 and is a family owned and operated company. We are locally owned, and we work with most budgets.</p>
+          <p>Whether you need one used tire to get home or a full new set, call ahead and we will tell you what we have.</p>
+        </div>
+      </div>
+      <div class="area">
+        <h3>Where we work</h3>
+        <ul class="towns">
+          <li class="home">Spring</li><li>Klein</li><li>Tomball</li><li>Cypress</li><li>Houston</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="wrap">
+      <p class="kicker">Find us</p>
+      <h2>Come by or call</h2>
+      <dl class="vgrid">
+        <div class="v"><dt>Shop</dt><dd>9337 Spring Cypress Rd, Suite 10B<small>Spring, TX 77379</small></dd></div>
+        <div class="v"><dt>Phone</dt><dd><a href="tel:+13462285836">346-228-5836</a></dd></div>
+        <div class="v"><dt>Hours</dt><dd>Available 24 hours a day<small>Please call ahead for availability.</small></dd></div>
+        <div class="v"><dt>Email</dt><dd><a href="mailto:allstoptireshop@gmail.com">allstoptireshop@gmail.com</a></dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>All Stop Tire Shop</b></p>
+    <p>9337 Spring Cypress Rd, Suite 10B, Spring, TX 77379</p>
+    <p>Demo concept. Not the live website of All Stop Tire Shop.</p>
+  </div>
+</footer>
+
+<a class="bar" href="tel:+13462285836">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+  Call 346-228-5836
+</a>
+</body>
+</html>

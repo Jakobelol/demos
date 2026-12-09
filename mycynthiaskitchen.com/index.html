@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cynthia's Kitchen Bakery | Custom cakes in Humble and Houston, TX</title>
+<meta name="description" content="Cynthia's Kitchen Bakery in Humble, Texas: custom-designed cakes for your next event. Serving Humble, Houston and surrounding areas since 2001.">
+<style>
+:root{
+  --mint:#c5e8d6;
+  --mint-soft:#e4f4eb;
+  --pine:#1c4636;
+  --pine-2:#2c5d49;
+  --berry:#b01e5c;
+  --berry-dark:#8d1548;
+  --blush:#fde6ee;
+  --pink:#f4a9c4;
+  --cream:#fffaf3;
+  --sponge:#f6e3bd;
+  --cocoa:#4a3226;
+  --gold:#a9792a;
+  --ink:#24332c;
+  --muted:#4d5f56;
+  --serif:Georgia,"Palatino Linotype","Book Antiqua",Palatino,serif;
+  --sans:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--cream);font-size:17px;line-height:1.65;-webkit-text-size-adjust:100%}
+img{max-width:100%;display:block}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--berry);outline-offset:3px;border-radius:6px}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+.wrap{width:100%;max-width:1100px;margin:0 auto;padding:0 22px}
+.eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--berry)}
+.eyebrow::before{content:"";display:inline-block;width:26px;height:2px;background:var(--berry);vertical-align:middle;margin:-2px 10px 0 0}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(34px,8vw,52px);line-height:1.08;color:var(--pine);margin-top:12px;letter-spacing:-.01em}
+h2 em{color:var(--berry)}
+.lede{margin-top:14px;font-size:18px;color:var(--muted);max-width:56ch}
+
+/* header */
+.top{background:var(--cream);position:relative;z-index:2}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
+.brand{text-decoration:none;line-height:1;display:block}
+.brand b{display:block;font-family:var(--serif);font-style:italic;font-weight:400;font-size:25px;color:var(--berry);letter-spacing:-.01em}
+.brand span{display:block;font-size:10.5px;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:var(--pine);margin-top:5px}
+.top nav{display:none}
+.top nav a{text-decoration:none;font-size:15px;font-weight:600;color:var(--pine);padding:12px 12px;display:inline-block}
+.top nav a:hover{color:var(--berry)}
+.top-call{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 18px;border-radius:999px;background:var(--pine);color:#fff;text-decoration:none;font-weight:700;font-size:15px;white-space:nowrap}
+.top-call:hover{background:var(--pine-2)}
+.top-call svg{width:16px;height:16px;flex:none}
+
+/* hero */
+.hero{background:var(--mint);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(circle at 12px 12px,rgba(255,255,255,.55) 2.5px,transparent 3px) 0 0/34px 34px;opacity:.6;pointer-events:none}
+.hero .wrap{position:relative;padding-top:38px;padding-bottom:0}
+.since{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--pine);background:rgba(255,255,255,.7);border-radius:999px;padding:7px 14px}
+h1{font-family:var(--serif);font-weight:400;font-style:italic;color:var(--pine);font-size:clamp(50px,14.5vw,98px);line-height:.95;letter-spacing:-.025em;margin-top:18px}
+h1 span{display:block;font-style:normal;font-family:var(--sans);font-size:.2em;font-weight:700;letter-spacing:.42em;text-transform:uppercase;color:var(--berry);margin-top:.9em;line-height:1.2}
+.hero .tag{font-family:var(--serif);font-size:clamp(21px,5.6vw,27px);line-height:1.3;color:var(--pine);margin-top:20px;max-width:24ch}
+.hero .sub{margin-top:12px;color:#2f4a3e;max-width:44ch}
+.cta{display:flex;flex-direction:column;gap:12px;margin-top:24px}
+.btn{display:flex;align-items:center;justify-content:center;gap:12px;min-height:62px;padding:10px 26px;border-radius:999px;text-decoration:none;font-weight:700;font-size:19px;line-height:1.2}
+.btn svg{width:22px;height:22px;flex:none}
+.btn small{display:block;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;opacity:.92}
+.btn-berry{background:var(--berry);color:#fff;box-shadow:0 10px 24px rgba(141,21,72,.32)}
+.btn-berry:hover{background:var(--berry-dark)}
+.btn-line{min-height:54px;font-size:17px;color:var(--pine);border:2px solid var(--pine);background:rgba(255,255,255,.45)}
+.btn-line:hover{background:#fff}
+.hero-photo{position:relative;margin:36px auto 0;max-width:520px;aspect-ratio:4/3;border-radius:28px 28px 0 0;overflow:hidden;border:8px solid #fff;border-bottom:0;background:#9aa;box-shadow:0 -6px 0 var(--pink)}
+.hero-photo img{position:absolute;left:0;top:0;width:100%;height:121%;max-width:none;object-fit:cover;object-position:58% 0}
+
+/* scallop edge */
+.scallop{height:22px;background:radial-gradient(circle at 20px 0,var(--mint) 20px,transparent 21px) -20px 0/40px 22px repeat-x;margin-bottom:-22px;position:relative;z-index:1}
+
+/* facts strip */
+.facts{background:var(--cream);padding:46px 0 10px}
+.facts ul{display:grid;grid-template-columns:1fr 1fr;gap:22px 18px}
+.facts li{text-align:center}
+.facts b{display:block;font-family:var(--serif);font-style:italic;font-weight:400;font-size:27px;line-height:1.1;color:var(--berry)}
+.facts span{display:block;font-size:14px;line-height:1.4;color:var(--muted);margin-top:6px}
+
+/* flavours: the tiered cake */
+.flavors{padding:64px 0 70px}
+.flavors .head{text-align:center}
+.flavors .eyebrow::before{display:none}
+.flavors .lede{margin-left:auto;margin-right:auto}
+.cake{margin:36px auto 0;max-width:780px;display:flex;flex-direction:column;align-items:center}
+.topper{width:44px;height:44px;color:var(--berry);margin-bottom:-4px}
+.tier{position:relative;width:100%;padding:34px 18px 24px;text-align:center}
+.tier::before{content:"";position:absolute;left:0;right:0;top:0;height:18px;border-radius:14px 14px 0 0;background:inherit}
+.tier::after{content:"";position:absolute;left:0;right:0;top:17px;height:14px;background:radial-gradient(circle at 12px 0,var(--drip) 11px,transparent 12px) 0 0/24px 14px repeat-x}
+.tier h3{font-family:var(--serif);font-style:italic;font-weight:400;font-size:27px;line-height:1.1}
+.tier .count{display:block;font-size:11.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;margin-bottom:6px;opacity:.85}
+.tier ul{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;margin-top:14px}
+.tier li{font-size:14.5px;font-weight:600;line-height:1.2;padding:8px 13px;border-radius:999px}
+.t-icing{--drip:#fff;background:#fff;color:var(--pine);width:82%;border-radius:14px 14px 0 0;box-shadow:inset 0 0 0 2px var(--blush)}
+.t-icing li{background:var(--blush);color:#6d1238}
+.t-fill{--drip:var(--berry);background:var(--berry);color:#fff;width:91%}
+.t-fill li{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.45)}
+.t-cake{--drip:var(--sponge);background:var(--sponge);color:var(--cocoa);border-radius:0 0 10px 10px}
+.t-cake li{background:#fffaf0;border:1px solid #e4cb96}
+.t-fill::before,.t-cake::before{display:none}
+.t-fill::after,.t-cake::after{top:-1px;background:radial-gradient(circle at 12px 0,var(--above) 11px,transparent 12px) 0 0/24px 14px repeat-x}
+.t-fill{--above:#fff}
+.t-cake{--above:var(--berry)}
+.t-icing::after{display:none}
+.plate{width:calc(100% + 28px);max-width:100vw;height:12px;border-radius:0 0 999px 999px;background:var(--pine);margin-top:0}
+.cake-note{text-align:center;margin:26px auto 0;max-width:50ch;color:var(--muted);font-size:16px}
+.cake-note a{color:var(--berry);font-weight:700}
+.also{margin:26px auto 0;max-width:600px;text-align:center;padding:16px 20px;border:1.5px dashed var(--pink);border-radius:14px;font-size:16px;color:var(--pine)}
+.also b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:19px;color:var(--berry)}
+
+/* sizes */
+.sizes{background:var(--pine);color:#fff;padding:64px 0 68px;position:relative}
+.sizes h2{color:#fff}
+.sizes h2 em{color:var(--pink)}
+.sizes .eyebrow{color:var(--pink)}
+.sizes .eyebrow::before{background:var(--pink)}
+.sizes .lede{color:#cfe3d9}
+.size-grid{display:grid;gap:34px;margin-top:34px}
+.size-block h3{font-family:var(--serif);font-style:italic;font-weight:400;font-size:24px;color:#fff;padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,.25)}
+.shapes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px 8px;margin-top:22px;align-items:end}
+.shapes li{text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:flex-end}
+.shape{display:grid;place-items:center;background:var(--mint);color:var(--pine);font-weight:800;font-size:15px;border:3px solid #fff;box-shadow:0 0 0 2px var(--pink)}
+.round .shape{border-radius:50%}
+.square .shape{border-radius:6px}
+.shapes b{display:block;font-size:22px;font-weight:700;line-height:1;margin-top:12px;font-family:var(--serif)}
+.shapes span.l{display:block;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:#bfd8cc;margin-top:4px}
+.s6{width:40px;height:40px}.s8{width:52px;height:52px}.s10{width:64px;height:64px}.s12{width:76px;height:76px}.s14{width:88px;height:88px}.s16{width:100px;height:100px}
+.sheets{margin-top:14px}
+.square .shapes{grid-template-columns:repeat(4,1fr);gap:20px 3px}
+.sheets li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:13px 0;border-bottom:1px dashed rgba(255,255,255,.3);font-size:17px}
+.sheets li b{font-family:var(--serif);font-size:20px;font-weight:400;color:var(--pink);white-space:nowrap}
+.sizes .fine{margin-top:16px;font-size:14.5px;color:#bfd8cc}
+
+/* order steps */
+.order{padding:68px 0}
+.steps{display:grid;gap:16px;margin-top:34px;counter-reset:s}
+.step{counter-increment:s;background:#fff;border-radius:18px;padding:26px 24px 26px;border:1px solid #ecdfd0;position:relative}
+.step::before{content:counter(s);font-family:var(--serif);font-style:italic;font-size:54px;line-height:1;color:var(--pink);display:block}
+.step h3{font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.15;color:var(--pine);margin-top:8px}
+.step p{margin-top:8px;font-size:16px;color:var(--muted)}
+.step .price{display:inline-block;margin-top:14px;background:var(--mint-soft);color:var(--pine);font-weight:700;font-size:14.5px;border-radius:14px;padding:6px 14px;line-height:1.4}
+.pay{margin-top:22px;background:var(--blush);border-radius:16px;padding:18px 22px;color:#5b1030;font-size:16px}
+.pay b{font-weight:700}
+
+/* about */
+.about{background:var(--mint-soft);padding:68px 0;position:relative}
+.about-grid{display:grid;gap:34px}
+.portrait{position:relative;max-width:520px}
+.portrait img{width:100%;height:auto;aspect-ratio:554/398;object-fit:cover;border-radius:16px;border:8px solid #fff;box-shadow:0 14px 34px rgba(28,70,54,.18)}
+.portrait figcaption{position:absolute;right:-6px;bottom:-14px;background:var(--berry);color:#fff;font-family:var(--serif);font-style:italic;font-size:17px;padding:7px 16px;border-radius:999px;transform:rotate(-3deg)}
+.about blockquote{margin:14px 0 0;font-family:var(--serif);font-style:italic;font-size:clamp(25px,6.2vw,34px);line-height:1.25;color:var(--pine)}
+.about blockquote b{font-weight:400;color:var(--berry)}
+.about p.body{margin-top:16px;color:#33463d;max-width:54ch}
+
+/* good to know */
+.know{padding:60px 0 20px}
+.know-grid{display:grid;gap:16px;margin-top:26px}
+.note{border-left:5px solid var(--pink);background:#fff;border-radius:0 14px 14px 0;padding:20px 22px}
+.note h3{font-family:var(--serif);font-weight:400;font-size:21px;color:var(--pine)}
+.note p{margin-top:6px;font-size:15.5px;color:var(--muted)}
+
+/* visit */
+.visit{padding:56px 0 70px}
+.visit-card{background:var(--pine);color:#fff;border-radius:26px;padding:38px 24px 34px;position:relative;overflow:hidden}
+.visit-card::before{content:"";position:absolute;left:0;right:0;top:0;height:16px;background:radial-gradient(circle at 16px 0,var(--cream) 15px,transparent 16px) 0 0/32px 16px repeat-x}
+.visit-card h2{color:#fff}
+.visit-card h2 em{color:var(--pink)}
+.visit-card .eyebrow{color:var(--pink)}
+.visit-card .eyebrow::before{background:var(--pink)}
+.v-grid{display:grid;gap:26px;margin-top:26px}
+.v-list div{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.22)}
+.v-list div:first-child{border-top:1px solid rgba(255,255,255,.22)}
+.v-list dt{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#bfd8cc}
+.v-list dd{font-size:18.5px;line-height:1.45;margin-top:3px}
+.v-list a{text-decoration:none;display:inline-block;padding:9px 0;margin:-6px 0}
+.v-list a:hover{text-decoration:underline}
+.ph{display:inline-block;border:1.5px dashed var(--pink);border-radius:8px;padding:2px 10px;color:#ffd9e6;font-style:italic}
+.v-cta .btn+.btn{margin-top:12px}
+.btn-white{background:#fff;color:var(--pine)}
+.btn-white:hover{background:var(--mint-soft)}
+.btn-ghost{min-height:54px;font-size:17px;border:2px solid rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.v-cta p{margin-top:16px;font-size:15px;color:#cfe3d9}
+
+.foot{padding:0 0 34px;font-size:14px;color:var(--muted);text-align:center}
+.foot p+p{margin-top:6px}
+.foot b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:18px;color:var(--berry)}
+
+@media (min-width:560px){
+  .cta{flex-direction:row}
+  .btn-line{min-height:62px}
+  .facts ul{grid-template-columns:repeat(4,1fr)}
+  .tier{padding-left:28px;padding-right:28px}
+  .tier li{font-size:15.5px}
+  .shapes{grid-template-columns:repeat(6,1fr)}
+  .square .shapes{grid-template-columns:repeat(4,1fr)}
+  .steps{grid-template-columns:1fr 1fr}
+  .know-grid{grid-template-columns:1fr 1fr}
+}
+@media (min-width:900px){
+  body{font-size:18px}
+  .wrap{padding:0 32px}
+  .brand b{font-size:30px}
+  .top nav{display:block}
+  .hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end;padding-top:56px}
+  .hero-copy{padding-bottom:78px}
+  .hero-photo{margin:0;max-width:none;width:100%;aspect-ratio:4/3.3;border-radius:36px 36px 0 0}
+  .hero-photo img{object-position:47% 0}
+  .facts{padding:64px 0 10px}
+  .facts b{font-size:32px}
+  .facts span{font-size:15px}
+  .flavors{padding:92px 0 100px}
+  .cake{margin-top:48px}
+  .tier{padding:44px 40px 32px}
+  .tier h3{font-size:32px}
+  .t-icing{width:62%}
+  .t-fill{width:82%}
+  .sizes{padding:96px 0 100px}
+  .size-grid{grid-template-columns:1fr 1fr;gap:44px 64px;margin-top:44px}
+  .size-block.round{grid-column:1 / -1}
+  .order{padding:100px 0}
+  .steps{grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px}
+  .step{padding:30px 24px}
+  .about{padding:100px 0}
+  .about-grid{grid-template-columns:.9fr 1.1fr;gap:72px;align-items:center}
+  .know{padding:92px 0 20px}
+  .visit{padding:72px 0 90px}
+  .visit-card{padding:64px 60px 56px}
+  .v-grid{grid-template-columns:1.1fr .9fr;gap:64px;align-items:start;margin-top:34px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Cynthia's Kitchen Bakery, top of page"><b>Cynthia's Kitchen</b><span>Bakery</span></a>
+    <nav aria-label="Sections">
+      <a href="#flavors">Flavors</a>
+      <a href="#sizes">Sizes</a>
+      <a href="#order">How to order</a>
+      <a href="#about">About</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="top-call" href="tel:+12819359494">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+      Call us
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="since">Humble, Texas &middot; since 2001</span>
+      <h1>Cynthia's Kitchen <span>Bakery</span></h1>
+      <p class="tag">Let us put the icing on your next event.</p>
+      <p class="sub">Classic custom cakes with a contemporary, stylish flair, designed and baked to order for Humble, Houston and surrounding areas.</p>
+      <div class="cta">
+        <a class="btn btn-berry" href="tel:+12819359494">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          <span><small>Call to order</small>(281) 935-9494</span>
+        </a>
+        <a class="btn btn-line" href="#order">How ordering works</a>
+      </div>
+    </div>
+    <figure class="hero-photo">
+      <img src="img/01.jpg" alt="Three women in evening gowns and a boy in a suit decorating tiered white cakes in the bakery's stainless steel kitchen" width="977" height="626">
+    </figure>
+  </div>
+</section>
+<div class="scallop" aria-hidden="true"></div>
+
+<section class="facts" aria-label="At a glance">
+  <div class="wrap">
+    <ul>
+      <li><b>Since 2001</b><span>Serving Humble, Houston and surrounding areas</span></li>
+      <li><b>Custom designed</b><span>Every cake is made for your event</span></li>
+      <li><b>Family team</b><span>Self-taught, and baking together</span></li>
+      <li><b>Real ingredients</b><span>Real eggs, real butter and real sugar</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="flavors" id="flavors">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Flavors</p>
+      <h2>Build your cake, <em>tier by tier</em></h2>
+      <p class="lede">Pick an icing, a filling and a cake flavor. These are the ones people ask for most.</p>
+    </div>
+
+    <div class="cake">
+      <svg class="topper" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true"><path d="M24 44c-1-9-12-12-12-22a7 7 0 0 1 12-5 7 7 0 0 1 12 5c0 10-11 13-12 22z"/><circle cx="24" cy="7" r="3.500"/></svg>
+      <div class="tier t-icing">
+        <span class="count">Icing &middot; 4 options</span>
+        <h3>Icing</h3>
+        <ul>
+          <li>Classic vanilla butter cream</li><li>Chocolate butter cream</li><li>Rolled fondant</li><li>Whipped cream</li>
+        </ul>
+      </div>
+      <div class="tier t-fill">
+        <span class="count">Filling &middot; 8 flavors</span>
+        <h3>Filling</h3>
+        <ul>
+          <li>Lemon</li><li>Chocolate</li><li>Butter cream</li><li>Pineapple</li><li>Strawberry</li><li>Bavarian cream</li><li>Cream cheese</li><li>Raspberry</li>
+        </ul>
+      </div>
+      <div class="tier t-cake">
+        <span class="count">Cake &middot; 7 flavors</span>
+        <h3>Cake</h3>
+        <ul>
+          <li>Vanilla butter</li><li>Chocolate Godiva</li><li>Strawberry</li><li>Lemon</li><li>Red velvet</li><li>Italian cream</li><li>Carrot</li>
+        </ul>
+      </div>
+      <div class="plate"></div>
+    </div>
+
+    <p class="cake-note">Flavors are not limited to these. If you have a special request, <a href="tel:+12819359494">call us to discuss</a>.</p>
+    <p class="also"><b>Also from our kitchen:</b> cupcakes, cookies, pies and brownies.</p>
+  </div>
+</section>
+
+<section class="sizes" id="sizes">
+  <div class="wrap">
+    <p class="eyebrow">Cake size &amp; servings</p>
+    <h2>How much cake <em>do you need?</em></h2>
+    <p class="lede">Count your guests, then find the size. Servings are for double layer cakes.</p>
+
+    <div class="size-grid">
+      <div class="size-block round">
+        <h3>Double layer round</h3>
+        <ul class="shapes">
+          <li><span class="shape s6">6"</span><b>16</b><span class="l">servings</span></li>
+          <li><span class="shape s8">8"</span><b>29</b><span class="l">servings</span></li>
+          <li><span class="shape s10">10"</span><b>50</b><span class="l">servings</span></li>
+          <li><span class="shape s12">12"</span><b>70</b><span class="l">servings</span></li>
+          <li><span class="shape s14">14"</span><b>90</b><span class="l">servings</span></li>
+          <li><span class="shape s16">16"</span><b>118</b><span class="l">servings</span></li>
+        </ul>
+      </div>
+      <div class="size-block square">
+        <h3>Double layer square</h3>
+        <ul class="shapes">
+          <li><span class="shape s6">6"</span><b>18</b><span class="l">servings</span></li>
+          <li><span class="shape s8">8"</span><b>32</b><span class="l">servings</span></li>
+          <li><span class="shape s10">10"</span><b>55</b><span class="l">servings</span></li>
+          <li><span class="shape s12">12"</span><b>75</b><span class="l">servings</span></li>
+        </ul>
+      </div>
+      <div class="size-block sheet">
+        <h3>Sheet cakes</h3>
+        <ul class="sheets">
+          <li>1/4 sheet <b>serves 24</b></li>
+          <li>1/2 sheet <b>serves 48</b></li>
+          <li>Full sheet <b>serves 75&ndash;100</b></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="order" id="order">
+  <div class="wrap">
+    <p class="eyebrow">How to order</p>
+    <h2>From first call <em>to first slice</em></h2>
+    <p class="lede">Every cake is custom designed, so pricing varies. The best way to get a price is to call and talk through your ideas.</p>
+
+    <ol class="steps">
+      <li class="step">
+        <h3>Call or email us</h3>
+        <p>Have an idea of the size, decorations and colors you would like. Please allow a two week window for your order.</p>
+      </li>
+      <li class="step">
+        <h3>Taste and consult</h3>
+        <p>Tasting cakes are baked and filled to order. Bring up to 4 people; one flavor is included.</p>
+        <span class="price">$25 tasting &amp; consult &middot; $10 per extra flavor</span>
+      </li>
+      <li class="step">
+        <h3>Reserve your date</h3>
+        <p>A 50% deposit guarantees your date. The remaining balance is due 48 hours before delivery or pickup.</p>
+      </li>
+      <li class="step">
+        <h3>Pick up or delivery</h3>
+        <p>Collect your order at the bakery during business hours, or have it delivered. Delivery is based on distance.</p>
+        <span class="price">Delivery from $85</span>
+      </li>
+    </ol>
+    <p class="pay"><b>We are cashless.</b> All major credit cards are accepted. Deposits are non-refundable, but can be transferred to a future order with two weeks' notice.</p>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <figure class="portrait">
+      <img src="img/03.jpg" alt="The owner in a pink Cynthia's Kitchen chef coat, smiling and holding up a white three-tier cake" width="554" height="398" loading="lazy">
+      <figcaption>Born to bake</figcaption>
+    </figure>
+    <div>
+      <p class="eyebrow">About us</p>
+      <blockquote>Some people were born to sing, some were born to dance&hellip; but I was definitely <b>born to bake.</b></blockquote>
+      <p class="body">It started in East Texas, in a house of eight children where cooking and baking were second nature, watching my mother and my Aunt Edna bake. When I baked my first cake in 3rd grade, my aunt told me to &ldquo;keep trying&rdquo;. So I did.</p>
+      <p class="body">Today Cynthia's Kitchen is a family team: my sister creates the custom sugar and fondant pieces, my daughter makes all of our icings, and my nephew is my little apprentice. We are self-taught, and we do it for the joy of making your day one to remember.</p>
+    </div>
+  </div>
+</section>
+
+<section class="know">
+  <div class="wrap">
+    <p class="eyebrow">Good to know</p>
+    <h2>Before you order</h2>
+    <div class="know-grid">
+      <article class="note">
+        <h3>Nut allergy warning</h3>
+        <p>We use peanut butter, almonds and other nuts on occasion and cannot isolate any pastry from contact with them. If you have a nut allergy, we recommend you do not eat our cakes, cookies, pies or brownies.</p>
+      </article>
+      <article class="note">
+        <h3>Dietary restrictions</h3>
+        <p>We do not offer sugar-free, gluten-free or eggless cakes. We believe in the highest quality ingredients, which include real eggs, real butter and real sugar.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="visit-card">
+      <p class="eyebrow">Visit &amp; contact</p>
+      <h2>Planning an event? <em>Say hello.</em></h2>
+      <div class="v-grid">
+        <dl class="v-list">
+          <div><dt>Bakery</dt><dd>618 First St., Suite A<br>Humble, TX 77338</dd></div>
+          <div><dt>Phone</dt><dd><a href="tel:+12819359494">(281) 935-9494</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:info@mycynthiaskitchen.com">info@mycynthiaskitchen.com</a></dd></div>
+          <div><dt>Hours</dt><dd><span class="ph">[opening hours]</span></dd></div>
+        </dl>
+        <div class="v-cta">
+          <a class="btn btn-white" href="tel:+12819359494">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+            <span><small>Call to order</small>(281) 935-9494</span>
+          </a>
+          <a class="btn btn-ghost" href="mailto:info@mycynthiaskitchen.com">Email us</a>
+          <p>For all inquiries, or to book a consultation, call or send us a detailed message and we will get back to you.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><b>Cynthia's Kitchen Bakery</b></p>
+    <p>618 First St., Suite A, Humble, TX 77338 &middot; (281) 935-9494</p>
+    <p>Demo concept. Not the live website of Cynthia's Kitchen Bakery.</p>
+  </div>
+</footer>
+
+</body>
+</html>
