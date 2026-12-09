@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Big John's Plumbing | Residential &amp; Commercial Plumber, Pearland &amp; Houston</title>
+<style>
+  :root{--navy:#0f2346;--navy-2:#18346a;--blue:#2457b8;--red:#a3232f;--red-2:#c22d3a;--cream:#f5f6f9;--ink:#141a26;--muted:#4a5466;--white:#fff}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px}
+  img{max-width:100%;display:block}
+  a:focus-visible{outline:3px solid #ffcf4a;outline-offset:3px;border-radius:6px}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{line-height:1.15;margin:0 0 .5em;letter-spacing:-.01em}
+  h2{font-size:clamp(1.7rem,4.6vw,2.6rem);font-weight:800;color:var(--navy)}
+  h3{font-size:1.15rem;font-weight:800;color:var(--navy)}
+  .kicker{display:inline-block;font-weight:800;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin-bottom:.5em}
+
+  .top{background:var(--navy);color:#fff;position:sticky;top:0;z-index:10;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+  .top .wrap{display:flex;justify-content:space-between;align-items:center;min-height:62px;gap:10px}
+  .logo{color:#fff;text-decoration:none;font-weight:900;font-size:1.15rem;line-height:1;display:flex;align-items:center;gap:8px}
+  .logo b{color:#8fb3ff;font-style:italic;font-size:1.45rem}
+  .call-sm{background:var(--red-2);color:#fff;text-decoration:none;font-weight:800;min-height:44px;padding:0 16px;display:inline-flex;align-items:center;gap:6px;border-radius:10px;white-space:nowrap}
+
+  .hero{background:
+     linear-gradient(135deg,rgba(255,255,255,.04) 25%,transparent 25%) 0 0/28px 28px,
+     radial-gradient(ellipse at 90% 0%,#2a4f97 0,transparent 55%),
+     var(--navy);color:#fff;overflow:hidden}
+  .hero .wrap{display:grid;gap:28px;padding:44px 20px 0}
+  .hero h1{font-size:clamp(2.3rem,9vw,4.3rem);font-weight:900;margin-bottom:.25em}
+  .hero h1 span{color:#8fb3ff}
+  .tag{font-size:clamp(1.05rem,2.8vw,1.3rem);color:#dbe4f5;max-width:34ch;margin:0 0 1.4em}
+  .motto{display:inline-block;border-left:4px solid var(--red-2);padding:4px 0 4px 12px;font-style:italic;color:#fff;margin-bottom:1.6em}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:12px;font-weight:800;font-size:1.12rem;text-decoration:none}
+  .btn-red{background:var(--red-2);color:#fff;box-shadow:0 8px 20px rgba(194,45,58,.35)}
+  .btn-out{border:2px solid rgba(255,255,255,.75);color:#fff}
+  .btns{display:flex;flex-wrap:wrap;gap:12px}
+  .van{align-self:end;margin:0;background:#fff;border-radius:18px 18px 0 0;padding:18px 14px 8px}
+  .van img{width:100%;height:auto}
+  @media(min-width:900px){.hero .wrap{grid-template-columns:1fr 1fr;align-items:center;padding-top:70px}.van{padding:28px 24px 10px}}
+
+  .trust{background:var(--red);color:#fff}
+  .trust ul{list-style:none;margin:0;padding:18px 0;display:grid;gap:10px}
+  .trust li{display:flex;align-items:center;gap:10px;font-weight:700}
+  @media(min-width:760px){.trust ul{grid-template-columns:repeat(3,1fr)}}
+
+  section{padding:64px 0}
+  .cards{display:grid;gap:18px;margin-top:26px}
+  @media(min-width:760px){.cards{grid-template-columns:repeat(2,1fr)}}
+  @media(min-width:1040px){.cards{grid-template-columns:repeat(4,1fr)}}
+  .card{background:#fff;border-radius:16px;padding:24px;border-top:5px solid var(--blue);box-shadow:0 6px 18px rgba(15,35,70,.07)}
+  .card.em{border-top-color:var(--red-2)}
+  .icon{width:48px;height:48px;border-radius:12px;background:#e8eefb;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+  .card.em .icon{background:#fbe9ea}
+  .card p{margin:0 0 .6em;color:var(--muted)}
+  .card ul{margin:0;padding-left:1.1em;color:var(--muted)}
+
+  .expect{background:#fff}
+  .expect-grid{display:grid;gap:28px}
+  @media(min-width:900px){.expect-grid{grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}}
+  .checks{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+  @media(min-width:600px){.checks{grid-template-columns:1fr 1fr}}
+  .checks li{display:flex;gap:12px;align-items:flex-start;background:var(--cream);border-radius:12px;padding:14px 16px;font-weight:600}
+  .checks svg{flex:none;margin-top:2px}
+
+  .emerg{background:linear-gradient(120deg,var(--red) 0,#7c1822 100%);color:#fff}
+  .emerg .wrap{display:grid;gap:22px;align-items:center}
+  @media(min-width:860px){.emerg .wrap{grid-template-columns:1.4fr 1fr}}
+  .emerg h2{color:#fff}
+  .emerg p{color:#fbe3e5;margin:0 0 .8em}
+  .emerg .note{font-size:.92rem;color:#f7d2d5}
+  .btn-white{background:#fff;color:var(--red)}
+
+  .about .wrap{display:grid;gap:24px}
+  @media(min-width:860px){.about .wrap{grid-template-columns:1fr 1fr;gap:56px}}
+  .lic{background:var(--navy);color:#fff;border-radius:18px;padding:28px}
+  .lic h3{color:#fff}
+  .lic dl{margin:0;display:grid;gap:14px}
+  .lic dt{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:#a9bce0;font-weight:700}
+  .lic dd{margin:0;font-size:1.15rem;font-weight:700}
+  .lic a{color:#fff}
+
+  .final{background:var(--navy-2);color:#fff;text-align:center}
+  .final h2{color:#fff}
+  .final p{color:#dbe4f5;margin:0 auto 22px;max-width:46ch}
+
+  footer{background:#0a1730;color:#b7c4dc;padding:28px 0;font-size:.92rem}
+  footer .wrap{display:grid;gap:6px}
+  footer a{color:#fff}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#main"><b>Big</b> John's Plumbing</a>
+    <a class="call-sm" href="tel:+17138851836">
+      <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
+      Call now
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" style="padding:0">
+    <div class="wrap">
+      <div>
+        <span class="kicker" style="color:#ff9aa3">Pearland &middot; Houston &middot; surrounding areas</span>
+        <h1>Big John's <span>Plumbing</span></h1>
+        <p class="tag">Residential and commercial plumbing, with free estimates and a crew on call 365 days a year.</p>
+        <p class="motto">&ldquo;Quality Service at Affordable Prices&rdquo;</p>
+        <div class="btns">
+          <a class="btn btn-red" href="tel:+17138851836">
+            <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
+            (713) 885-1836
+          </a>
+          <a class="btn btn-out" href="#services">Our services</a>
+        </div>
+      </div>
+      <figure class="van" style="margin-bottom:0">
+        <img src="img/07.jpg" width="1113" height="450" alt="White Big John's Plumbing service van lettered with the phone number and 'Residential &amp; Commercial'">
+      </figure>
+    </div>
+  </section>
+
+  <div class="trust" role="region" aria-label="Credentials">
+    <div class="wrap">
+      <ul>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5zm-1 14-4-4 1.4-1.4L11 13.2l5.6-5.6L18 9z"/></svg>Fully insured, licensed &amp; bonded</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M4 4h16v16H4zm3 4v2h10V8zm0 4v2h7v-2z"/></svg>State Plumbing License #39306</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 3a9 9 0 1 0 9 9h-2a7 7 0 1 1-7-7zm1 3h-2v7l5 3 1-1.7-4-2.3z"/></svg>Serving the Houston area for over 10 years</li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <span class="kicker">What we do</span>
+      <h2>Plumbing for homes and businesses</h2>
+      <div class="cards">
+        <div class="card">
+          <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path fill="#2457b8" d="M12 3 2 11h3v9h5v-6h4v6h5v-9h3z"/></svg></div>
+          <h3>Residential plumbing</h3>
+          <p>Highly trained plumbers who keep training every year in seminars and new products.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path fill="#2457b8" d="M3 21V7l6-4v4l6-4v4h6v14zm4-4h2v-2H7zm4 0h2v-2h-2zm4 0h2v-2h-2z"/></svg></div>
+          <h3>Commercial plumbing</h3>
+          <p>Professional, dependable and honest service, with confidentiality for your business.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path fill="#2457b8" d="M22 7.5 19.5 5l-4.2 4.2-1.4-1.4L12.5 9.2l1.4 1.4L5 19.5V22h2.5l8.9-8.9 1.4 1.4 1.4-1.4-1.4-1.4z"/></svg></div>
+          <h3>Plumbing maintenance</h3>
+          <ul><li>Pipe clean-out, including root removal</li><li>Water heater inspection and test</li><li>Leak detection, including under sinks</li></ul>
+        </div>
+        <div class="card em">
+          <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path fill="#c22d3a" d="M12 2c-4 5-7 8.5-7 12a7 7 0 0 0 14 0c0-3.5-3-7-7-12z"/></svg></div>
+          <h3>Emergencies</h3>
+          <p>Sewer backing up, water through the ceiling, a burst pipe: a crew is on call 365 days a year.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="expect">
+    <div class="wrap expect-grid">
+      <div>
+        <span class="kicker">Every job</span>
+        <h2>What you can expect</h2>
+        <p style="color:var(--muted)">Whether it's your home or your business, you get the same honest, affordable service. Every staff member takes yearly training on the newest technology, and the team meets weekly on how to serve customers better.</p>
+      </div>
+      <ul class="checks">
+        <li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2457b8"/><path d="m7 12 3 3 7-7" stroke="#fff" stroke-width="2.4" fill="none"/></svg>Free estimates</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2457b8"/><path d="m7 12 3 3 7-7" stroke="#fff" stroke-width="2.4" fill="none"/></svg>Camera inspection if needed</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2457b8"/><path d="m7 12 3 3 7-7" stroke="#fff" stroke-width="2.4" fill="none"/></svg>Warranty on all of our work</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2457b8"/><path d="m7 12 3 3 7-7" stroke="#fff" stroke-width="2.4" fill="none"/></svg>Affordable, honest prices</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2457b8"/><path d="m7 12 3 3 7-7" stroke="#fff" stroke-width="2.4" fill="none"/></svg>A clear, detailed invoice of the work</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2457b8"/><path d="m7 12 3 3 7-7" stroke="#fff" stroke-width="2.4" fill="none"/></svg>Professional, dependable service</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="emerg">
+    <div class="wrap">
+      <div>
+        <span class="kicker" style="color:#ffd0d4">Plumbing emergency?</span>
+        <h2>We're there, whatever the time or day.</h2>
+        <p>Our experienced staff respond quickly to give you the best chance of keeping the damage down, holidays included.</p>
+        <p class="note">Emergency service means after 5pm on weekdays, and weekends. Additional costs apply for emergency services.</p>
+      </div>
+      <div><a class="btn btn-white" href="tel:+17138851836" style="width:100%">Call (713) 885-1836</a></div>
+    </div>
+  </section>
+
+  <section class="about">
+    <div class="wrap">
+      <div>
+        <span class="kicker">About us</span>
+        <h2>Local, honest and still answering the phone.</h2>
+        <p style="color:var(--muted)">Big John's Plumbing has been proudly serving the Houston area for over ten years. It starts with our motto, quality service at affordable prices, and with honesty on every job, residential or commercial.</p>
+      </div>
+      <div class="lic">
+        <h3>The details</h3>
+        <dl>
+          <div><dt>Licence</dt><dd>State Plumbing License #39306</dd></div>
+          <div><dt>Cover</dt><dd>Fully insured, licensed &amp; bonded</dd></div>
+          <div><dt>Service area</dt><dd>Houston, Pearland and all surrounding areas</dd></div>
+          <div><dt>Phone</dt><dd><a href="tel:+17138851836">(713) 885-1836</a></dd></div>
+          <div><dt>Hours</dt><dd>[Your office hours]</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <h2>Need a plumber in Pearland or Houston?</h2>
+      <p>Call for a free estimate. One of our scheduling team will find a time that fits you.</p>
+      <a class="btn btn-red" href="tel:+17138851836">(713) 885-1836</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><strong style="color:#fff">Big John's Plumbing</strong> &middot; Pearland, TX &middot; <a href="tel:+17138851836">(713) 885-1836</a> &middot; State Plumbing License #39306</div>
+    <div>Demo concept. Not the live website of Big Johns Plumbing llc.</div>
+  </div>
+</footer>
+</body>
+</html>

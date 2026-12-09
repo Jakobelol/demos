@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mike Tate's 99 Tire &amp; Auto | Auto Repair in Sugar Land, TX</title>
+<style>
+  :root{--blue:#1546a8;--blue-2:#0d2f75;--navy:#0a1f4d;--yellow:#ffd21f;--paper:#f3f5f9;--ink:#141a2a;--muted:#4f586b}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+  img{max-width:100%;display:block}
+  a:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;border-radius:6px}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{line-height:1.1;margin:0 0 .5em}
+  h2{font-size:clamp(1.8rem,5vw,2.6rem);font-weight:900;color:var(--navy);text-transform:uppercase;letter-spacing:-.01em}
+  h3{font-size:1.1rem;font-weight:800}
+  .pre{display:inline-block;background:var(--yellow);color:var(--navy);font-weight:900;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;padding:3px 10px;border-radius:4px;margin-bottom:.8em}
+
+  .top{background:#fff;border-bottom:4px solid var(--yellow)}
+  .top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:66px}
+  .top img{width:170px;height:auto}
+  .call-sm{background:var(--blue);color:#fff;text-decoration:none;font-weight:800;min-height:44px;padding:0 14px;display:inline-flex;align-items:center;border-radius:8px;white-space:nowrap;font-size:.95rem}
+
+  .hero{background:linear-gradient(160deg,var(--blue) 0%,var(--navy) 100%);color:#fff;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-80px;top:-80px;width:320px;height:320px;border-radius:50%;border:40px solid rgba(255,210,31,.12)}
+  .hero .wrap{position:relative;z-index:1;padding:50px 20px 56px}
+  .hero h1{font-size:clamp(2.3rem,9vw,4.3rem);font-weight:900;text-transform:uppercase;letter-spacing:-.02em;margin-bottom:.25em}
+  .hero h1 span{color:var(--yellow);display:block}
+  .hero p{font-size:clamp(1.05rem,2.8vw,1.3rem);color:#dce6fb;max-width:36ch;margin:0 0 1.6em}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 24px;border-radius:10px;font-weight:900;font-size:1.08rem;text-decoration:none}
+  .btn-y{background:var(--yellow);color:var(--navy)}
+  .btn-w{border:2px solid rgba(255,255,255,.8);color:#fff}
+  .btns{display:flex;flex-wrap:wrap;gap:12px}
+  .badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px;padding:0;list-style:none}
+  .badges li{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:6px;padding:6px 12px;font-weight:700;font-size:.9rem}
+  @media(min-width:860px){.hero .wrap{padding:84px 20px 90px}}
+
+  .shop{margin:0;background:var(--navy)}
+  .shop img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center}
+  @media(min-width:700px){.shop img{aspect-ratio:2.4/1}}
+  .shop figcaption{color:#c9d5f0;font-size:.9rem;padding:10px 20px;max-width:1120px;margin:0 auto}
+
+  section{padding:64px 0}
+  .svc{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:26px}
+  @media(min-width:760px){.svc{grid-template-columns:repeat(4,1fr)}}
+  .svc div{background:#fff;border-radius:14px;padding:18px 16px;border-bottom:4px solid var(--blue);display:flex;flex-direction:column;gap:8px;font-weight:800;color:var(--navy)}
+  .svc svg{width:30px;height:30px}
+
+  .perks{background:var(--navy);color:#fff}
+  .perks h2{color:#fff}
+  .perk-grid{display:grid;gap:16px;margin-top:26px}
+  @media(min-width:760px){.perk-grid{grid-template-columns:repeat(3,1fr)}}
+  .perk{background:var(--blue-2);border-radius:16px;padding:24px;border-top:4px solid var(--yellow)}
+  .perk h3{color:var(--yellow)}
+  .perk p{margin:0;color:#d5def3}
+
+  .creds{display:grid;gap:22px}
+  @media(min-width:860px){.creds{grid-template-columns:1fr 1fr;gap:56px;align-items:center}}
+  .cred-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+  .cred-list li{background:#fff;border-radius:12px;padding:16px 18px;display:flex;gap:14px;align-items:center;font-weight:700}
+  .cred-list .dot{flex:none;width:42px;height:42px;border-radius:50%;background:var(--yellow);color:var(--navy);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:.85rem}
+
+  .locs{background:#fff}
+  .loc-grid{display:grid;gap:18px;margin-top:24px}
+  @media(min-width:760px){.loc-grid{grid-template-columns:1fr 1fr}}
+  .loc{border-radius:18px;padding:26px;background:var(--paper);border-left:6px solid var(--blue)}
+  .loc.main{border-left-color:var(--yellow)}
+  .loc address{font-style:normal;color:var(--muted);margin-bottom:14px}
+  .loc .btn{width:100%;margin-bottom:10px}
+  .btn-b{background:var(--blue);color:#fff}
+  .btn-o{border:2px solid var(--blue);color:var(--blue);font-size:.95rem;overflow-wrap:anywhere;text-align:center}
+  table{width:100%;border-collapse:collapse;font-size:.95rem;margin-top:6px}
+  td{padding:5px 0;border-bottom:1px solid #dfe3ec}
+  td:last-child{text-align:right;font-weight:700}
+
+  footer{background:#071537;color:#aebad6;padding:26px 0;font-size:.92rem}
+  footer .wrap{display:grid;gap:6px}
+  footer a{color:#fff}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="#main"><img src="img/logo.png" width="302" height="83" alt="Mike Tate's Tire &amp; Auto"></a>
+    <a class="call-sm" href="tel:+12813138484">(281) 313-8484</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" style="padding:0">
+    <div class="wrap">
+      <span class="pre">Sugar Land, Texas</span>
+      <h1>Mike Tate's 99 <span>Tire &amp; Auto</span></h1>
+      <p>Complete auto service and repair, with the same quality and customer service we've given the Fort Bend area for over 40 years.</p>
+      <div class="btns">
+        <a class="btn btn-y" href="tel:+12813138484">
+          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
+          Call to book
+        </a>
+        <a class="btn btn-w" href="#locations">Hours &amp; locations</a>
+      </div>
+      <ul class="badges">
+        <li>ASE Certified Shop</li>
+        <li>AAA Certified</li>
+        <li>ACDelco Repair Center</li>
+      </ul>
+    </div>
+  </section>
+
+  <figure class="shop">
+    <img src="img/08.jpg" width="1600" height="429" alt="Front of the Mike Tate's Telfair Automotive 99 building, stone and stucco with blue lettering, a red classic pickup parked outside">
+    <figcaption>Our Telfair shop on Highway 90A.</figcaption>
+  </figure>
+
+  <section>
+    <div class="wrap">
+      <span class="pre">Services</span>
+      <h2>What we fix</h2>
+      <div class="svc">
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1546a8" d="M12 2c-3 4-6 7.5-6 11a6 6 0 0 0 12 0c0-3.5-3-7-6-11z"/></svg>Oil change &amp; lube</div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="#1546a8" stroke-width="3"/><circle cx="12" cy="12" r="3" fill="#1546a8"/></svg>Tires &amp; alignment</div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="#1546a8"/><circle cx="12" cy="12" r="3" fill="#fff"/><path d="M5 6a10 10 0 0 0 0 12" stroke="#ffd21f" stroke-width="3" fill="none"/></svg>Brakes</div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1546a8" d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm9 3h-2.1a7 7 0 0 0-1-2.4l1.5-1.5-1.5-1.5-1.5 1.5a7 7 0 0 0-2.4-1V3h-2v2.1a7 7 0 0 0-2.4 1L6.1 4.6 4.6 6.1l1.5 1.5a7 7 0 0 0-1 2.4H3v2h2.1a7 7 0 0 0 1 2.4l-1.5 1.5 1.5 1.5 1.5-1.5a7 7 0 0 0 2.4 1V21h2v-2.1a7 7 0 0 0 2.4-1l1.5 1.5 1.5-1.5-1.5-1.5a7 7 0 0 0 1-2.4H21z"/></svg>Transmission</div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="12" rx="2" fill="#1546a8"/><path d="M7 4h3v3H7zm7 0h3v3h-3z" fill="#1546a8"/><path d="M7 13h4M15 11v4M13 13h4" stroke="#ffd21f" stroke-width="2"/></svg>Batteries &amp; electrical</div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M4 6l16 12M20 6 4 18" stroke="#1546a8" stroke-width="2.4"/></svg>A/C &amp; heating</div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1546a8" d="M4 14h16v4H4zM7 8h10l2 6H5z"/><circle cx="8" cy="18" r="2" fill="#ffd21f"/><circle cx="16" cy="18" r="2" fill="#ffd21f"/></svg>Engine repair &amp; tune-ups</div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1546a8" d="M4 4h16v16H4z"/><path d="m8 12 3 3 5-6" stroke="#ffd21f" stroke-width="2.4" fill="none"/></svg>State inspections</div>
+      </div>
+      <p style="color:var(--muted);margin-top:18px">Also: suspension, radiator systems, exhaust systems, smog emissions, tire inspection and towing.</p>
+    </div>
+  </section>
+
+  <section class="perks">
+    <div class="wrap">
+      <span class="pre">Hassle-free service</span>
+      <h2>We work around your day</h2>
+      <div class="perk-grid">
+        <div class="perk"><h3>Early bird &amp; night owl drop box</h3><p>Drop your keys before we open or after we close.</p></div>
+        <div class="perk"><h3>Local shuttle</h3><p>We'll run you to your home or office while we work on your car.</p></div>
+        <div class="perk"><h3>Free service reminders</h3><p>When it's time for maintenance, we remember for you.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap creds">
+      <div>
+        <span class="pre">About us</span>
+        <h2>Two full-service shops in Sugar Land</h2>
+        <p style="color:var(--muted)">We own and operate two full-service automotive repair and maintenance shops. We're a friendly, clean and efficient shop, and we know car repair can be stressful, so we do everything we can to make you feel welcome and comfortable.</p>
+      </div>
+      <ul class="cred-list">
+        <li><span class="dot">AAA</span>A AAA certified repair facility, one of the first shops in Fort Bend County to be recognised</li>
+        <li><span class="dot">ASE</span>ASE Certified Shop</li>
+        <li><span class="dot">AC</span>ACDelco Repair Center</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="locs" id="locations">
+    <div class="wrap">
+      <span class="pre">Hours &amp; locations</span>
+      <h2>Come see us</h2>
+      <div class="loc-grid">
+        <div class="loc main">
+          <h3>Mike Tate's 99 Tire &amp; Auto</h3>
+          <address>4940 US-90 ALT<br>Sugar Land, TX 77479</address>
+          <a class="btn btn-b" href="tel:+12813138484">(281) 313-8484</a>
+          <table><tbody>
+            <tr><td>Monday &ndash; Friday</td><td>7am &ndash; 6pm</td></tr>
+            <tr><td>Saturday</td><td>7:30am &ndash; 5pm</td></tr>
+            <tr><td>Sunday</td><td>Closed</td></tr>
+          </tbody></table>
+        </div>
+        <div class="loc">
+          <h3>Mike Tate's Telfair Tire &amp; Auto</h3>
+          <address>6440 US-90 ALT<br>Sugar Land, TX 77498</address>
+          <a class="btn btn-b" href="tel:+12813138585">(281) 313-8585</a>
+          <table><tbody>
+            <tr><td>Monday &ndash; Friday</td><td>7am &ndash; 6pm</td></tr>
+            <tr><td>Saturday</td><td>7:30am &ndash; 5pm</td></tr>
+            <tr><td>Sunday</td><td>Closed</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+      <p style="margin-top:20px"><a class="btn btn-o" href="mailto:miketates99tireandauto@gmail.com">Email miketates99tireandauto@gmail.com</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><strong style="color:#fff">Mike Tate's 99 Tire &amp; Auto</strong> &middot; 4940 US-90 ALT, Sugar Land, TX 77479 &middot; <a href="tel:+12813138484">(281) 313-8484</a></div>
+    <div>Demo concept. Not the live website of Mike Tate's 99 Tire and Auto.</div>
+  </div>
+</footer>
+</body>
+</html>
