@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AQ Electric | Houston's Multifamily Electrician</title>
+<meta name="description" content="Acuity Electric, Inc. dba AQ Electric: electrical contractor for the multifamily industry in the Greater Houston area. TECL #19133.">
+<style>
+:root{
+  --ink:#131316;
+  --ink2:#1e1e23;
+  --red:#c8161d;
+  --red-dark:#9d0f15;
+  --bulb:#ffcf3a;
+  --paper:#f6f4ef;
+  --white:#ffffff;
+  --line:#dcd8cf;
+  --muted:#55555c;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55;font-size:17px}
+img,svg{max-width:100%}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--bulb);outline-offset:3px;border-radius:4px}
+.light a:focus-visible{outline-color:var(--red)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{margin:0;line-height:1.08}
+.slant{font-family:"Arial Black","Segoe UI Black","Helvetica Neue",Arial,sans-serif;font-weight:900;font-style:italic;text-transform:uppercase;letter-spacing:-.01em}
+.kicker{font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+
+/* header */
+.top{background:var(--ink);color:var(--white);border-bottom:4px solid var(--red)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:44px}
+.brand-mark{flex:none;width:40px;height:40px;background:var(--red);display:grid;place-items:center;transform:skewX(-8deg)}
+.brand-mark span{font-family:"Arial Black","Segoe UI Black",Arial,sans-serif;font-weight:900;font-size:1.05rem;color:#fff;transform:skewX(8deg);letter-spacing:-.04em}
+.brand-name{font-size:1.25rem;line-height:1}
+.brand-sub{display:block;font-size:.68rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#c9c9cf;margin-top:4px;font-style:normal;font-family:"Segoe UI",system-ui,Arial,sans-serif}
+.top-call{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:2px solid var(--bulb);color:var(--bulb);font-weight:800;text-decoration:none;border-radius:6px;white-space:nowrap;font-size:.95rem}
+.top-call svg{width:18px;height:18px;flex:none}
+.top-call .num{display:none}
+
+/* hero */
+.hero{position:relative;background:var(--ink);color:var(--white);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:34px 34px}
+.hero::after{content:"";position:absolute;right:-120px;top:-80px;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(255,207,58,.30) 0%,rgba(255,207,58,.10) 38%,rgba(255,207,58,0) 68%)}
+.hero .wrap{position:relative;z-index:1;padding-top:34px;padding-bottom:40px}
+.round{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;padding:7px 12px;transform:skewX(-8deg)}
+.round span{transform:skewX(8deg);display:block}
+.round.kicker{font-size:.7rem;letter-spacing:.08em;white-space:nowrap}
+@media (min-width:560px){.round.kicker{font-size:.78rem;letter-spacing:.16em}}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--bulb);flex:none;box-shadow:0 0 0 4px rgba(255,207,58,.25)}
+.hero h1{font-size:clamp(2.3rem,10.5vw,4.6rem);margin:18px 0 14px}
+.hero h1 em{font-style:inherit;color:var(--bulb)}
+.lead{font-size:1.08rem;max-width:34em;color:#e6e6ea;margin:0 0 24px}
+.cta{display:flex;flex-direction:column;gap:12px;max-width:440px}
+.btn{display:flex;align-items:center;justify-content:center;gap:12px;min-height:60px;padding:10px 22px;border-radius:8px;text-decoration:none;font-weight:800;font-size:1.05rem;text-align:center}
+.btn svg{width:24px;height:24px;flex:none}
+.btn-call{background:var(--bulb);color:var(--ink);font-size:1.3rem;box-shadow:0 6px 0 #b58b00}
+.btn-call small{display:block;font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.btn-call .stack{text-align:left;line-height:1.15}
+.btn-ghost{border:2px solid rgba(255,255,255,.55);color:#fff;min-height:52px}
+.plate{display:flex;flex-wrap:wrap;gap:8px 10px;margin:28px 0 0;padding:0;list-style:none}
+.plate li{border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.06);padding:8px 12px;font-size:.9rem;font-weight:600;border-radius:4px}
+.plate b{color:var(--bulb)}
+
+/* pole to outlet */
+.chain{background:var(--white);padding:52px 0 44px;border-bottom:1px solid var(--line)}
+.sec-head{max-width:40em;margin-bottom:28px}
+.sec-head .kicker{color:var(--red)}
+.sec-head h2{font-size:clamp(1.7rem,6.4vw,2.6rem);margin-top:10px}
+.sec-head p{margin:12px 0 0;color:var(--muted)}
+.steps{list-style:none;margin:0;padding:0;position:relative}
+.steps::before{content:"";position:absolute;left:35px;top:36px;bottom:36px;width:4px;background:repeating-linear-gradient(to bottom,var(--red) 0 10px,transparent 10px 18px)}
+.steps li{position:relative;display:flex;align-items:center;gap:18px;padding:12px 0}
+.node{flex:none;width:74px;height:74px;border-radius:50%;background:var(--ink);display:grid;place-items:center;border:4px solid var(--white);box-shadow:0 0 0 3px var(--red)}
+.node svg{width:40px;height:40px}
+.steps .n{font-size:.75rem;font-weight:800;letter-spacing:.14em;color:var(--red);text-transform:uppercase;display:block}
+.steps .t{font-size:1.3rem;display:block;margin-top:2px}
+
+/* services */
+.services{background:var(--paper);padding:52px 0}
+.grid{display:grid;grid-template-columns:1fr;gap:10px;list-style:none;margin:0;padding:0}
+.grid li{background:var(--white);border:1px solid var(--line);border-left:6px solid var(--red);padding:14px 16px;display:flex;align-items:center;gap:14px;font-weight:700;font-size:1.02rem;min-height:60px;border-radius:0 6px 6px 0}
+.grid .no{font-family:"Arial Black",Arial,sans-serif;font-style:italic;font-weight:900;color:var(--red);font-size:.95rem;min-width:1.9em}
+.grid li.wide{background:var(--ink);color:var(--white);border-color:var(--ink);border-left-color:var(--bulb)}
+.grid li.wide .no{color:var(--bulb)}
+
+/* about */
+.about{background:var(--red);color:var(--white);padding:52px 0;position:relative;overflow:hidden}
+.about::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(-55deg,rgba(0,0,0,.09) 0 22px,transparent 22px 44px)}
+.about .wrap{position:relative;display:grid;gap:28px}
+.about h2{font-size:clamp(1.7rem,6.4vw,2.5rem)}
+.about p{margin:14px 0 0;font-size:1.08rem}
+.facts{margin:0;display:grid;gap:10px}
+.facts div{background:var(--ink);padding:16px 18px;border-radius:6px}
+.facts dt{font-size:.74rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--bulb)}
+.facts dd{margin:4px 0 0;font-size:1.2rem;font-weight:800}
+
+/* hiring */
+.hiring{background:var(--bulb);color:var(--ink);padding:26px 0}
+.hiring .wrap{display:flex;flex-direction:column;gap:14px}
+.hiring h2{font-size:1.35rem}
+.hiring p{margin:6px 0 0;font-weight:600}
+.hiring a{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;background:var(--ink);color:#fff;font-weight:800;text-decoration:none;border-radius:6px;align-self:flex-start}
+
+/* contact */
+.contact{background:var(--ink);color:var(--white);padding:52px 0}
+.contact .sec-head .kicker{color:var(--bulb)}
+.contact .sec-head p{color:#d5d5da}
+.cgrid{display:grid;gap:14px}
+.card{background:var(--ink2);border:1px solid #34343b;border-top:4px solid var(--red);padding:20px;border-radius:0 0 8px 8px}
+.card h3{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--bulb);font-weight:800;margin-bottom:10px}
+.card p{margin:0}
+.big{font-size:1.7rem;font-weight:900;text-decoration:none;display:inline-flex;align-items:center;min-height:48px}
+.card a.link{display:inline-flex;align-items:center;min-height:44px;font-weight:700;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:3px}
+.card .lab{display:block;font-size:.85rem;color:#c9c9cf;margin-top:10px}
+.card .lab:first-of-type{margin-top:0}
+.card address{font-style:normal;font-size:1.1rem;font-weight:700;line-height:1.4}
+.card .note{color:#d5d5da;margin-top:10px;font-size:.96rem}
+
+footer{background:#0b0b0d;color:#d0d0d5;padding:26px 0 96px;font-size:.92rem}
+footer p{margin:0 0 6px}
+footer .demo{color:#fff;font-weight:700}
+
+/* sticky phone bar */
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;font-weight:800;font-size:1.08rem;text-decoration:none;box-shadow:0 -4px 14px rgba(0,0,0,.3)}
+.callbar svg{width:22px;height:22px}
+
+@media (min-width:560px){
+  .grid{grid-template-columns:1fr 1fr}
+  .top-call .num{display:inline}
+  .top-call .word{display:none}
+  .cta{flex-direction:row;max-width:none}
+  .cta .btn{flex:0 1 auto}
+  .btn-call{padding-right:30px}
+  .facts{grid-template-columns:repeat(3,1fr)}
+}
+@media (min-width:900px){
+  body{font-size:18px}
+  .wrap{padding:0 32px}
+  .top .wrap{min-height:76px}
+  .brand-name{font-size:1.55rem}
+  .hero .wrap{padding-top:72px;padding-bottom:76px}
+  .hero::after{right:-60px;top:-60px;width:720px;height:720px}
+  .hero h1{max-width:11em}
+  .lead{font-size:1.2rem}
+  .chain,.services,.about,.contact{padding:84px 0}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+  .steps::before{left:12.5%;right:12.5%;top:47px;bottom:auto;width:auto;height:4px;background:repeating-linear-gradient(to right,var(--red) 0 12px,transparent 12px 22px)}
+  .steps li{flex-direction:column;text-align:center;gap:16px;padding:0 10px}
+  .node{width:96px;height:96px}
+  .node svg{width:52px;height:52px}
+  .steps .t{font-size:1.45rem}
+  .grid{grid-template-columns:repeat(3,1fr);gap:14px}
+  .grid li{min-height:76px;padding:18px 20px}
+  .grid li.wide{grid-column:span 2}
+  .about .wrap{grid-template-columns:1.25fr 1fr;align-items:center;gap:56px}
+  .facts{grid-template-columns:1fr}
+  .hiring .wrap{flex-direction:row;align-items:center;justify-content:space-between}
+  .hiring a{align-self:center}
+  .cgrid{grid-template-columns:1.1fr 1fr 1fr}
+  .callbar{display:none}
+  footer{padding-bottom:30px}
+  footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="AQ Electric, Affordable Quality Electric">
+      <span class="brand-mark" aria-hidden="true"><span>AQ</span></span>
+      <span class="brand-name slant">AQ Electric<span class="brand-sub">Affordable Quality Electric</span></span>
+    </a>
+    <a class="top-call" href="tel:+17136955992" aria-label="Call AQ Electric on (713) 695-5992">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+      <span class="word">Call</span><span class="num">(713) 695-5992</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <p class="round kicker" style="margin:0"><span class="dot" aria-hidden="true"></span><span>24-hour service &middot; 365 days a year</span></p>
+    <h1 class="slant">Houston's <em>multifamily</em> electrician</h1>
+    <p class="lead">Acuity Electric, Inc. dba AQ Electric is an electrical contractor with a concentration and specialty in the multifamily industry, serving the Greater Houston area.</p>
+    <div class="cta">
+      <a class="btn btn-call" href="tel:+17136955992">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+        <span class="stack"><small>Tap to call</small>(713) 695-5992</span>
+      </a>
+      <a class="btn btn-ghost" href="mailto:aqe@acuityelectric.com">Email the office</a>
+    </div>
+    <ul class="plate">
+      <li>Licence <b>TECL #19133</b></li>
+      <li>Greater Houston area</li>
+      <li>Multifamily specialists</li>
+    </ul>
+  </div>
+</section>
+
+<section class="chain light" aria-labelledby="chain-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker" style="margin:0">One contractor for the whole property</p>
+      <h2 id="chain-h" class="slant">From the top of the pole to the individual outlets</h2>
+    </div>
+    <ol class="steps">
+      <li>
+        <span class="node" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" stroke="#ffcf3a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6v38M12 12h24M15 19h18M12 12v4M36 12v4M4 16c6 4 8 4 8 0M36 16c0 4 2 4 8 0"/></svg>
+        </span>
+        <span><span class="n">Step 1</span><span class="t slant">The pole</span></span>
+      </li>
+      <li>
+        <span class="node" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" stroke="#ffcf3a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="14" width="30" height="26" rx="2"/><path d="M15 14V8M24 14V8M33 14V8M6 40h36M26 20l-6 8h8l-6 8"/></svg>
+        </span>
+        <span><span class="n">Step 2</span><span class="t slant">The transformers</span></span>
+      </li>
+      <li>
+        <span class="node" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" stroke="#ffcf3a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="5" width="28" height="38" rx="2"/><path d="M17 13h6M17 20h6M17 27h6M17 34h6M29 13h3M29 20h3M29 27h3M29 34h3"/></svg>
+        </span>
+        <span><span class="n">Step 3</span><span class="t slant">The panels</span></span>
+      </li>
+      <li>
+        <span class="node" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" stroke="#ffcf3a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="11" y="5" width="26" height="38" rx="4"/><path d="M20 14v6M28 14v6M20 28v6M28 28v6"/></svg>
+        </span>
+        <span><span class="n">Step 4</span><span class="t slant">The outlets</span></span>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="services light" aria-labelledby="svc-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker" style="margin:0">What we fix</p>
+      <h2 id="svc-h" class="slant">We service all multifamily electrical needs</h2>
+    </div>
+    <ul class="grid">
+      <li><span class="no" aria-hidden="true">01</span>Unit switch or plug repairs</li>
+      <li><span class="no" aria-hidden="true">02</span>C.O. repairs &amp; estimates</li>
+      <li><span class="no" aria-hidden="true">03</span>Sub-meter repairs</li>
+      <li><span class="no" aria-hidden="true">04</span>B.S. meter consolidation</li>
+      <li><span class="no" aria-hidden="true">05</span>Aluminum wiring</li>
+      <li><span class="no" aria-hidden="true">06</span>Transformers</li>
+      <li><span class="no" aria-hidden="true">07</span>Electrical pole replacement</li>
+      <li><span class="no" aria-hidden="true">08</span>Panel replacement</li>
+      <li><span class="no" aria-hidden="true">09</span>Fire response / repair</li>
+      <li><span class="no" aria-hidden="true">10</span>Tap box cable limiters</li>
+      <li class="wide"><span class="no" aria-hidden="true">11</span>Swimming pool electrical service &amp; repairs</li>
+    </ul>
+  </div>
+</section>
+
+<section class="about" aria-labelledby="about-h">
+  <div class="wrap">
+    <div>
+      <h2 id="about-h" class="slant">Quality services at an affordable price</h2>
+      <p>Acuity Electric, Inc. dba AQ Electric and Affordable Quality Electric has served the Greater Houston area for more than 24 years as an electrical contractor with a concentration and specialty in the multifamily industry.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Texas licence</dt><dd>TECL #19133</dd></div>
+      <div><dt>Service area</dt><dd>Greater Houston</dd></div>
+      <div><dt>Specialty</dt><dd>Multifamily properties</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="hiring light" aria-labelledby="hire-h">
+  <div class="wrap">
+    <div>
+      <h2 id="hire-h" class="slant">We are hiring</h2>
+      <p>Licensed journeymen and apprentices. Please call for more info.</p>
+    </div>
+    <a href="tel:+17136955992">Call (713) 695-5992</a>
+  </div>
+</section>
+
+<section class="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker" style="margin:0">Contact</p>
+      <h2 id="contact-h" class="slant">Call us today to solve your electrical emergencies</h2>
+    </div>
+    <div class="cgrid">
+      <div class="card">
+        <h3>By telephone</h3>
+        <p><a class="big" href="tel:+17136955992">(713) 695-5992</a></p>
+        <p class="note">Office line. Fax: (713) 695-5994</p>
+      </div>
+      <div class="card">
+        <h3>By email</h3>
+        <p>
+          <span class="lab">General questions</span>
+          <a class="link" href="mailto:aqe@acuityelectric.com">aqe@acuityelectric.com</a>
+          <span class="lab">Service dispatcher</span>
+          <a class="link" href="mailto:dispatcher@acuityelectric.com">dispatcher@acuityelectric.com</a>
+        </p>
+      </div>
+      <div class="card">
+        <h3>By mail &amp; visit</h3>
+        <address>Acuity Electric, Inc. dba AQ Electric<br>7814 Fulton St.<br>Houston, TX 77022</address>
+        <p class="note">Near the Heights area, around the corner of Crosstimbers and I-45.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p>Acuity Electric, Inc. dba AQ Electric &middot; TECL #19133</p>
+      <p>7814 Fulton St., Houston, TX 77022</p>
+    </div>
+    <p class="demo">Demo concept. Not the live website of AQ Electric (Acuity Electric, Inc.).</p>
+  </div>
+</footer>
+
+<a class="callbar" href="tel:+17136955992">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+  Call (713) 695-5992
+</a>
+
+</body>
+</html>

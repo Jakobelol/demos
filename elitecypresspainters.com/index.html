@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elite Cypress Painters | House painters in Cypress, TX</title>
+<meta name="description" content="Family-owned interior, exterior and commercial painting in Cypress, TX. Call (832) 402-6414 for a free estimate.">
+<style>
+:root{
+  --navy:#12284f; --navy-deep:#0b1b38; --red:#b8202a; --red-dark:#96161f;
+  --cream:#f7f2e8; --paper:#fffdf8; --ink:#1a2236; --muted:#4d5670; --line:#e2d9c6;
+  --sky:#dfe8f5;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--cream);font-size:17px;line-height:1.6;overflow-x:hidden}
+img,svg{max-width:100%;display:block}
+h1,h2,h3{font-family:Georgia,"Palatino Linotype","Times New Roman",serif;line-height:1.12;margin:0;letter-spacing:-.01em}
+p{margin:0 0 1em}
+a{color:var(--navy)}
+a:focus-visible,summary:focus-visible{outline:3px solid #f2b705;outline-offset:3px;border-radius:4px}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:var(--navy);padding:12px 16px;z-index:50}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.top{background:#fff;border-bottom:4px solid var(--red);position:sticky;top:0;z-index:20}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:66px}
+.top img{width:136px;height:48px;object-fit:contain}
+.top nav{display:none}
+.top nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:12px 10px}
+.top nav a:hover{color:var(--red)}
+.call-sm{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:999px;background:var(--navy);color:#fff;font-weight:700;text-decoration:none;white-space:nowrap;font-size:16px}
+.call-sm svg{width:18px;height:18px;flex:none}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;position:relative;padding:34px 0 0}
+.hero .wrap{display:grid;gap:26px}
+.kicker{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#ffd9a0;margin-bottom:14px}
+.hero h1 .name{display:block;font-family:"Segoe UI",system-ui,sans-serif;font-size:18px;font-weight:700;letter-spacing:.02em;color:#fff;margin-bottom:10px}
+.hero h1 .big{display:block;font-size:40px;font-weight:700}
+.hero h1 em{font-style:italic;color:#ffd9a0}
+.hero .lead{font-size:18px;color:#e4eaf6;margin:16px 0 22px;max-width:34em}
+.btns{display:flex;flex-direction:column;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:12px 24px;border-radius:10px;font-weight:800;font-size:19px;text-decoration:none;text-align:center}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-call{background:var(--red);color:#fff;box-shadow:0 6px 0 var(--navy-deep)}
+.btn-call:hover{background:var(--red-dark)}
+.btn-ghost{background:transparent;color:#fff;border:2px solid #8ea3cc;font-size:17px;font-weight:700}
+.btn-ghost:hover{background:#1c3a6e}
+.wall{border-radius:14px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.35);border:6px solid #fff}
+.wall svg{width:100%;height:auto}
+.drip{display:block;width:100%;height:38px;margin-top:30px}
+
+/* trust strip */
+.trust{background:var(--paper);border-bottom:1px solid var(--line)}
+.trust ul{list-style:none;margin:0;padding:18px 0;display:grid;grid-template-columns:1fr 1fr;gap:14px 16px}
+.trust li{display:flex;gap:10px;align-items:flex-start;font-weight:700;font-size:15px;line-height:1.3}
+.trust svg{width:22px;height:22px;flex:none;color:var(--red)}
+
+section{padding:56px 0}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:8px}
+h2{font-size:31px;color:var(--navy)}
+.intro{color:var(--muted);max-width:40em;margin-top:12px}
+
+/* swatch cards */
+.swatches{display:grid;gap:16px;margin-top:28px}
+.sw{background:#fff;border-radius:6px;box-shadow:0 2px 0 var(--line),0 10px 24px rgba(18,40,79,.08);overflow:hidden;display:flex;flex-direction:column}
+.sw .chip{height:74px;position:relative}
+.sw .chip span{position:absolute;right:12px;bottom:8px;font-size:12px;font-weight:700;letter-spacing:.12em;color:#fff}
+.sw .body{padding:16px 18px 20px}
+.sw h3{font-size:21px;color:var(--navy);margin-bottom:6px}
+.sw p{margin:0;color:var(--muted);font-size:16px}
+.c1{background:#12284f}.c2{background:#b8202a}.c3{background:#2f6f6a}.c4{background:#5b6b8c}.c5{background:#8a4b2a}.c6{background:#3b3f4a}
+
+/* process */
+.process{background:var(--navy);color:#fff}
+.process h2{color:#fff}
+.process .eyebrow{color:#ffd9a0}
+.process .intro{color:#d6deee}
+.steps{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:14px;counter-reset:s}
+.steps li{counter-increment:s;background:#1b376a;border-left:6px solid var(--red);border-radius:0 10px 10px 0;padding:18px 18px 18px 20px}
+.steps li::before{content:"0" counter(s);font-family:Georgia,serif;font-size:30px;font-weight:700;color:#ffd9a0;display:block;line-height:1;margin-bottom:8px}
+.steps h3{font-size:20px;color:#fff;margin-bottom:6px}
+.steps p{margin:0;color:#dbe3f2;font-size:16px}
+.brands{margin-top:24px;font-size:16px;color:#d6deee}
+.brands strong{color:#fff}
+
+/* family */
+.family .wrap{display:grid;gap:28px}
+.portrait{position:relative;max-width:440px}
+.portrait img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 30%;border-radius:10px;border:8px solid #fff;box-shadow:0 14px 30px rgba(18,40,79,.18)}
+.portrait::before{content:"";position:absolute;left:-12px;bottom:-12px;width:55%;height:55%;background:var(--red);border-radius:10px;z-index:-1}
+.portrait figcaption{font-size:14px;color:var(--muted);margin-top:18px}
+figure{margin:0}
+.team{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}
+.team li{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.team strong{display:block;color:var(--navy);font-family:Georgia,serif;font-size:19px}
+.team span{color:var(--muted);font-size:16px}
+
+/* areas */
+.areas{background:var(--sky)}
+.hoods{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:10px}
+.hoods li{background:#fff;border-radius:10px;padding:14px 16px;display:flex;gap:12px;align-items:flex-start}
+.hoods svg{width:22px;height:22px;flex:none;color:var(--red);margin-top:3px}
+.hoods strong{display:block;color:var(--navy)}
+.hoods span{color:var(--muted);font-size:15px;line-height:1.4;display:block}
+
+/* quotes */
+.quotes{display:grid;gap:18px;margin-top:26px}
+blockquote{margin:0;background:#fff;border-radius:10px;padding:22px 20px 20px;border-top:6px solid var(--navy);position:relative}
+blockquote p{font-family:Georgia,serif;font-size:18px;line-height:1.5;margin:0 0 10px;color:var(--ink)}
+blockquote footer{font-size:14px;color:var(--muted)}
+
+/* faq */
+.faq{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{margin-top:22px;border-top:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:16px 36px 16px 0;font-weight:700;font-size:18px;color:var(--navy);position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:10px;font-size:28px;font-weight:400;color:var(--red)}
+details[open] summary::after{content:"\2212"}
+details p{color:var(--muted);max-width:44em}
+
+/* contact */
+.contact{background:var(--red);color:#fff}
+.contact h2{color:#fff;font-size:34px}
+.contact .wrap{display:grid;gap:26px}
+.contact p{color:#fff}
+.contact .btn-call{background:#fff;color:var(--navy);box-shadow:0 6px 0 var(--red-dark)}
+.contact .btn-call:hover{background:#f1ebdc}
+.card{background:#fff;color:var(--ink);border-radius:12px;padding:8px 20px}
+.card dl{margin:0}
+.card div{padding:14px 0;border-bottom:1px solid var(--line)}
+.card div:last-child{border-bottom:0}
+.card dt{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.card dd{margin:2px 0 0;font-size:18px;font-weight:600;overflow-wrap:anywhere}
+.card dd a{display:inline-block;padding:9px 0;color:var(--navy)}
+.ph{background:#fff3cd;border:1px dashed #9a6b00;color:#5c4000;padding:2px 8px;border-radius:4px;font-weight:600}
+.deal{background:var(--red-dark);border-radius:10px;padding:14px 16px;font-weight:600;margin:20px 0 0}
+
+footer.site{background:var(--navy-deep);color:#cfd8ea;padding:28px 0;font-size:15px;text-align:center}
+footer.site p{margin:0}
+
+@media (min-width:600px){
+  .btns{flex-direction:row;flex-wrap:wrap}
+  .swatches{grid-template-columns:1fr 1fr}
+  .hoods{grid-template-columns:1fr 1fr}
+  .trust ul{grid-template-columns:repeat(4,1fr)}
+}
+@media (min-width:900px){
+  body{font-size:18px}
+  .top img{width:170px;height:60px}
+  .top .wrap{min-height:80px}
+  .top nav{display:flex;gap:6px;margin-left:auto}
+  .hero{padding-top:64px}
+  .hero .wrap{grid-template-columns:1.1fr .9fr;align-items:center;gap:56px}
+  .hero h1 .big{font-size:62px}
+  .hero h1 .name{font-size:20px}
+  .hero .lead{font-size:20px}
+  .drip{height:56px;margin-top:56px}
+  section{padding:84px 0}
+  h2{font-size:42px}
+  .swatches{grid-template-columns:repeat(3,1fr);gap:22px}
+  .sw .chip{height:96px}
+  .steps{grid-template-columns:repeat(4,1fr);gap:18px}
+  .steps li{border-left:0;border-top:6px solid var(--red);border-radius:0 0 10px 10px}
+  .family .wrap{grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center}
+  .hoods{grid-template-columns:repeat(3,1fr)}
+  .quotes{grid-template-columns:1fr 1fr}
+  .faq .wrap{display:grid;grid-template-columns:.7fr 1.3fr;gap:56px}
+  details:first-of-type{margin-top:0}
+  .contact .wrap{grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
+  .contact h2{font-size:46px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a href="#top" aria-label="Elite Cypress Painters, top of page"><img src="img/logo.png" alt="Elite Cypress Painters logo: a Texas flag with a paintbrush" width="300" height="106"></a>
+    <nav aria-label="Sections">
+      <a href="#services">Services</a>
+      <a href="#process">Our process</a>
+      <a href="#about">About us</a>
+      <a href="#areas">Neighborhoods</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="call-sm" href="tel:+18324026414" aria-label="Call Elite Cypress Painters at (832) 402-6414">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+      (832) 402-6414
+    </a>
+  </div>
+</header>
+
+<main id="main">
+<div class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="kicker">Family owned &middot; Cypress, TX</span>
+      <h1><span class="name">Elite Cypress Painters</span><span class="big">Paint jobs that make your neighbors <em>jealous.</em></span></h1>
+      <p class="lead">Interior, exterior and commercial painting in Cypress, Texas. Locally owned, licensed and insured.</p>
+      <div class="btns">
+        <a class="btn btn-call" href="tel:+18324026414">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          Call (832) 402-6414
+        </a>
+        <a class="btn btn-ghost" href="mailto:jonathancypresspainter@gmail.com?subject=Free%20painting%20estimate">Email for a free estimate</a>
+      </div>
+    </div>
+    <div class="wall" aria-hidden="true">
+      <svg viewBox="0 0 400 270" xmlns="http://www.w3.org/2000/svg" role="presentation">
+        <rect width="400" height="270" fill="#fffdf8"/>
+        <rect width="130" height="270" fill="#12284f"/>
+        <polygon fill="#fff" points="65,101 73,124 97.3,124.5 77.9,139.2 85,162.5 65,148.6 45,162.5 52.1,139.2 32.7,124.5 57,124"/>
+        <path fill="#b8202a" d="M130 135H292l-5 22 7 24-6 22 6 24-5 22 4 21H130z"/>
+        <path fill="none" stroke="#d9cfba" stroke-width="2" stroke-dasharray="6 7" d="M300 136h100"/>
+        <rect x="288" y="150" width="30" height="104" rx="9" fill="#f1ebdc" stroke="#12284f" stroke-width="4"/>
+        <path d="M296 150v104M303 150v104M310 150v104" stroke="#d9cfba" stroke-width="2"/>
+        <path fill="none" stroke="#12284f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M318 202h26v-90h-18"/>
+        <rect x="318" y="60" width="16" height="58" rx="7" fill="#b8202a" stroke="#12284f" stroke-width="4" transform="rotate(0 326 89)"/>
+        <circle cx="360" cy="40" r="5" fill="#b8202a"/><circle cx="374" cy="58" r="3" fill="#b8202a"/><circle cx="348" cy="26" r="2.5" fill="#12284f"/>
+      </svg>
+    </div>
+  </div>
+  <svg class="drip" viewBox="0 0 1200 56" preserveAspectRatio="none" aria-hidden="true"><path fill="#fffdf8" d="M0 56V30c40 0 50-22 90-22s50 30 100 30 60-34 110-34 50 26 100 26 60-18 110-18 50 28 100 28 60-36 110-36 50 22 100 22 60-14 110-14 50 30 100 30 60-26 110-26 40 14 60 14v26z"/></svg>
+</div>
+
+<div class="trust">
+  <div class="wrap">
+    <ul>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Free estimates</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>100% satisfaction guarantee</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Licensed &amp; insured</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Locally owned &amp; operated</li>
+    </ul>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <p class="eyebrow">What we paint</p>
+    <h2>Pick a project. We bring the color.</h2>
+    <p class="intro">Homes and businesses across Cypress, any size project, big or small. We use only the highest quality paints and materials, and we always clean up after ourselves.</p>
+    <div class="swatches">
+      <article class="sw"><div class="chip c1"><span>01</span></div><div class="body"><h3>Interior painting</h3><p>Low-VOC paints with excellent washability and fade resistance. Can be done year-round.</p></div></article>
+      <article class="sw"><div class="chip c2"><span>02</span></div><div class="body"><h3>Exterior painting</h3><p>Coatings chosen for UV resistance and weather protection in Texas heat and humidity. Best scheduled in spring or fall.</p></div></article>
+      <article class="sw"><div class="chip c3"><span>03</span></div><div class="body"><h3>Kitchen cabinet painting</h3><p>A new color for the cabinets you already have.</p></div></article>
+      <article class="sw"><div class="chip c4"><span>04</span></div><div class="body"><h3>Ceiling painting</h3><p>Including ceilings discolored by storm damage and leaks, which are very common in Cypress.</p></div></article>
+      <article class="sw"><div class="chip c5"><span>05</span></div><div class="body"><h3>Door painting</h3><p>Front doors, external doors and frames.</p></div></article>
+      <article class="sw"><div class="chip c6"><span>06</span></div><div class="body"><h3>Commercial painting</h3><p>For businesses in the Cypress area. First impressions are important, and we work hard to make sure yours is a good one.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="process" id="process">
+  <div class="wrap">
+    <p class="eyebrow">Our painting process</p>
+    <h2>The secret is what happens before we open a paint can.</h2>
+    <p class="intro">Four steps, refined over years of painting homes and businesses in Cypress.</p>
+    <ol class="steps">
+      <li><h3>Prep &amp; surface protection</h3><p>We clean, sand, and fill holes and cracks. Trim, windows and fixtures are taped off; floors and furniture are covered with drop cloths.</p></li>
+      <li><h3>Premium paint selection</h3><p>We recommend products for your surface and conditions, and guide you through color selection with professional color decks and digital visualization tools.</p></li>
+      <li><h3>Clean application</h3><p>Quality brushes and rollers, or our professional sprayer when the job calls for it. Every coat gets its proper drying time.</p></li>
+      <li><h3>Final walkthrough &amp; cleanup</h3><p>We inspect every surface, touch up anything we find, remove all coverings, then walk the space with you.</p></li>
+    </ol>
+    <p class="brands">We partner with leading manufacturers such as <strong>Sherwin-Williams</strong> and <strong>Benjamin Moore</strong>.</p>
+  </div>
+</section>
+
+<section class="family" id="about">
+  <div class="wrap">
+    <figure class="portrait">
+      <img src="img/01.jpg" alt="A man in a blue shirt and a woman with shoulder-length brown hair, smiling in front of blue-grey wood siding" width="964" height="934" loading="lazy">
+      <figcaption>The owners of Elite Cypress Painters.</figcaption>
+    </figure>
+    <div>
+      <p class="eyebrow">A family owned painting business</p>
+      <h2>Hi, we are the Chamberlins.</h2>
+      <p class="intro">We have been living in Cypress since 2019. When you hire Elite Cypress Painters you are working with a local family business that values accountability, clear communication and long-term relationships within the community.</p>
+      <ul class="team">
+        <li><strong>Jonathan</strong><span>Grew up painting, including historic buildings, local schools and churches in New Jersey with his uncle.</span></li>
+        <li><strong>Karen</strong><span>Half a decade as a project manager and coordinator for a painting contractor on the West Coast.</span></li>
+        <li><strong>Diego</strong><span>Our production manager, with 6 years working as a painter.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="areas" id="areas">
+  <div class="wrap">
+    <p class="eyebrow">Neighborhoods we serve</p>
+    <h2>All over Cypress, TX.</h2>
+    <p class="intro">We regularly work in some of the area's most well-known neighborhoods and master-planned communities, and the surrounding areas.</p>
+    <ul class="hoods">
+      <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><div><strong>Towne Lake</strong><span>The heart of Cypress, with its boardwalk and lake.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><div><strong>Bridgeland</strong><span>One of the largest master-planned communities in Cypress.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><div><strong>Fairfield Village</strong><span>The original master-planned community in Cypress.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><div><strong>Coles Crossing</strong><span>An established neighborhood with mature trees.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><div><strong>Blackhorse Ranch</strong><span>A golf-course community with custom-built homes.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><div><strong>Cypress Creek Lakes</strong><span>A lake-centered residential community.</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <p class="eyebrow">From Cypress homeowners</p>
+    <h2>What customers say.</h2>
+    <div class="quotes">
+      <blockquote><p>&ldquo;I was looking for a house painter in Coles Crossing and found Elite Cypress Painters. Jonathan came out, I showed him the house, and he made sure I would get the paint job I wanted.&rdquo;</p><footer>Customer review, Coles Crossing</footer></blockquote>
+      <blockquote><p>&ldquo;We hired them to paint our external doors and frames, and they did a wonderful job.&rdquo;</p><footer>Customer review, exterior doors</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Frequently asked</p>
+      <h2>Questions before you paint.</h2>
+    </div>
+    <div>
+      <details>
+        <summary>How much does it cost to paint a room?</summary>
+        <p>The cost of painting a room is a calculation of labor and material. That is determined by the size of the room, the type of paint you use, the number of coats you need and any prep work. Call us for a free estimate.</p>
+      </details>
+      <details>
+        <summary>How long does it take to paint a room?</summary>
+        <p>It depends on the size of the room, the number of coats, the amount of prep required and the painting method. Generally we calculate 100 sq ft per hour.</p>
+      </details>
+      <details>
+        <summary>How many coats of paint do I need?</summary>
+        <p>You'll need two top coats in many cases. The exact number depends on the surface you are painting, the type of paint you use and the desired finish.</p>
+      </details>
+      <details>
+        <summary>Do I need to sand or prime before I paint?</summary>
+        <p>Not always, but it helps in some situations: painting a light color over a dark one, changing sheen, or painting over drywall and new spackle.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Ready for a free estimate?</h2>
+      <p>If you are interested in our painting services, please contact us today. We would be happy to provide you with a free estimate.</p>
+      <div class="btns">
+        <a class="btn btn-call" href="tel:+18324026414">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          Call (832) 402-6414
+        </a>
+      </div>
+      <p class="deal">We offer discounts for seniors, military and first-time customers.</p>
+    </div>
+    <div class="card">
+      <dl>
+        <div><dt>Phone</dt><dd><a href="tel:+18324026414">(832) 402-6414</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:jonathancypresspainter@gmail.com">jonathancypresspainter@gmail.com</a></dd></div>
+        <div><dt>Location</dt><dd>10880 Barker Cypress Rd, Unit #8207b<br>Cypress, TX</dd></div>
+        <div><dt>Hours</dt><dd><span class="ph">[Your opening hours]</span></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap"><p>Demo concept. Not the live website of Elite Cypress Painters.</p></div>
+</footer>
+</body>
+</html>

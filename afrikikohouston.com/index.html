@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Afrikiko Restaurant | Ghanaian and West African cooking in Southwest Houston</title>
+<meta name="description" content="Afrikiko Restaurant serves Ghanaian and West African homestyle cooking at 9625 Bissonnet Road, Houston. Soups, fufu, jolof rice, waakye, banku and catering. Call (713) 773-1400.">
+<style>
+:root{
+  --red:#c1121f; --red-deep:#8f0d17; --gold:#f2b632; --green:#14532d; --green-deep:#0d3a1f;
+  --cream:#fff7e8; --sand:#f6e7c8; --ink:#231710; --soft:#5a4636; --line:#e4cfa5;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--ink);background:var(--cream);font-size:17px;line-height:1.6;-webkit-text-size-adjust:100%}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:Georgia,"Palatino Linotype","Book Antiqua",serif;line-height:1.12;margin:0}
+p{margin:0 0 1em}
+a{color:var(--red-deep)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px;box-shadow:0 0 0 6px var(--ink)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:12px 16px;z-index:10}
+.skip:focus{left:8px;top:8px}
+
+/* kente-inspired stripe */
+.kente{height:14px;background:
+  repeating-linear-gradient(90deg,var(--red) 0 28px,var(--gold) 28px 42px,var(--green) 42px 70px,var(--ink) 70px 78px,var(--gold) 78px 92px)}
+.kente.thin{height:8px}
+
+/* header */
+.top{background:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;text-decoration:none}
+.brand img{width:104px;height:auto}
+.nav{display:none;gap:26px}
+.nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem;letter-spacing:.04em;text-transform:uppercase;padding:12px 0;border-bottom:3px solid transparent}
+.nav a:hover{border-bottom-color:var(--red)}
+.callmini{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 16px;border-radius:999px;background:var(--green);color:#fff;font-weight:700;text-decoration:none;white-space:nowrap;font-size:.98rem}
+.callmini svg{width:18px;height:18px;flex:none}
+
+/* hero */
+.hero{position:relative;background:var(--ink);color:#fff;overflow:hidden}
+.hero > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,10,5,.35),rgba(20,10,5,.5))}
+.hero .wrap{position:relative;z-index:1;padding-top:44px;padding-bottom:48px}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.hero h1{font-size:2.5rem;letter-spacing:-.01em;max-width:13ch}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.lede{font-size:1.1rem;max-width:34ch;margin:16px 0 24px;color:#fff}
+.btns{display:flex;flex-direction:column;gap:12px;max-width:340px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 24px;border-radius:10px;font-weight:800;font-size:1.08rem;text-decoration:none;text-align:center}
+.btn svg{width:22px;height:22px;flex:none}
+.btn.primary{background:var(--gold);color:var(--ink)}
+.btn.ghost{border:2px solid #fff;color:#fff}
+.hero .hrs{margin:22px 0 0;font-size:.98rem;color:#fff}
+.hero .hrs strong{color:var(--gold)}
+
+/* info strip */
+.strip{background:var(--green);color:#fff}
+.strip .wrap{display:grid;gap:0;padding-top:6px;padding-bottom:6px}
+.strip div{display:flex;gap:12px;align-items:flex-start;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.22)}
+.strip div:last-child{border-bottom:0}
+.strip svg{width:24px;height:24px;flex:none;margin-top:2px;color:var(--gold)}
+.strip b{display:block;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.strip a{color:#fff}
+
+section{padding:56px 0}
+.kicker{font-size:.8rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--red-deep);margin-bottom:8px;display:block}
+h2{font-size:2rem;margin-bottom:14px}
+
+/* about */
+.about .cols{display:grid;gap:28px}
+.about p{color:var(--soft)}
+.about p.big{font-family:Georgia,serif;font-size:1.3rem;line-height:1.4;color:var(--ink)}
+.points{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.points li{background:#fff;border:1px solid var(--line);border-left:6px solid var(--red);border-radius:10px;padding:16px 18px}
+.points li:nth-child(2){border-left-color:var(--gold)}
+.points li:nth-child(3){border-left-color:var(--green)}
+.points h3{font-size:1.12rem;margin-bottom:4px}
+.points p{margin:0;font-size:.98rem}
+
+/* menu */
+.menu{background:var(--sand)}
+.menu .intro{max-width:60ch;color:var(--soft)}
+.goat{display:inline-block;background:var(--ink);color:#fff;border-radius:999px;padding:8px 16px;font-size:.92rem;font-weight:600;margin:4px 0 26px}
+.goat b{color:var(--gold)}
+.cats{display:grid;gap:22px}
+.cat{background:#fffdf7;border-radius:14px;border:1px solid var(--line);overflow:hidden}
+.cat header{padding:20px 20px 16px;color:#fff;background:var(--red)}
+.cat.two header{background:var(--green)}
+.cat.three header{background:var(--ink)}
+.cat header h3{font-size:1.5rem}
+.cat header p{margin:6px 0 0;font-size:.93rem;color:#fff}
+.price{display:inline-block;margin-top:10px;background:var(--gold);color:var(--ink);font-weight:800;border-radius:6px;padding:3px 10px;font-size:.98rem}
+.cat ul{list-style:none;margin:0;padding:6px 20px 14px}
+.cat li{padding:13px 0;border-bottom:1px dashed var(--line);display:grid;grid-template-columns:auto 1fr;column-gap:12px}
+.cat li:last-child{border-bottom:0}
+.num{font-family:Georgia,serif;font-weight:700;color:var(--red-deep);font-size:.9rem;padding-top:3px;min-width:2.2em}
+.cat li strong{font-family:Georgia,serif;font-size:1.1rem;display:block;line-height:1.25}
+.cat li span.d{grid-column:2;font-size:.93rem;color:var(--soft);line-height:1.45;margin-top:2px}
+.menunote{margin:24px 0 0;font-size:.98rem;color:var(--soft)}
+.fufu{margin-top:26px;background:var(--green-deep);color:#fff;border-radius:14px;padding:22px 20px}
+.fufu h3{font-size:1.3rem;color:var(--gold);margin-bottom:6px}
+.fufu p{margin:0 0 12px;color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.chips li{border:1.5px solid var(--gold);border-radius:999px;padding:5px 14px;font-weight:600;font-size:.95rem}
+
+/* catering */
+.cater{padding:0;background:var(--ink);color:#fff}
+.cater .grid{display:grid}
+.cater .pic{position:relative;min-height:230px}
+.cater .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cater .txt{padding:44px 20px 48px}
+.cater .kicker{color:var(--gold)}
+.cater p{color:#fff;max-width:52ch}
+.sizes{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0 26px;padding:0;list-style:none}
+.sizes li{border-top:4px solid var(--gold);padding-top:10px;font-size:.9rem;line-height:1.35}
+.sizes li:nth-child(2){border-top-color:var(--red)}
+.sizes li:nth-child(3){border-top-color:#3fa364}
+.sizes b{display:block;font-family:Georgia,serif;font-size:1.25rem}
+.cater .btn{max-width:340px}
+
+/* visit */
+.visit .cards{display:grid;gap:14px;margin-top:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 20px}
+.card svg{width:30px;height:30px;color:var(--red);margin-bottom:8px}
+.card h3{font-size:1.2rem;margin-bottom:6px}
+.card p{margin:0;color:var(--soft)}
+.card a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:1.08rem;overflow-wrap:anywhere}
+table.hours{width:100%;border-collapse:collapse;margin-top:4px}
+table.hours th,table.hours td{text-align:left;padding:8px 0;border-bottom:1px dashed var(--line);font-weight:400;color:var(--soft)}
+table.hours td{text-align:right;font-weight:700;color:var(--ink)}
+table.hours tr:last-child th,table.hours tr:last-child td{border-bottom:0}
+.closed{color:var(--red-deep)!important}
+
+footer{background:var(--green-deep);color:#fff;padding:30px 0 96px;font-size:.95rem}
+footer .name{font-family:Georgia,serif;font-size:1.3rem;margin-bottom:4px}
+footer p{margin:0 0 6px;color:#fff}
+footer a{color:#fff}
+footer .demo{margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,255,255,.3);color:#fff}
+
+/* sticky call bar, phone only */
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--red);padding:8px 12px}
+.callbar a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:50px;color:#fff;font-weight:800;font-size:1.08rem;text-decoration:none}
+.callbar svg{width:20px;height:20px}
+
+@media (min-width:600px){
+  .btns{flex-direction:row;max-width:none}
+  .strip .wrap{grid-template-columns:repeat(3,1fr);gap:28px}
+  .strip div{border-bottom:0}
+  .points{grid-template-columns:repeat(3,1fr)}
+  .visit .cards{grid-template-columns:repeat(3,1fr)}
+}
+@media (min-width:900px){
+  body{font-size:18px}
+  .brand img{width:136px}
+  .nav{display:flex}
+  .hero::after{background:linear-gradient(90deg,rgba(20,10,5,.6) 0%,rgba(20,10,5,.35) 50%,rgba(20,10,5,0) 85%)}
+  .hero .wrap{padding-top:96px;padding-bottom:104px}
+  .hero h1{font-size:4.4rem;max-width:12ch}
+  .lede{font-size:1.3rem;max-width:40ch}
+  section{padding:88px 0}
+  h2{font-size:2.7rem}
+  .about .cols{grid-template-columns:1.05fr 1fr;gap:56px;align-items:start}
+  .points{grid-template-columns:1fr}
+  .cats{grid-template-columns:repeat(3,1fr);align-items:start}
+  .fufu{display:grid;grid-template-columns:1fr 1.2fr;gap:30px;align-items:center;padding:28px 32px}
+  .fufu p{margin:0}
+  .cater .grid{grid-template-columns:1fr 1fr}
+  .cater .pic{min-height:480px}
+  .cater .txt{padding:80px 56px}
+  .callbar{display:none}
+  footer{padding-bottom:36px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#menu">Skip to the menu</a>
+
+<div class="kente thin" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Afrikiko Restaurant, top of page">
+      <img src="img/logo.png" alt="Afrikiko Restaurant logo: a red rooster" width="520" height="299">
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#menu">Menu</a>
+      <a href="#catering">Catering</a>
+      <a href="#about">About</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="callmini" href="tel:+17137731400">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+      (713) 773-1400
+    </a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <img src="img/02.jpg" alt="A white bowl of meat stew in a rich red-brown sauce, with a plate of salad behind it" width="1400" height="600">
+    <div class="wrap">
+      <span class="eyebrow">Southwest Houston &middot; Bissonnet @ 59</span>
+      <h1>Ghanaian homestyle cooking, <em>and tasty too.</em></h1>
+      <p class="lede">Afrikiko Restaurant serves authentic West African soups, fufu, jolof rice, waakye and banku at 9625 Bissonnet Road, Houston.</p>
+      <div class="btns">
+        <a class="btn primary" href="tel:+17137731400">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          Call to order: (713) 773-1400
+        </a>
+        <a class="btn ghost" href="#menu">See the menu</a>
+      </div>
+      <p class="hrs"><strong>Open Tuesday to Sunday</strong>, 12:30 PM to 10:00 PM. Closed Monday.</p>
+    </div>
+  </div>
+  <div class="kente" aria-hidden="true"></div>
+
+  <div class="strip">
+    <div class="wrap">
+      <div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg>
+        <p style="margin:0"><b>Find us</b>9625 Bissonnet Road, Houston, TX 77036</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.500 2"/></svg>
+        <p style="margin:0"><b>Hours</b>Tue to Sun 12:30 PM to 10:00 PM</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 11h16a8 8 0 0 1-16 0z"/><path d="M9 7c0-1.500 1-1.500 1-3M14 7c0-1.500 1-1.500 1-3"/></svg>
+        <p style="margin:0"><b>Lunch and dinner</b>Dine in, order for pick-up, or let us cater</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="about" id="about">
+    <div class="wrap cols">
+      <div>
+        <span class="kicker">About Afrikiko</span>
+        <h2>From the spicy and tasty to the downright mind-blowing.</h2>
+        <p class="big">A full-service restaurant specializing in authentic West African cuisine, serving lunches and dinners in Houston for over 15 years.</p>
+        <p>You will find us on Houston's Southwest side, just minutes from the 59 Freeway, between Beechnut and Beltway 8. Our friendly staff are ready to answer your questions, whether you grew up on fufu or this is your very first bowl.</p>
+      </div>
+      <ul class="points">
+        <li><h3>Homestyle Ghanaian and African cooking</h3><p>The bold, rich flavors of West Africa's most beloved recipes.</p></li>
+        <li><h3>Fresh, combination-style dishes</h3><p>Pair your soup with fufu, rice or another dish, with your choice of meat or fish.</p></li>
+        <li><h3>Warm hospitality</h3><p>A table with laughter, community and unforgettable food.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="wrap">
+      <span class="kicker">The menu</span>
+      <h2>Soups, combination meals and Ghanaian favorites</h2>
+      <p class="intro">Every dish is served with your choice of meat or fish: beef, cowleg, chicken, stockfish or tilapia.</p>
+      <p class="goat">Add <b>$10</b> to substitute any meat with goat meat</p>
+
+      <div class="cats">
+        <article class="cat">
+          <header>
+            <h3>Soups Only</h3>
+            <p>Served with your choice of meat or fish.</p>
+            <span class="price">$25 each</span>
+          </header>
+          <ul>
+            <li><span class="num">A1</span><strong>Goat Pepper Soup</strong><span class="d">Or any soup with goat meat only. Onions, tomato sauce, tomato paste, goat meat, hot peppers or cayenne pepper.</span></li>
+            <li><span class="num">A2</span><strong>Dry Fish Soup</strong><span class="d">Onions, tomato sauce, tomato paste, dry fish, hot peppers or cayenne pepper.</span></li>
+            <li><span class="num">A3</span><strong>Egusi Soup</strong><span class="d">West African &ldquo;Akatewa&rdquo;.</span></li>
+            <li><span class="num">A4</span><strong>Ogbono Soup</strong><span class="d">Nigerian popular Ogbono.</span></li>
+            <li><span class="num">A5</span><strong>Okra Soup</strong><span class="d">Okra served with your choice of beef, goat, cowleg, chicken, stock fish or tilapia.</span></li>
+            <li><span class="num">A6</span><strong>Vegetable Soup</strong><span class="d">Collard greens served with your choice of meat or fish.</span></li>
+            <li><span class="num">A7</span><strong>Fish Pepper Soup</strong><span class="d">Onions, tomato sauce, tomato paste, stockfish, hot peppers or cayenne pepper. Add $5 for catfish.</span></li>
+            <li><span class="num">A8</span><strong>Light Soup</strong><span class="d">Onions, garden eggs, tomato sauce, tomato paste, hot peppers or cayenne pepper.</span></li>
+            <li><span class="num">A9</span><strong>Peanut Butter Soup</strong><span class="d">Finely diced onions, bell peppers, minced garlic, tomato sauce, pepper, peanut butter.</span></li>
+            <li><span class="num">A10</span><strong>Palmnut Soup</strong><span class="d">&ldquo;Abenkwan&rdquo; (Nigerian Banga) with palm oil, onions, hot chili pepper, tomato, eggplant or garden eggs.</span></li>
+          </ul>
+        </article>
+
+        <article class="cat two">
+          <header>
+            <h3>Soup and Meal</h3>
+            <p>Any soup as a combination meal with fufu, rice or another dish.</p>
+            <span class="price">$30 each</span>
+          </header>
+          <ul>
+            <li><span class="num">B1</span><strong>Goat Meat Soup Meal / Goat Pepper Soup Meal</strong></li>
+            <li><span class="num">B2</span><strong>Dry Fish Soup Meal</strong></li>
+            <li><span class="num">B3</span><strong>Egusi Soup Meal</strong></li>
+            <li><span class="num">B4</span><strong>Ogbono Soup Meal</strong></li>
+            <li><span class="num">B5</span><strong>Okra Soup Meal</strong></li>
+            <li><span class="num">B6</span><strong>Vegetable Soup Meal</strong></li>
+            <li><span class="num">B7</span><strong>Fish Pepper Soup Meal</strong></li>
+            <li><span class="num">B8</span><strong>Light Soup Meal</strong></li>
+            <li><span class="num">B9</span><strong>Peanut Butter (Groundnut) Soup Meal</strong></li>
+            <li><span class="num">B10</span><strong>Palmnut Soup Meal</strong></li>
+          </ul>
+        </article>
+
+        <article class="cat three">
+          <header>
+            <h3>Other Dishes</h3>
+            <p>Combination meals with your choice of meat or fish.</p>
+            <span class="price">$30 each</span>
+          </header>
+          <ul>
+            <li><span class="num">C1</span><strong>Stew with meat or fish only</strong><span class="d">Add extra meat or fish for $6 additional.</span></li>
+            <li><span class="num">C2</span><strong>Fried Fish only</strong></li>
+            <li><span class="num">C3</span><strong>Rice and Stew</strong><span class="d">Steamed white rice with tomato gravy sauce, with meat, fish or a combination.</span></li>
+            <li><span class="num">C4</span><strong>Jolof Rice</strong><span class="d">Jambalaya style fried rice served with your choice of fish or meat.</span></li>
+            <li><span class="num">C5</span><strong>Omo Tuo (Rice Balls)</strong><span class="d">Boiled white rice balls, typically served with Palmnut or Peanut Butter soup.</span></li>
+            <li><span class="num">C6</span><strong>Kenkey</strong><span class="d">Corn dough meal with fried fish or meat. Choose spicy hot pepper or tomato stew.</span></li>
+            <li><span class="num">C7</span><strong>Waakye</strong><span class="d">Rice, African black-eyed peas and beans, served with stew. Add a scoop of spicy hot pepper (shito) for no additional charge.</span></li>
+            <li><span class="num">C8</span><strong>Yam and Stew</strong><span class="d">Fried or boiled, served with your choice of fish or meat.</span></li>
+            <li><span class="num">C9</span><strong>Ampesie</strong><span class="d">Boiled plantain served with spinach stew and Ghana-style Palaver sauce.</span></li>
+            <li><span class="num">C10</span><strong>Banku</strong><span class="d">Corn dough meal, typically served with okra soup.</span></li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="fufu">
+        <div>
+          <h3>Choose your fufu</h3>
+          <p>West African style, with any Soup and Meal.</p>
+        </div>
+        <ul class="chips">
+          <li>Plantain</li><li>Cassava</li><li>Yam</li><li>Oatmeal</li><li>Wheat</li><li>Cocoyam</li>
+        </ul>
+      </div>
+      <p class="menunote">Ready to eat? <a href="tel:+17137731400">Call (713) 773-1400</a> to place an order for pick-up.</p>
+    </div>
+  </section>
+
+  <section class="cater" id="catering">
+    <div class="grid">
+      <div class="pic">
+        <img src="img/01.jpg" alt="Skewers of meat coated in a golden-brown spice rub, laid out on a white tray" width="1349" height="592" loading="lazy">
+      </div>
+      <div class="txt">
+        <span class="kicker">Catering</span>
+        <h2>African cuisine for your event, whatever its size.</h2>
+        <p>We craft custom menus tailored to your occasion, so you can relax, be present and enjoy every moment.</p>
+        <ul class="sizes">
+          <li><b>At home</b>An intimate dinner for family and friends</li>
+          <li><b>50</b>An office luncheon</li>
+          <li><b>500</b>A celebration for all your guests</li>
+        </ul>
+        <a class="btn primary" href="tel:+17137731400">Call to plan your event</a>
+      </div>
+    </div>
+  </section>
+  <div class="kente" aria-hidden="true"></div>
+
+  <section class="visit" id="visit">
+    <div class="wrap">
+      <span class="kicker">Visit us</span>
+      <h2>Come to our table.</h2>
+      <div class="cards">
+        <div class="card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg>
+          <h3>Address</h3>
+          <p>9625 Bissonnet Road<br>Houston, TX 77036<br>SW Houston, Bissonnet @ 59</p>
+        </div>
+        <div class="card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.500 2"/></svg>
+          <h3>Hours</h3>
+          <table class="hours">
+            <tr><th scope="row">Tuesday to Sunday</th><td>12:30 PM to 10:00 PM</td></tr>
+            <tr><th scope="row">Monday</th><td class="closed">Closed</td></tr>
+          </table>
+        </div>
+        <div class="card">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          <h3>Call or email</h3>
+          <p><a href="tel:+17137731400">(713) 773-1400</a><br><a href="mailto:info@afrikikohouston.com">info@afrikikohouston.com</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="name">Afrikiko Restaurant</p>
+    <p>9625 Bissonnet Road, Houston, TX 77036 &middot; <a href="tel:+17137731400">(713) 773-1400</a></p>
+    <p class="demo">Demo concept. Not the live website of Afrikiko Restaurant.</p>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a href="tel:+17137731400">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+    Call Afrikiko: (713) 773-1400
+  </a>
+</div>
+</body>
+</html>
