@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stinnett Chiropractic | Chiropractor in Humble, TX</title>
+<meta name="description" content="Stinnett Chiropractic, 224 Charles St, Humble, TX. Specific, scientific chiropractic adjustments with Dr. Steve Stinnett since 2003. Call 281-446-4045.">
+<style>
+:root{
+  --ink:#13293d; --ink-2:#2c4a63; --teal:#0f6e6a; --teal-d:#0a4f4c;
+  --sand:#f6f1e9; --sand-2:#ece3d4; --clay:#b4552d; --white:#fff; --muted:#4d5f6e;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--ink);background:var(--sand);line-height:1.6;font-size:1.0625rem}
+a{color:var(--teal-d)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--clay);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.25rem}
+.serif{font-family:Georgia,"Palatino Linotype",serif}
+
+/* header */
+header.top{background:var(--white);border-bottom:1px solid var(--sand-2)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
+.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;color:var(--ink);font-weight:700;letter-spacing:.01em}
+.brand svg{flex:none}
+.brand span{font-family:Georgia,serif;font-size:1.15rem;line-height:1.2}
+.top-call{display:inline-flex;align-items:center;min-height:44px;padding:0 .9rem;border-radius:999px;background:var(--sand);color:var(--ink);font-weight:600;text-decoration:none;white-space:nowrap}
+
+/* hero */
+.hero{position:relative;overflow:hidden;color:var(--white);
+  background:radial-gradient(120% 90% at 85% 10%,#16807b 0%,var(--teal-d) 45%,var(--ink) 100%)}
+.hero .wrap{position:relative;padding:3.25rem 1.25rem 3.5rem;display:grid;gap:2rem}
+.eyebrow{display:inline-block;font-size:.82rem;text-transform:uppercase;letter-spacing:.14em;font-weight:600;color:#cfeee9;margin:0 0 .75rem}
+.hero h1{font-family:Georgia,"Palatino Linotype",serif;font-weight:400;font-size:clamp(2.2rem,8vw,3.6rem);line-height:1.08;margin:0 0 1rem}
+.hero h1 em{font-style:italic;color:#f3d9c4}
+.hero p.lead{font-size:1.15rem;max-width:34ch;margin:0 0 1.75rem;color:#e7f3f1}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:52px;padding:.8rem 1.4rem;border-radius:999px;font-weight:700;text-decoration:none;font-size:1.05rem}
+.btn-main{background:var(--sand);color:var(--ink)}
+.btn-main:hover{background:var(--white)}
+.btn-ghost{border:2px solid rgba(255,255,255,.7);color:var(--white)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.spine-art{display:none}
+.hero-facts{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin:1.75rem 0 0;padding:0;list-style:none;font-size:.95rem;color:#d7ece9}
+.hero-facts li{display:flex;align-items:center;gap:.4rem}
+.hero-facts li::before{content:"";width:8px;height:8px;border-radius:50%;background:#f3d9c4}
+
+/* sections */
+section{padding:3.5rem 0}
+h2{font-family:Georgia,"Palatino Linotype",serif;font-weight:400;font-size:clamp(1.7rem,5vw,2.4rem);line-height:1.15;margin:0 0 1rem}
+.kicker{font-size:.8rem;text-transform:uppercase;letter-spacing:.14em;color:var(--clay);font-weight:700;margin:0 0 .5rem}
+.intro{max-width:60ch;color:var(--muted)}
+
+/* techniques */
+.cards{display:grid;gap:1rem;margin-top:2rem;grid-template-columns:1fr}
+.card{background:var(--white);border-radius:18px;padding:1.4rem 1.4rem 1.5rem;box-shadow:0 1px 0 var(--sand-2),0 10px 30px -18px rgba(19,41,61,.35);position:relative}
+.card .num{font-family:Georgia,serif;font-size:.95rem;color:var(--clay);font-weight:700}
+.card h3{margin:.35rem 0 .35rem;font-size:1.2rem}
+.card p{margin:0;color:var(--muted);font-size:.98rem}
+.card svg{position:absolute;top:1.2rem;right:1.2rem;opacity:.9}
+
+/* visit timeline */
+.band{background:var(--ink);color:#eef4f7}
+.band h2{color:var(--white)}
+.band .kicker{color:#f3b998}
+.steps{list-style:none;margin:2rem 0 0;padding:0;display:grid;gap:1.25rem}
+.steps li{display:grid;grid-template-columns:56px 1fr;gap:1rem;align-items:start}
+.steps .dot{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--teal);font-family:Georgia,serif;font-size:1.4rem;color:var(--white)}
+.steps h3{margin:.2rem 0 .3rem;font-size:1.15rem;color:var(--white)}
+.steps p{margin:0;color:#c9d6df}
+
+/* doctor */
+.doc{display:grid;gap:2rem;align-items:start}
+.quote{font-family:Georgia,serif;font-size:1.35rem;line-height:1.4;margin:0 0 1rem;color:var(--ink)}
+.creds{display:grid;gap:.75rem;margin:1.5rem 0 0;padding:0;list-style:none}
+.creds li{display:flex;gap:.75rem;align-items:flex-start;background:var(--white);border-radius:12px;padding:.85rem 1rem}
+.creds svg{flex:none;margin-top:.15rem}
+.creds strong{display:block}
+.creds span{color:var(--muted);font-size:.95rem}
+.staff{margin-top:1.25rem;color:var(--muted);font-size:.98rem}
+.since{background:linear-gradient(160deg,var(--teal) 0%,var(--teal-d) 100%);color:var(--white);border-radius:22px;padding:2rem 1.5rem;text-align:center}
+.since .big{font-family:Georgia,serif;font-size:4rem;line-height:1;display:block}
+.since p{margin:.5rem 0 0;color:#dff1ee}
+.since hr{border:0;border-top:1px solid rgba(255,255,255,.3);margin:1.5rem 0}
+
+/* hours + visit */
+.visit{background:var(--sand-2)}
+.visit-grid{display:grid;gap:1.25rem;margin-top:1.75rem}
+.panel{background:var(--white);border-radius:18px;padding:1.5rem}
+.panel h3{margin:0 0 1rem;font-size:1.2rem}
+table{width:100%;border-collapse:collapse;font-size:1rem}
+th,td{padding:.55rem 0;border-bottom:1px solid var(--sand-2);text-align:left;vertical-align:top}
+th{font-weight:600;width:7.5rem}
+td.closed{color:var(--clay);font-weight:600}
+tr:last-child th,tr:last-child td{border-bottom:0}
+.contact-list{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.contact-list a{display:flex;align-items:center;gap:.7rem;min-height:48px;text-decoration:none;color:var(--ink);font-weight:600;word-break:break-word}
+.contact-list a:hover{color:var(--teal)}
+.contact-list .ic{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--sand)}
+address{font-style:normal}
+
+/* cta */
+.cta{text-align:center;background:radial-gradient(90% 120% at 50% 0%,#16807b 0%,var(--teal-d) 60%,var(--ink) 100%);color:var(--white)}
+.cta h2{color:var(--white)}
+.cta p{color:#dcefec;max-width:46ch;margin:0 auto 1.75rem}
+.cta .actions{justify-content:center}
+
+footer{background:var(--ink);color:#c3d0da;padding:2rem 0;font-size:.92rem}
+footer .wrap{display:grid;gap:.5rem}
+footer a{color:#e6eef3}
+footer .demo{color:#f3d9c4;font-weight:600}
+
+@media (min-width:760px){
+  .hero .wrap{grid-template-columns:1.25fr .75fr;align-items:center;padding:5rem 1.25rem 5.5rem}
+  .spine-art{display:block;justify-self:center}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(3,1fr);gap:2rem}
+  .steps li{grid-template-columns:1fr}
+  .doc{grid-template-columns:1.4fr .8fr;gap:3rem}
+  .visit-grid{grid-template-columns:1fr 1fr}
+  section{padding:5rem 0}
+}
+@media (min-width:1000px){
+  .cards{grid-template-columns:repeat(4,1fr)}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Stinnett Chiropractic, back to top">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="15" fill="#0f6e6a"/><g fill="#f6f1e9"><rect x="11" y="5" width="8" height="3.4" rx="1.7"/><rect x="10.5" y="9.6" width="9" height="3.4" rx="1.7"/><rect x="10" y="14.2" width="10" height="3.4" rx="1.7"/><rect x="10.5" y="18.8" width="9" height="3.4" rx="1.7"/><rect x="11.5" y="23.2" width="7" height="2.6" rx="1.3"/></g></svg>
+      <span>Stinnett Chiropractic</span>
+    </a>
+    <a class="top-call" href="tel:+12814464045">281-446-4045</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Chiropractor in Humble, Texas</p>
+        <h1 id="hero-title">Specific, scientific <em>chiropractic care</em> on Charles Street</h1>
+        <p class="lead">Dr. Steve Stinnett has cared for Humble and the surrounding communities at this office since May 2003.</p>
+        <div class="actions">
+          <a class="btn btn-main" href="tel:+12814464045">
+            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
+            Call to book a visit
+          </a>
+          <a class="btn btn-ghost" href="#first-visit">Your first visit</a>
+        </div>
+        <ul class="hero-facts">
+          <li>Open Monday to Thursday</li>
+          <li>On-site X-ray</li>
+          <li>224 Charles St, Humble</li>
+        </ul>
+      </div>
+      <svg class="spine-art" width="220" height="340" viewBox="0 0 220 340" aria-hidden="true">
+        <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3d9c4"/><stop offset="1" stop-color="#cfeee9"/></linearGradient></defs>
+        <path d="M110 10 C 80 80, 140 150, 110 220 S 90 320, 110 330" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="44" stroke-linecap="round"/>
+        <g fill="url(#g)">
+          <rect x="88" y="14" width="44" height="18" rx="9"/>
+          <rect x="84" y="42" width="48" height="19" rx="9.5" transform="rotate(-4 108 51)"/>
+          <rect x="88" y="71" width="52" height="20" rx="10" transform="rotate(-8 114 81)"/>
+          <rect x="96" y="101" width="54" height="21" rx="10.5" transform="rotate(-6 123 111)"/>
+          <rect x="98" y="132" width="56" height="22" rx="11" transform="rotate(2 126 143)"/>
+          <rect x="92" y="164" width="58" height="23" rx="11.5" transform="rotate(8 121 175)"/>
+          <rect x="82" y="197" width="60" height="24" rx="12" transform="rotate(10 112 209)"/>
+          <rect x="76" y="231" width="62" height="25" rx="12.5" transform="rotate(6 107 243)"/>
+          <rect x="78" y="266" width="62" height="26" rx="13" transform="rotate(-2 109 279)"/>
+          <path d="M88 302 h44 l-10 30 h-24z"/>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <section aria-labelledby="care-title">
+    <div class="wrap">
+      <p class="kicker">How we adjust</p>
+      <h2 id="care-title">One goal: a nerve system free from interference</h2>
+      <p class="intro">Stinnett Chiropractic specializes in specific, scientific chiropractic adjustments. The aim is to reduce and remove interference to your nerve system, using the chiropractic adjustment, so your body can return to good health naturally.</p>
+      <div class="cards">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>Upper cervical</h3>
+          <p>Focused care for the top of the spine, where the neck meets the head.</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>Full spine Diversified</h3>
+          <p>Hands-on adjustments across the whole spine.</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>Toggle Recoil</h3>
+          <p>One of the specific adjusting techniques Dr. Stinnett uses.</p>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>Activator</h3>
+          <p>An instrument-assisted adjusting technique.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="first-visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <p class="kicker">New patients</p>
+      <h2 id="visit-title">What to expect when you come in</h2>
+      <ol class="steps">
+        <li>
+          <span class="dot">1</span>
+          <div>
+            <h3>First visit, about 30 minutes</h3>
+            <p>A consultation and examination with Dr. Stinnett, followed by X-rays when they suit your age and situation. X-rays are taken on site.</p>
+          </div>
+        </li>
+        <li>
+          <span class="dot">2</span>
+          <div>
+            <h3>Report of findings</h3>
+            <p>Dr. Stinnett goes over your X-rays and exam with you, gives his recommendations based on your goals and answers your questions.</p>
+          </div>
+        </li>
+        <li>
+          <span class="dot">3</span>
+          <div>
+            <h3>Your first adjustment</h3>
+            <p>You receive your first adjustment at that second visit, along with a care plan to follow.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section aria-labelledby="doc-title">
+    <div class="wrap doc">
+      <div>
+        <p class="kicker">Meet the doctor</p>
+        <h2 id="doc-title">Dr. Steve Stinnett</h2>
+        <p class="quote">Helping people live healthier lives since graduating from Texas Chiropractic College in 1995.</p>
+        <p class="intro">He is committed to promoting a healthy, drug-free life for the people of Humble and the surrounding communities.</p>
+        <ul class="creds">
+          <li>
+            <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="#0f6e6a" d="M12 3 1 9l11 6 9-4.9V17h2V9zM5 13.2v4L12 21l7-3.8v-4L12 17z"/></svg>
+            <div><strong>Texas Chiropractic College</strong><span>Undergraduate studies at Lamar University, Beaumont, TX</span></div>
+          </li>
+          <li>
+            <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="#0f6e6a" d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5z"/></svg>
+            <div><strong>Memberships</strong><span>Chiropractic Society of Texas · International Chiropractic Association · Regent, Sherman Chiropractic College</span></div>
+          </li>
+        </ul>
+        <p class="staff">Chiropractic Assistant: Catalina Schultz. The staff has been with the clinic since it opened in May 2003.</p>
+      </div>
+      <aside class="since" aria-label="Clinic history">
+        <span class="big">1995</span>
+        <p>Graduated, Texas Chiropractic College</p>
+        <hr>
+        <span class="big">2003</span>
+        <p>Opened at 224 Charles St, Humble</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="visit" id="visit" aria-labelledby="hours-title">
+    <div class="wrap">
+      <p class="kicker">Visit us</p>
+      <h2 id="hours-title">Hours and how to reach us</h2>
+      <div class="visit-grid">
+        <div class="panel">
+          <h3>Office hours</h3>
+          <table>
+            <tbody>
+              <tr><th scope="row">Monday</th><td>9:00 – 12:30, 2:30 – 6:00</td></tr>
+              <tr><th scope="row">Tuesday</th><td>9:00 – 12:30, 2:30 – 6:00</td></tr>
+              <tr><th scope="row">Wednesday</th><td>9:00 – 12:30, 2:30 – 6:00</td></tr>
+              <tr><th scope="row">Thursday</th><td>9:00 – 12:30, 2:30 – 6:00</td></tr>
+              <tr><th scope="row">Fri – Sun</th><td class="closed">Closed</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="panel">
+          <h3>Contact</h3>
+          <ul class="contact-list">
+            <li><a href="tel:+12814464045"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#0f6e6a" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></span>281-446-4045</a></li>
+            <li><a href="mailto:info@stinnettchiropractic.com"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#0f6e6a" d="M3 5h18v14H3zm2 2v.5l7 4.5 7-4.5V7zm14 2.8-7 4.5-7-4.5V17h14z"/></svg></span>info@stinnettchiropractic.com</a></li>
+            <li><address style="display:flex;align-items:center;gap:.7rem;min-height:48px;font-weight:600"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#0f6e6a" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></span>224 Charles St, Humble, TX 77338</address></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" aria-labelledby="cta-title">
+    <div class="wrap">
+      <h2 id="cta-title">Ready to start?</h2>
+      <p>Call the office and the staff will book your first visit with Dr. Stinnett.</p>
+      <div class="actions">
+        <a class="btn btn-main" href="tel:+12814464045">Call 281-446-4045</a>
+        <a class="btn btn-ghost" href="mailto:info@stinnettchiropractic.com">Email the office</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p style="margin:0">Stinnett Chiropractic · 224 Charles St, Humble, TX 77338 · <a href="tel:+12814464045">281-446-4045</a></p>
+    <p class="demo" style="margin:0">Demo concept. Not the live website of Stinnett Chiropractic.</p>
+  </div>
+</footer>
+</body>
+</html>
