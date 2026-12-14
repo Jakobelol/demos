@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blue Bubbles Spa | Dog grooming, daycare and boarding in Spring Branch, Houston</title>
+<meta name="description" content="Blue Bubbles Spa: dog grooming, daycare and boarding at 8705 Varner Rd, Houston. Call (713) 828-7889.">
+<style>
+:root{
+  --ink:#10324a; --deep:#0b4f7a; --blue:#0a6aa8; --sky:#dff1fb; --foam:#f4fafd;
+  --sand:#fff7ea; --line:#c9e2f1; --white:#fff; --text:#1d3443; --muted:#47606f;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:var(--text);background:var(--foam);line-height:1.6;font-size:17px}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:Georgia,"Palatino Linotype",Palatino,serif;color:var(--ink);line-height:1.15;margin:0 0 .5em;font-weight:700}
+h2{font-size:1.9rem}
+h3{font-size:1.25rem}
+p{margin:0 0 1em}
+a{color:var(--blue)}
+a:focus-visible,summary:focus-visible{outline:3px solid #ffb703;outline-offset:3px;border-radius:6px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.eyebrow{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--blue);margin:0 0 .6em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:52px;padding:.7em 1.5em;border-radius:999px;font-weight:700;text-decoration:none;font-size:1.05rem}
+.btn-main{background:var(--deep);color:#fff;box-shadow:0 8px 20px rgba(11,79,122,.28)}
+.btn-main:hover{background:var(--ink)}
+.btn-ghost{background:#fff;color:var(--deep);border:2px solid var(--deep)}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* header */
+header{background:#fff;border-bottom:1px solid var(--line)}
+.head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:8px;padding-bottom:8px}
+.head img{width:96px;height:64px;object-fit:contain}
+.head a.call{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:var(--sky);color:var(--ink);font-weight:700;text-decoration:none;white-space:nowrap}
+nav ul{display:none;list-style:none;margin:0;padding:0;gap:22px}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;display:inline-flex;align-items:center;min-height:44px}
+nav a:hover{color:var(--blue)}
+
+/* hero */
+.hero{background:linear-gradient(180deg,#fff 0%,var(--sky) 100%);position:relative;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;border:2px solid rgba(10,106,168,.22);background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.9),rgba(255,255,255,0) 60%)}
+.hero::before{width:140px;height:140px;right:-40px;top:20px}
+.hero::after{width:70px;height:70px;left:-20px;bottom:60px}
+.hero-grid{display:grid;gap:26px;padding-top:34px;padding-bottom:40px;position:relative;z-index:1}
+h1{font-size:2.35rem;letter-spacing:-.01em}
+h1 span{display:block;font-family:"Segoe UI",system-ui,sans-serif;font-size:1.05rem;font-weight:600;color:var(--muted);letter-spacing:0;margin-top:.6em;line-height:1.5}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin:1.3em 0 1em}
+.hero .actions .btn{flex:1 1 220px}
+.hero small{display:block;color:var(--muted);font-size:.95rem}
+.hero-pic{position:relative}
+.hero-pic img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:28px 28px 28px 90px;box-shadow:0 18px 40px rgba(16,50,74,.22)}
+.tag{position:absolute;left:14px;bottom:-14px;background:#fff;border-radius:16px;padding:10px 16px;box-shadow:0 8px 20px rgba(16,50,74,.18);font-weight:700;color:var(--ink);font-size:.95rem}
+
+/* promise band */
+.band{background:var(--deep);color:#fff;padding:34px 0}
+.band p{margin:0;font-family:Georgia,serif;font-size:1.3rem;line-height:1.45}
+.band b{color:#bfe6ff}
+
+section{padding:54px 0}
+.lead{color:var(--muted);max-width:62ch}
+
+/* services cards */
+.cards{display:grid;gap:18px;margin-top:26px}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px;position:relative}
+.card .ico{width:54px;height:54px;border-radius:50%;background:var(--sky);display:grid;place-items:center;margin-bottom:14px}
+.card .ico svg{width:28px;height:28px;stroke:var(--deep);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card p{color:var(--muted);margin-bottom:.8em}
+.card .from{font-weight:700;color:var(--ink)}
+.card a{font-weight:700;display:inline-flex;align-items:center;min-height:44px}
+
+/* price tables */
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.two{display:grid;gap:30px}
+table{width:100%;border-collapse:collapse;font-size:1rem}
+caption{text-align:left;font-family:Georgia,serif;font-weight:700;color:var(--ink);font-size:1.15rem;padding-bottom:8px}
+th,td{text-align:left;padding:11px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+td.p,th.p{text-align:right;font-weight:700;color:var(--ink);white-space:nowrap}
+td small{display:block;color:var(--muted)}
+.note{font-size:.93rem;color:var(--muted);margin-top:12px}
+.steps{counter-reset:s;list-style:none;margin:20px 0 0;padding:0;display:grid;gap:12px}
+.steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start;background:var(--foam);border-radius:14px;padding:12px 14px}
+.steps li::before{content:counter(s);flex:none;width:30px;height:30px;border-radius:50%;background:var(--deep);color:#fff;font-weight:700;display:grid;place-items:center;font-size:.95rem}
+.chips{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{background:var(--sky);color:var(--ink);border-radius:999px;padding:6px 14px;font-size:.95rem;font-weight:600}
+
+/* daycare / boarding */
+.sand{background:var(--sand)}
+.panel{background:#fff;border-radius:22px;padding:24px;border:1px solid #f0e2c8}
+.day{list-style:none;margin:16px 0 0;padding:0;border-left:3px solid var(--blue)}
+.day li{padding:6px 0 6px 16px;position:relative}
+.day li::before{content:"";position:absolute;left:-8px;top:15px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--blue)}
+.day b{color:var(--ink)}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
+.gal img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;border-radius:18px}
+.about-grid{display:grid;gap:26px}
+blockquote{margin:0;padding:22px 24px;background:var(--sky);border-radius:22px;font-family:Georgia,serif;font-size:1.15rem;color:var(--ink)}
+
+/* visit */
+.visit{background:var(--ink);color:#e6f3fb}
+.visit h2,.visit h3{color:#fff}
+.visit a{color:#bfe6ff}
+.visit .two>div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:22px;padding:24px}
+.visit dl{margin:0}
+.visit dt{font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;color:#a9cfe6;margin-top:14px}
+.visit dd{margin:2px 0 0;font-size:1.08rem}
+.visit dd a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.visit .btn-main{background:#fff;color:var(--ink);box-shadow:none;margin-top:18px;width:100%}
+
+footer{background:#082638;color:#cfe3ef;padding:22px 0;font-size:.95rem;text-align:center}
+footer p{margin:0}
+
+@media (min-width:760px){
+  body{font-size:18px}
+  nav ul{display:flex}
+  .head img{width:120px;height:80px}
+  .hero-grid{grid-template-columns:1.05fr .95fr;align-items:center;padding-top:60px;padding-bottom:70px;gap:50px}
+  h1{font-size:3.4rem}
+  h2{font-size:2.4rem}
+  .hero .actions .btn{flex:0 0 auto}
+  .cards{grid-template-columns:repeat(3,1fr)}
+  .two{grid-template-columns:1fr 1fr;gap:44px}
+  .band p{font-size:1.6rem;max-width:26em}
+  .gal{grid-template-columns:repeat(4,1fr)}
+  .about-grid{grid-template-columns:1.1fr .9fr;align-items:center;gap:50px}
+  section{padding:80px 0}
+  .visit .btn-main{width:auto}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap head">
+    <a href="#top" aria-label="Blue Bubbles Spa, back to top"><img src="img/logo.png" alt="Blue Bubbles Spa logo: the name drawn in blue with a dog's face and bubbles" width="432" height="288"></a>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#grooming">Grooming</a></li>
+        <li><a href="#daycare">Daycare</a></li>
+        <li><a href="#boarding">Boarding</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </nav>
+    <a class="call" href="tel:+17138287889">(713) 828-7889</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Spring Branch · Houston, TX</p>
+        <h1>The care your dog deserves
+          <span>Dog grooming, daycare and boarding in our new facility, just off I-10 and Bingle.</span>
+        </h1>
+        <div class="actions">
+          <a class="btn btn-main" href="tel:+17138287889">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+            Call to book: (713) 828-7889
+          </a>
+          <a class="btn btn-ghost" href="#grooming">See prices</a>
+        </div>
+        <small>Open Mon – Sat 8 AM – 6 PM · Sunday 8 AM – 5 PM</small>
+      </div>
+      <div class="hero-pic">
+        <img src="img/06.jpg" alt="A small grey and white dog, freshly groomed, standing on a grooming table with its mouth open" width="1200" height="900">
+        <div class="tag">Fresh off the grooming table</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap">
+      <p>No additional charges for things like <b>belly rubs, walks and playtimes</b>. We treat each dog individually, according to his or her needs.</p>
+    </div>
+  </div>
+
+  <section aria-labelledby="svc">
+    <div class="wrap">
+      <p class="eyebrow">What we do</p>
+      <h2 id="svc">Three ways we look after your dog</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.5 20 18M8.5 16.5 20 6"/></svg></div>
+          <h3>Grooming</h3>
+          <p>Full bath and blow-dry, scissor and clipper work, nails, teeth and a final brush-out, using only all natural hypo-allergenic shampoo.</p>
+          <p class="from">From $87</p>
+          <a href="#grooming">Grooming prices</a>
+        </article>
+        <article class="card">
+          <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div>
+          <h3>Daycare</h3>
+          <p>A fully supervised, climate-controlled playroom with TV and two outdoor playgrounds. Dogs are grouped by size, temperament and play style.</p>
+          <p class="from">From $42 a half day</p>
+          <a href="#daycare">Daycare prices</a>
+        </article>
+        <article class="card">
+          <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12 12 4l9 8M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></div>
+          <h3>Boarding</h3>
+          <p>17 spacious rooms, a camera on top of each one so you can see your dog, and personnel always on-site for overnight guests.</p>
+          <p class="from">$85 a night</p>
+          <a href="#boarding">Boarding details</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="grooming" aria-labelledby="g-h">
+    <div class="wrap two">
+      <div>
+        <p class="eyebrow">Grooming</p>
+        <h2 id="g-h">The Blue Bubbles Deluxe Treatment</h2>
+        <p class="lead">Everything you would want for your pet's day at the spa. Drop your dog off at your appointment time and we'll contact you 15–20 minutes before your pet is ready.</p>
+        <ol class="steps">
+          <li>A full bath and blow-dry</li>
+          <li>Grooming with three types of scissors and clippers</li>
+          <li>Nails, by grinder or clippers depending on your pet's needs</li>
+          <li>Teeth brushed and tear stains cleaned</li>
+          <li>A full brush of the coat to remove all excess hair</li>
+        </ol>
+        <p class="note">Has your dog a special snack because of dietary restrictions? Please bring it when you drop your pet off.</p>
+      </div>
+      <div>
+        <table>
+          <caption>Priced by the weight of your pet</caption>
+          <thead><tr><th scope="col">Weight</th><th scope="col" class="p">Deluxe</th><th scope="col" class="p">Express</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Under 50 lbs</th><td class="p">$110<small>60 min</small></td><td class="p">$87<small>45 min</small></td></tr>
+            <tr><th scope="row">50 – 85 lbs</th><td class="p">$145<small>100 min</small></td><td class="p">$110<small>75 min</small></td></tr>
+            <tr><th scope="row">86 – 150 lbs</th><td class="p">$195<small>150 min</small></td><td class="p">$145<small>120 min</small></td></tr>
+            <tr><th scope="row">151 – 200 lbs</th><td class="p">$250<small>200 min</small></td><td class="p">$195<small>160 min</small></td></tr>
+          </tbody>
+        </table>
+        <p class="note">Deluxe and Express services are priced based on the services rendered and the time they take. Additional charges may apply for extra time.</p>
+        <table style="margin-top:22px">
+          <caption>Extras</caption>
+          <tbody>
+            <tr><th scope="row">Nail trim</th><td class="p">$20</td></tr>
+            <tr><th scope="row">Teeth brushing</th><td class="p">$20</td></tr>
+            <tr><th scope="row">Dematting</th><td class="p">$50</td></tr>
+            <tr><th scope="row">Furminator</th><td class="p">$50</td></tr>
+            <tr><th scope="row">Flea treatment</th><td class="p">$50</td></tr>
+            <tr><th scope="row">Extra time, 30 minutes</th><td class="p">$30</td></tr>
+          </tbody>
+        </table>
+        <ul class="chips" aria-label="Also available">
+          <li>Flea shampoo</li><li>Skunk shampoo</li><li>Perfume</li><li>Gift cards</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sand" aria-label="Daycare and boarding">
+    <div class="wrap two">
+      <div class="panel" id="daycare">
+        <p class="eyebrow">Daycare</p>
+        <h2>A safe day of play</h2>
+        <p>The playroom flooring is soft rubber, suited to dogs' paws, joints and nails, and the facility is cleaned with pet-friendly products multiple times a day.</p>
+        <table>
+          <caption>Daycare, per dog</caption>
+          <tbody>
+            <tr><th scope="row">Half day<small style="display:block;font-weight:400;color:#47606f">6:30 AM – 12 PM or 1 PM – 7 PM, Mon – Sat</small></th><td class="p">$42</td></tr>
+            <tr><th scope="row">Full day<small style="display:block;font-weight:400;color:#47606f">6:30 AM – 6:30 PM, Mon – Sat</small></th><td class="p">$65</td></tr>
+            <tr><th scope="row">Sunday<small style="display:block;font-weight:400;color:#47606f">9:00 AM – 5:00 PM</small></th><td class="p">$50</td></tr>
+            <tr><th scope="row">Weekly half day, Mon – Fri</th><td class="p">$178</td></tr>
+            <tr><th scope="row">Weekly full day, Mon – Fri</th><td class="p">$276</td></tr>
+            <tr><th scope="row">5 day package, half days</th><td class="p">$200</td></tr>
+            <tr><th scope="row">5 day package, full days</th><td class="p">$290</td></tr>
+          </tbody>
+        </table>
+        <p class="note">5 day packages are nonconcurrent and never expire.</p>
+      </div>
+      <div class="panel" id="boarding">
+        <p class="eyebrow">Boarding</p>
+        <h2>A sleepover you can watch</h2>
+        <p>Two or three dogs from the same family can comfortably sleep in one room. We provide a comfortable bed and blanket, but bring their own if they are happier with it.</p>
+        <ul class="day" aria-label="A boarding day">
+          <li><b>7 – 7:30 AM</b> · morning activity in the playground</li>
+          <li><b>8 – 8:30 AM</b> · breakfast</li>
+          <li><b>During the day</b> · several outdoor activities, depending on the weather</li>
+          <li><b>5 – 5:30 PM</b> · last meal of the day</li>
+          <li><b>6 – 6:30 PM</b> · final outdoor activity</li>
+        </ul>
+        <table style="margin-top:18px">
+          <caption>Boarding, per dog</caption>
+          <tbody>
+            <tr><th scope="row">Nightly</th><td class="p">$85</td></tr>
+            <tr><th scope="row">Each additional dog</th><td class="p">15% off</td></tr>
+            <tr><th scope="row">15+ nights</th><td class="p">10% discount</td></tr>
+            <tr><th scope="row">30+ nights</th><td class="p">15% discount</td></tr>
+          </tbody>
+        </table>
+        <p class="note">Pick-up is 24 hours after drop off. There is a 30 minute grace period, after which a half day charge applies.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="a-h">
+    <div class="wrap">
+      <div class="about-grid">
+        <div>
+          <p class="eyebrow">About us</p>
+          <h2 id="a-h">We love dogs, and we mean really love dogs</h2>
+          <p>We have adopted six dogs in our family, five of which were rescues. They have come in all shapes and sizes, including a boxer, a golden retriever and a rottweiler named Angel.</p>
+          <p>Our lead groomer Melodi has experience grooming dogs of all sizes. She has had a passion for animals all her life, and she treats every dog as if it is her own.</p>
+        </div>
+        <blockquote>Our priority is to take care of your pets with the same loving care that they receive at their own home.</blockquote>
+      </div>
+      <h3 style="margin-top:44px">A few of our customers</h3>
+      <div class="gal">
+        <img src="img/04.jpg" alt="A white poodle with pom-pom legs standing on a blue grooming table, tongue out" width="1500" height="1125" loading="lazy">
+        <img src="img/02.jpg" alt="A large, curly black dog standing on a grooming table in front of a mirror" width="1500" height="1125" loading="lazy">
+        <img src="img/01.jpg" alt="A fluffy white dog with a grey head standing on a grooming table" width="1500" height="1125" loading="lazy">
+        <img src="img/03.jpg" alt="A large black dog with a trimmed coat standing on a grooming table, clipped fur on the floor" width="1500" height="1125" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit" aria-labelledby="v-h">
+    <div class="wrap">
+      <p class="eyebrow" style="color:#bfe6ff">Visit</p>
+      <h2 id="v-h">Come for a tour of the new facility</h2>
+      <p style="max-width:60ch">Let your pups experience our new grooming shop, playground and nursery. Call us to make an appointment.</p>
+      <div class="two" style="margin-top:24px">
+        <div>
+          <h3>Find us</h3>
+          <dl>
+            <dt>Address</dt>
+            <dd>8705 Varner Rd.<br>Houston, TX 77080</dd>
+            <dt>Telephone</dt>
+            <dd><a href="tel:+17138287889">(713) 828-7889</a></dd>
+            <dt>E-mail</dt>
+            <dd><a href="mailto:Info@bluebubblesspa.dog">Info@bluebubblesspa.dog</a></dd>
+          </dl>
+        </div>
+        <div>
+          <h3>Opening hours</h3>
+          <dl>
+            <dt>Monday – Saturday</dt>
+            <dd>8:00 AM – 6:00 PM</dd>
+            <dt>Sunday</dt>
+            <dd>8 AM – 5 PM</dd>
+          </dl>
+          <p style="margin:16px 0 0">We accept all credit cards.</p>
+          <a class="btn btn-main" href="tel:+17138287889">Call (713) 828-7889</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap"><p>Demo concept. Not the live website of Blue Bubbles Spa.</p></div>
+</footer>
+
+</body>
+</html>
