@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bake My Day Bakery | Custom cakes in Katy, TX</title>
+<meta name="description" content="Bake My Day Bakery in Katy, Texas. Custom cakes for weddings, birthdays, baby showers and graduations since 2008.">
+<style>
+:root{
+  --cocoa:#3b2219; --cocoa-soft:#5a3a2e; --cream:#fff8f1; --blush:#f8dfe0; --rose:#a3324b;
+  --rose-dark:#7f2238; --butter:#f6e3b4; --line:#e7cfc4; --ink:#2b1a14;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Georgia,"Palatino Linotype","Book Antiqua",serif;line-height:1.15;margin:0;color:var(--cocoa);font-weight:700}
+p{margin:0 0 1em}
+a{color:var(--rose-dark)}
+a:focus-visible,.btn:focus-visible{outline:3px solid #1f5fbf;outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.eyebrow{font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--rose-dark);margin:0 0 .6em}
+
+/* header */
+.top{background:var(--cocoa);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-family:Georgia,serif;font-size:1.25rem;font-weight:700;min-height:44px}
+.brand svg{flex:none}
+.top nav{display:none}
+.top nav a{color:#fff;text-decoration:none;padding:12px 10px;font-size:.95rem}
+.top nav a:hover{text-decoration:underline}
+.callmini{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:var(--butter);color:var(--cocoa);font-weight:700;text-decoration:none;font-size:.95rem;white-space:nowrap}
+
+/* hero */
+.hero{background:
+  radial-gradient(circle at 12px 12px,rgba(163,50,75,.10) 3px,transparent 4px) 0 0/28px 28px,
+  linear-gradient(160deg,var(--blush) 0%,#fdf0e6 60%,var(--butter) 130%);
+  padding:44px 0 0;overflow:hidden}
+.hero .wrap{display:grid;gap:24px}
+.hero h1{font-size:2.5rem;letter-spacing:-.01em}
+.hero h1 em{font-style:italic;color:var(--rose-dark)}
+.lede{font-size:1.12rem;color:var(--cocoa-soft);max-width:34em;margin-top:14px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:1.05rem}
+.btn-main{background:var(--rose);color:#fff;box-shadow:0 6px 0 var(--rose-dark)}
+.btn-main:hover{background:var(--rose-dark)}
+.btn-ghost{background:#fff;color:var(--cocoa);border:2px solid var(--cocoa)}
+.since{display:inline-block;margin-top:22px;font-size:.92rem;color:var(--cocoa);background:#fff;border:1px dashed var(--rose);border-radius:999px;padding:6px 14px;font-weight:600}
+.cake{display:block;width:min(300px,78%);height:auto;margin:6px auto 0}
+.scallop{height:22px;background:radial-gradient(circle at 14px 0,transparent 13px,var(--cream) 14px) 0 0/28px 22px repeat-x;margin-top:-1px}
+
+section{padding:56px 0}
+h2{font-size:1.9rem;margin-bottom:.5em}
+
+/* occasions */
+.cards{display:grid;gap:14px;grid-template-columns:1fr 1fr;margin-top:22px;padding:0;list-style:none}
+.cards li{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 16px;text-align:center}
+.cards li:last-child{grid-column:1/-1}
+.cards svg{display:block;margin:0 auto 10px}
+.cards h3{font-size:1.12rem}
+.cards p{font-size:.93rem;color:var(--cocoa-soft);margin:.35em 0 0}
+
+/* menu */
+.menu{background:var(--cocoa);color:#fff}
+.menu h2,.menu h3{color:#fff}
+.menu .eyebrow{color:var(--butter)}
+.menu .note{color:#f3e3da;max-width:40em}
+.menu-grid{display:grid;gap:18px;margin-top:26px}
+.board{background:var(--cream);color:var(--ink);border-radius:18px;padding:22px 20px;border-top:8px solid var(--rose)}
+.board h3{color:var(--cocoa);font-size:1.3rem;margin-bottom:12px}
+.chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{background:var(--blush);border-radius:999px;padding:6px 13px;font-size:.93rem;font-weight:600;color:var(--cocoa)}
+.board.big .chips li{background:var(--butter)}
+.menu .ask{margin-top:26px;font-size:1.02rem}
+.menu .ask a{color:var(--butter);font-weight:700}
+
+/* story + hours */
+.split{display:grid;gap:28px}
+.story blockquote{margin:0;font-family:Georgia,serif;font-size:1.3rem;line-height:1.45;color:var(--cocoa);border-left:5px solid var(--rose);padding-left:18px}
+.story p.small{margin-top:16px;color:var(--cocoa-soft)}
+.hours{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px 20px}
+.hours h2{font-size:1.5rem}
+.hours table{width:100%;border-collapse:collapse;font-size:1rem}
+.hours th,.hours td{text-align:left;padding:11px 0;border-bottom:1px dashed var(--line);vertical-align:top}
+.hours th{font-weight:600;padding-right:12px}
+.hours td{text-align:right;font-weight:700;color:var(--cocoa)}
+.hours tr:last-child th,.hours tr:last-child td{border-bottom:0}
+
+/* visit */
+.visit{background:linear-gradient(180deg,var(--blush),#fdeee6)}
+.visit-grid{display:grid;gap:14px;margin-top:20px}
+.tile{display:flex;gap:14px;align-items:flex-start;background:#fff;border-radius:18px;padding:18px;border:1px solid var(--line)}
+.tile svg{flex:none;margin-top:3px}
+.tile h3{font-size:1.05rem;margin-bottom:4px}
+.tile p{margin:0}
+.tile a{display:inline-block;padding:10px 0;font-weight:700;word-break:break-word}
+
+footer{background:var(--cocoa);color:#f3e3da;padding:26px 0;font-size:.92rem;text-align:center}
+footer p{margin:0}
+
+@media (min-width:760px){
+  .top nav{display:flex}
+  .hero{padding-top:64px}
+  .hero .wrap{grid-template-columns:1.25fr .75fr;align-items:end}
+  .hero h1{font-size:3.6rem}
+  .hero-copy{padding-bottom:56px}
+  .cake{width:100%;max-width:340px}
+  .cards{grid-template-columns:repeat(5,1fr)}
+  .cards li:last-child{grid-column:auto}
+  .menu-grid{grid-template-columns:repeat(4,1fr)}
+  .board.big{grid-column:1/-1}
+  .split{grid-template-columns:1.1fr .9fr;align-items:center;gap:48px}
+  .visit-grid{grid-template-columns:repeat(3,1fr)}
+  h2{font-size:2.3rem}
+  section{padding:76px 0}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Bake My Day Bakery, top of page">
+      <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 16h20l-2 12H8z" fill="#f6e3b4"/><path d="M5 16c0-4 3-5 5-5 1-4 5-5 6-5s5 1 6 5c2 0 5 1 5 5z" fill="#f8dfe0"/><circle cx="16" cy="5" r="2.4" fill="#e0526f"/></svg>
+      Bake My Day
+    </a>
+    <nav aria-label="Sections">
+      <a href="#occasions">Occasions</a>
+      <a href="#menu">Flavors</a>
+      <a href="#hours">Hours</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="callmini" href="tel:+12813920757">Call 281-392-0757</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">Bakery · Katy, Texas</p>
+        <h1>Unique cakes, made <em>just for you</em>.</h1>
+        <p class="lede">Bake My Day Bakery makes custom cakes for weddings, birthdays, baby showers and graduations, plus cupcakes, cookies, cakeballs and petits fours, at 510 S Mason Rd in Katy.</p>
+        <div class="actions">
+          <a class="btn btn-main" href="tel:+12813920757">
+            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.6 21 3 13.400 3 4a1 1 0 0 1 1-1h3.500a1 1 0 0 1 1 1c0 1.300.2 2.500.57 3.600a1 1 0 0 1-.25 1z"/></svg>
+            Call to order
+          </a>
+          <a class="btn btn-ghost" href="#menu">See the flavors</a>
+        </div>
+        <p class="since">Delivering happiness since 2008</p>
+      </div>
+      <svg class="cake" viewBox="0 0 300 300" role="img" aria-label="Drawing of a three-tier cake on a stand">
+        <ellipse cx="150" cy="268" rx="120" ry="10" fill="#3b2219" opacity=".12"/>
+        <path d="M120 262h60l-8-22h-44z" fill="#fff"/><rect x="50" y="232" width="200" height="12" rx="6" fill="#fff"/>
+        <rect x="62" y="170" width="176" height="62" rx="10" fill="#fff8f1" stroke="#e7cfc4" stroke-width="2"/>
+        <path d="M62 186q11 16 22 0t22 0 22 0 22 0 22 0 22 0 22 0 22 0v-6a10 10 0 0 0-10-10H72a10 10 0 0 0-10 10z" fill="#e79aa9"/>
+        <rect x="88" y="116" width="124" height="54" rx="10" fill="#fff8f1" stroke="#e7cfc4" stroke-width="2"/>
+        <path d="M88 132q10.300 14 20.600 0t20.700 0 20.700 0 20.700 0 20.700 0 20.600 0v-6a10 10 0 0 0-10-10H98a10 10 0 0 0-10 10z" fill="#f6e3b4"/>
+        <rect x="112" y="70" width="76" height="46" rx="10" fill="#fff8f1" stroke="#e7cfc4" stroke-width="2"/>
+        <path d="M112 86q9.500 12 19 0t19 0 19 0 19 0v-6a10 10 0 0 0-10-10h-56a10 10 0 0 0-10 10z" fill="#e79aa9"/>
+        <circle cx="150" cy="56" r="13" fill="#a3324b"/><circle cx="136" cy="64" r="8" fill="#e0526f"/><circle cx="164" cy="64" r="8" fill="#e0526f"/>
+        <path d="M150 43c4-10 12-12 16-10" stroke="#5a7a3a" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <g fill="#a3324b"><circle cx="84" cy="212" r="3"/><circle cx="117" cy="212" r="3"/><circle cx="150" cy="212" r="3"/><circle cx="183" cy="212" r="3"/><circle cx="216" cy="212" r="3"/></g>
+        <g fill="#c9a24a"><circle cx="110" cy="152" r="3"/><circle cx="137" cy="152" r="3"/><circle cx="164" cy="152" r="3"/><circle cx="191" cy="152" r="3"/></g>
+      </svg>
+    </div>
+    <div class="scallop" aria-hidden="true"></div>
+  </div>
+
+  <section id="occasions">
+    <div class="wrap">
+      <p class="eyebrow">What we bake for</p>
+      <h2>A cake for your occasion</h2>
+      <p>Your wedding is unique, your friend's birthday is unique, and your baby's shower is unique. So the cake should be too.</p>
+      <ul class="cards">
+        <li>
+          <svg width="44" height="44" viewBox="0 0 48 48" aria-hidden="true"><circle cx="18" cy="28" r="11" fill="none" stroke="#a3324b" stroke-width="3"/><circle cx="30" cy="28" r="11" fill="none" stroke="#c9a24a" stroke-width="3"/><path d="M18 12l-4-6h8z" fill="#a3324b"/></svg>
+          <h3>Wedding</h3><p>Cakes for the big day</p>
+        </li>
+        <li>
+          <svg width="44" height="44" viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="24" width="32" height="16" rx="4" fill="#f8dfe0" stroke="#a3324b" stroke-width="3"/><path d="M24 24V14" stroke="#a3324b" stroke-width="3"/><path d="M24 6c3 3 3 6 0 8-3-2-3-5 0-8z" fill="#c9a24a"/></svg>
+          <h3>Adult birthday</h3><p>Grown-up celebrations</p>
+        </li>
+        <li>
+          <svg width="44" height="44" viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="18" rx="11" ry="13" fill="#e79aa9" stroke="#a3324b" stroke-width="3"/><path d="M24 31c-3 5 3 6 0 12" stroke="#a3324b" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+          <h3>Kid birthday</h3><p>Fun cakes for little ones</p>
+        </li>
+        <li>
+          <svg width="44" height="44" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 22a16 16 0 0 1 32 0z" fill="#f6e3b4" stroke="#a3324b" stroke-width="3" stroke-linejoin="round"/><path d="M10 22l6 12h20" stroke="#a3324b" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="18" cy="40" r="4" fill="#a3324b"/><circle cx="34" cy="40" r="4" fill="#a3324b"/></svg>
+          <h3>Baby shower</h3><p>Welcoming someone new</p>
+        </li>
+        <li>
+          <svg width="44" height="44" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 10L4 20l20 10 20-10z" fill="#3b2219"/><path d="M12 25v9c6 5 18 5 24 0v-9" fill="none" stroke="#3b2219" stroke-width="3"/><path d="M42 21v12" stroke="#c9a24a" stroke-width="3" stroke-linecap="round"/></svg>
+          <h3>Graduation</h3><p>Hats off to the graduate</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="wrap">
+      <p class="eyebrow">The menu</p>
+      <h2>Pick your flavor</h2>
+      <p class="note">Eleven cake flavors, with cupcakes, cookies, cakeballs and petits fours alongside.</p>
+      <div class="menu-grid">
+        <div class="board big">
+          <h3>Cake flavors</h3>
+          <ul class="chips">
+            <li>White Almond</li><li>Marble</li><li>Red Velvet</li><li>Italian Cream</li><li>Chocolate</li><li>German Chocolate</li><li>Lemon</li><li>Vanilla</li><li>Strawberry</li><li>Carrot</li><li>Sugar Free</li>
+          </ul>
+        </div>
+        <div class="board">
+          <h3>Cupcakes</h3>
+          <ul class="chips"><li>White Almond</li><li>Chocolate</li><li>Strawberry</li><li>Red Velvet</li></ul>
+        </div>
+        <div class="board">
+          <h3>Cookies</h3>
+          <ul class="chips"><li>Shortbread</li><li>Chocolate Chip</li><li>Sugar</li></ul>
+        </div>
+        <div class="board">
+          <h3>Cakeballs</h3>
+          <ul class="chips"><li>White Almond</li><li>Chocolate</li></ul>
+        </div>
+        <div class="board">
+          <h3>Petits fours</h3>
+          <ul class="chips"><li>Ask us when you call</li></ul>
+        </div>
+      </div>
+      <p class="ask">Planning a custom cake? Call <a href="tel:+12813920757">281-392-0757</a> and tell us about your day.</p>
+    </div>
+  </section>
+
+  <section id="hours">
+    <div class="wrap split">
+      <div class="story">
+        <p class="eyebrow">Our story</p>
+        <blockquote>Since Bake My Day was founded in 2008, we have been enjoying delivering happiness to our customers every day.</blockquote>
+        <p class="small">We make unique cakes just for you. Let us be part of your unique happiness.</p>
+      </div>
+      <div class="hours">
+        <h2>Hours</h2>
+        <table>
+          <tbody>
+            <tr><th scope="row">Monday to Friday</th><td>9am to 6pm</td></tr>
+            <tr><th scope="row">Saturday</th><td>9am to 4:30pm</td></tr>
+            <tr><th scope="row">Sunday</th><td>Pick-up by appointment only</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="wrap">
+      <p class="eyebrow">Find us</p>
+      <h2>Visit or get in touch</h2>
+      <div class="visit-grid">
+        <div class="tile">
+          <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="#a3324b" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.500A2.500 2.500 0 1 1 12 6.500a2.500 2.500 0 0 1 0 5z"/></svg>
+          <div><h3>The bakery</h3><p>510 S Mason Rd, Suite A<br>Katy, TX 77450</p></div>
+        </div>
+        <div class="tile">
+          <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="#a3324b" d="M6.600 10.800a15.100 15.100 0 0 0 6.600 6.600l2.200-2.200a1 1 0 0 1 1-.25c1.100.37 2.300.57 3.600.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.600 21 3 13.400 3 4a1 1 0 0 1 1-1h3.500a1 1 0 0 1 1 1c0 1.300.2 2.500.57 3.600a1 1 0 0 1-.25 1z"/></svg>
+          <div><h3>Call</h3><p><a href="tel:+12813920757">281-392-0757</a><br><a href="tel:+18327575073">Cell 832-757-5073</a></p></div>
+        </div>
+        <div class="tile">
+          <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="#a3324b" d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 8l8-6H4z"/></svg>
+          <div><h3>Email</h3><p><a href="mailto:info@bakemydaybakerykaty.com">info@bakemydaybakerykaty.com</a></p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap"><p>Demo concept. Not the live website of Bake My Day Bakery.</p></div>
+</footer>
+
+</body>
+</html>
