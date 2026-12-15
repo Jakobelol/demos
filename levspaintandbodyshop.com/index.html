@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lev's Paint &amp; Body Shop | Collision Repair in Richmond, TX</title>
+<meta name="description" content="Family owned and operated since 1980. Collision repair, paint and body work for foreign and domestic cars and trucks in Richmond, TX. Free estimates: 281-342-2656.">
+<style>
+:root{--ink:#14171c;--steel:#1f242c;--panel:#2a313b;--red:#d7261e;--redtext:#b81d16;--amber:#ffb703;--paper:#f5f3ef;--line:#dedad2;--mute:#4d5560}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;font-size:17px;line-height:1.55;color:var(--ink);background:var(--paper)}
+h1,h2,h3{margin:0;line-height:1.05;font-weight:900;letter-spacing:-.02em}
+h1,h2{text-transform:uppercase;font-family:"Arial Black","Segoe UI Black","Segoe UI",system-ui,sans-serif}
+p{margin:0 0 1em}
+a{color:var(--redtext)}
+a:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.kicker{font-size:.78rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+
+.top{background:var(--ink);color:#fff;border-bottom:4px solid var(--red)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;min-height:44px;font-weight:900;font-size:1.02rem;line-height:1.1;text-transform:uppercase;letter-spacing:.02em}
+.brand small{display:block;font-weight:600;font-size:.68rem;letter-spacing:.16em;color:#c9ced6}
+.brand svg{flex:none}
+.call{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;background:var(--amber);color:#1a1300;border-radius:8px;font-weight:800;text-decoration:none;white-space:nowrap}
+.call span{display:none}
+
+.hero{background:var(--steel);color:#fff;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:
+  linear-gradient(115deg,transparent 0 80%,rgba(215,38,30,.95) 80% 86%,transparent 86% 89%,rgba(255,183,3,.9) 89% 91%,transparent 91%),
+  repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 4px),
+  radial-gradient(90% 80% at 0% 0%,#39424f,transparent 70%);opacity:.55}
+.hero .wrap{position:relative;padding-top:48px;padding-bottom:56px}
+.hero .kicker{color:var(--amber)}
+.hero h1{font-size:clamp(2.3rem,11vw,4.8rem);margin:14px 0 16px;max-width:12ch;text-shadow:0 2px 0 rgba(0,0,0,.35)}
+.hero h1 span{color:var(--amber)}
+.hero .lead{font-size:1.1rem;max-width:33em;color:#eef0f3;text-shadow:0 1px 2px rgba(0,0,0,.6)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 24px;border-radius:10px;font-weight:800;font-size:1.08rem;text-decoration:none}
+.btn.red{background:var(--red);color:#fff;box-shadow:0 6px 0 #8c130d}
+.btn.line{background:rgba(20,23,28,.7);border:2px solid #fff;color:#fff}
+.car{display:block;width:100%;max-width:520px;height:auto;margin:38px 0 0}
+
+.strip{background:var(--red);color:#fff}
+.strip ul{list-style:none;margin:0;padding:14px 0;display:grid;grid-template-columns:1fr 1fr;gap:10px 16px}
+.strip li{font-weight:800;font-size:.95rem;display:flex;gap:8px;align-items:flex-start;line-height:1.25}
+.strip li:before{content:"";flex:none;width:10px;height:10px;margin-top:5px;background:var(--amber);transform:rotate(45deg)}
+
+section{padding:56px 0}
+.head{margin-bottom:26px}
+.head .kicker{color:var(--redtext)}
+.head h2{font-size:clamp(1.7rem,7vw,2.7rem);margin-top:8px}
+
+.fix{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fix div{background:#fff;border:1px solid var(--line);border-left:5px solid var(--red);border-radius:10px;padding:16px 14px;font-weight:700;line-height:1.25;display:flex;flex-direction:column;gap:10px;min-height:104px}
+.fix svg{flex:none}
+
+.claim{background:var(--ink);color:#fff}
+.claim .two{display:grid;gap:30px}
+.claim h2{font-size:clamp(1.8rem,8vw,3rem)}
+.claim h2 span{color:var(--amber)}
+.claim p{color:#e2e5ea}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s;display:grid;gap:12px}
+.steps li{counter-increment:s;background:var(--panel);border-radius:12px;padding:18px 18px 18px 70px;position:relative;font-weight:600}
+.steps li:before{content:counter(s);position:absolute;left:16px;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;background:var(--amber);color:#1a1300;font-weight:900;font-size:1.2rem;display:grid;place-items:center}
+.steps small{display:block;font-weight:400;color:#c9ced6;font-size:.92rem}
+
+.diff .two{display:grid;gap:30px}
+.since{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:26px 22px;box-shadow:8px 8px 0 var(--red)}
+.since b{display:block;font-family:"Arial Black","Segoe UI Black",sans-serif;font-size:clamp(4rem,20vw,6.500rem);line-height:.9;letter-spacing:-.04em}
+.since span{display:block;margin-top:10px;font-weight:800;text-transform:uppercase;letter-spacing:.14em;font-size:.82rem;color:var(--redtext)}
+.since p{margin:14px 0 0}
+.ticks{list-style:none;margin:0;padding:0}
+.ticks li{padding:12px 0 12px 34px;border-bottom:1px solid var(--line);position:relative;font-weight:600}
+.ticks li:before{content:"";position:absolute;left:4px;top:17px;width:14px;height:7px;border-left:3px solid var(--red);border-bottom:3px solid var(--red);transform:rotate(-45deg)}
+
+.area{background:#e9e5dc}
+.towns{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.towns li{background:#fff;border:1px solid #cfc9bb;border-radius:6px;padding:7px 12px;font-weight:700;font-size:.92rem}
+.towns li.home{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+.contact{background:var(--steel);color:#fff}
+.contact .head .kicker{color:var(--amber)}
+.tel{display:inline-flex;align-items:center;min-height:56px;font-family:"Arial Black","Segoe UI Black",sans-serif;font-size:clamp(2.1rem,10vw,3.600rem);color:var(--amber);text-decoration:none;letter-spacing:-.02em}
+.grid3{display:grid;gap:14px;margin-top:22px}
+.box{background:var(--panel);border-radius:12px;padding:20px;border-top:4px solid var(--red)}
+.box h3{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--amber);margin-bottom:10px;font-weight:800}
+.box p{margin:0}
+.box a{color:#fff;display:inline-flex;align-items:center;min-height:44px;word-break:break-all}
+
+footer{background:#0c0e11;color:#c2c7cf;text-align:center;padding:22px 0;font-size:.9rem}
+footer p{margin:0}
+
+@media (min-width:560px){
+  .call span{display:inline}
+  .strip ul{grid-template-columns:repeat(4,1fr)}
+  .fix{grid-template-columns:repeat(3,1fr)}
+  .grid3{grid-template-columns:repeat(3,1fr)}
+}
+@media (min-width:900px){
+  body{font-size:18px}
+  .hero .wrap{padding-top:84px;padding-bottom:84px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+  .car{margin:0;max-width:none}
+  .fix{grid-template-columns:repeat(4,1fr)}
+  .claim .two,.diff .two{grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+  .diff .two{grid-template-columns:.8fr 1.2fr}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Lev's Paint and Body Shop home">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="7" fill="#d7261e"/><path d="M6 23l3-8c.5-1.300 1.500-2 3-2h12c1.500 0 2.500.700 3 2l3 8v3H6z" fill="#fff"/><circle cx="12" cy="25" r="3" fill="#14171c"/><circle cx="24" cy="25" r="3" fill="#14171c"/><path d="M11.500 15.500h13l1.500 4.500H10z" fill="#d7261e"/></svg>
+      <span>Lev's Paint &amp; Body Shop<small>Richmond, TX · Since 1980</small></span>
+    </a>
+    <a class="call" href="tel:+12813422656">Call <span>281-342-2656</span></a>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Collision repair · Richmond, Texas</p>
+      <h1>Looking brand new <span>again.</span></h1>
+      <p class="lead">Lev's Paint &amp; Body Shop gives Richmond area customers quality collision repair at a competitive price, on foreign and domestic cars and trucks.</p>
+      <div class="cta">
+        <a class="btn red" href="tel:+12813422656">Call 281-342-2656</a>
+        <a class="btn line" href="#estimate">Free estimates</a>
+      </div>
+    </div>
+    <svg class="car" viewBox="0 0 520 220" role="img" aria-label="Line drawing of a pickup truck">
+      <path d="M20 150h30m90 0h200m90 0h70v-34c0-8-5-13-13-14l-67-8-44-44c-5-5-11-7-18-7H228c-8 0-14 6-14 14v37H40c-11 0-20 9-20 20z" fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M236 62h108c4 0 7 1 10 4l32 32H236z" fill="none" stroke="#ffb703" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M292 62v36M214 120h-180" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <circle cx="95" cy="155" r="34" fill="#1f242c" stroke="#fff" stroke-width="6"/><circle cx="95" cy="155" r="12" fill="#d7261e"/>
+      <circle cx="385" cy="155" r="34" fill="#1f242c" stroke="#fff" stroke-width="6"/><circle cx="385" cy="155" r="12" fill="#d7261e"/>
+      <path d="M0 200h520" stroke="#ffb703" stroke-width="4" stroke-dasharray="26 18"/>
+    </svg>
+  </div>
+</div>
+
+<div class="strip">
+  <div class="wrap">
+    <ul>
+      <li>Family owned and operated since 1980</li>
+      <li>Free car and truck repair estimates</li>
+      <li>We work with your insurance company</li>
+      <li>Free after-hours pick-up upon request</li>
+    </ul>
+  </div>
+</div>
+
+<section aria-labelledby="fix-h">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">What we fix</p>
+      <h2 id="fix-h">Car and truck repair services</h2>
+    </div>
+    <div class="fix">
+      <div><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M3 18l3-7h16l3 7v4H3z" fill="none" stroke="#d7261e" stroke-width="2.500" stroke-linejoin="round"/><circle cx="9" cy="22" r="2.500" fill="#14171c"/><circle cx="19" cy="22" r="2.500" fill="#14171c"/></svg>Foreign and domestic car collision repair</div>
+      <div><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect x="3" y="11" width="22" height="7" rx="3.500" fill="none" stroke="#d7261e" stroke-width="2.500"/><path d="M7 21h14" stroke="#14171c" stroke-width="2.500" stroke-linecap="round"/></svg>Bumper repair and replacement</div>
+      <div><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M4 20l4-12h12l4 12z" fill="none" stroke="#d7261e" stroke-width="2.500" stroke-linejoin="round"/><path d="M10 17l5-6" stroke="#14171c" stroke-width="2.500" stroke-linecap="round"/></svg>Windshield replacement</div>
+      <div><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M6 4h10l6 7v13H6z" fill="none" stroke="#d7261e" stroke-width="2.500" stroke-linejoin="round"/><path d="M16 16h3" stroke="#14171c" stroke-width="2.500" stroke-linecap="round"/></svg>Door and window repair and replacement</div>
+      <div><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M6 4h10l6 7v13H6z" fill="none" stroke="#d7261e" stroke-width="2.500" stroke-linejoin="round"/><path d="M16 16h3" stroke="#14171c" stroke-width="2.500" stroke-linecap="round"/></svg>Door handle and door lock repair</div>
+      <div><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect x="5" y="7" width="13" height="11" rx="3" fill="none" stroke="#d7261e" stroke-width="2.500"/><path d="M18 13h5v8" fill="none" stroke="#14171c" stroke-width="2.500" stroke-linecap="round"/></svg>Side mirror replacement</div>
+      <div><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M8 4l12 20" stroke="#d7261e" stroke-width="2.500" stroke-linecap="round"/><rect x="14" y="16" width="8" height="6" rx="1.500" fill="#14171c"/></svg>Seat belt replacement</div>
+      <div><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M3 10c8-4 14 4 22 0M3 18c8-4 14 4 22 0" fill="none" stroke="#d7261e" stroke-width="2.500" stroke-linecap="round"/></svg>Painted pinstripes</div>
+      <div><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect x="6" y="9" width="16" height="12" rx="2" fill="none" stroke="#d7261e" stroke-width="2.500"/><path d="M10 9V6h8v3M3 15h3M22 15h3" stroke="#14171c" stroke-width="2.500" stroke-linecap="round"/></svg>Engine repair</div>
+      <div><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect x="6" y="13" width="16" height="11" rx="2" fill="none" stroke="#d7261e" stroke-width="2.500"/><path d="M10 13V9a4 4 0 0 1 8 0v4" fill="none" stroke="#14171c" stroke-width="2.500"/></svg>Auto theft repair</div>
+      <div><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M4 20c4-10 16-10 20 0z" fill="none" stroke="#d7261e" stroke-width="2.500" stroke-linejoin="round"/><path d="M9 20c2-4 8-4 10 0" fill="none" stroke="#14171c" stroke-width="2.500"/></svg>Fiberglass repair</div>
+      <div><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect x="2" y="9" width="15" height="10" fill="none" stroke="#d7261e" stroke-width="2.500"/><path d="M17 12h5l4 4v3h-9z" fill="none" stroke="#d7261e" stroke-width="2.500" stroke-linejoin="round"/><circle cx="8" cy="21" r="2.500" fill="#14171c"/><circle cx="21" cy="21" r="2.500" fill="#14171c"/></svg>Commercial fleet repair</div>
+    </div>
+  </div>
+</section>
+
+<section class="claim" aria-labelledby="claim-h">
+  <div class="wrap two">
+    <div>
+      <p class="kicker" style="color:#ffb703">Had an accident?</p>
+      <h2 id="claim-h" style="margin:8px 0 16px">Call Lev's <span>first.</span></h2>
+      <p>Your vehicle is damaged and you suddenly need repair service. You may have to make a claim with your insurance company, or with another company responsible for covering the cost.</p>
+      <p>We'll work for you to process the paperwork and get you scheduled for repairs sooner and with less hassle.</p>
+      <a class="btn red" href="tel:+12813422656">Call 281-342-2656</a>
+    </div>
+    <ol class="steps">
+      <li>Call the shop<small>Insured car repair is welcomed.</small></li>
+      <li>Get a free estimate<small>Free car and truck repair estimates.</small></li>
+      <li>We handle the paperwork<small>We work with your insurance company.</small></li>
+      <li>Repaired and explained<small>Personal attention and explanation of your repair work.</small></li>
+    </ol>
+  </div>
+</section>
+
+<section class="diff" aria-labelledby="diff-h">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Why Richmond comes back</p>
+      <h2 id="diff-h">The Lev's difference</h2>
+    </div>
+    <div class="two">
+      <div class="since">
+        <b>1980</b>
+        <span>Family owned and operated since</span>
+        <p>Our success comes from referrals, and from many lifelong Richmond customers.</p>
+      </div>
+      <ul class="ticks">
+        <li>Richmond small business focused on quality repair work</li>
+        <li>Personal attention and explanation of your repair work</li>
+        <li>A clean, professional facility with the latest tools and technology</li>
+        <li>Close working relationship with several Richmond, TX area wrecker services for 20+ years</li>
+        <li>Free after-hours pick-up, and vehicle drop-off, upon request</li>
+        <li>Fair and transparent pricing</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="area" aria-labelledby="area-h">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Service area</p>
+      <h2 id="area-h">Richmond and nearby</h2>
+    </div>
+    <ul class="towns">
+      <li class="home">Richmond</li><li>Rosenberg</li><li>Pleak</li><li>Fairchild</li><li>Needville</li><li>Damon</li><li>Guy</li><li>Fulshear</li><li>Simonton</li><li>Wallis</li><li>Katy</li><li>Sugar Land</li><li>Houston</li><li>New Territory</li><li>Fort Bend County</li><li>Greatwood</li><li>Missouri City</li><li>Stafford</li><li>West Columbia</li><li>Angleton</li><li>Wharton</li><li>Bay City</li>
+    </ul>
+  </div>
+</section>
+
+<section class="contact" id="estimate" aria-labelledby="est-h">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Free estimates</p>
+      <h2 id="est-h">Tell us what happened.</h2>
+    </div>
+    <p style="max-width:36em;color:#e2e5ea">Have your vehicle year, make and model ready, and a brief description of the repair you need.</p>
+    <a class="tel" href="tel:+12813422656">281-342-2656</a>
+    <div class="grid3">
+      <div class="box"><h3>The shop</h3><p>Lev's Paint &amp; Body Shop Inc.<br>514 E. Hwy 90-A<br>Richmond, TX 77406</p></div>
+      <div class="box"><h3>Operating hours</h3><p>Monday – Friday<br>8am to 5pm</p></div>
+      <div class="box"><h3>Email</h3><p><a href="mailto:Paul_LevsBodyShop@yahoo.com">Paul_LevsBodyShop@yahoo.com</a></p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap"><p>Demo concept. Not the live website of Lev's Paint &amp; Body Shop.</p></div>
+</footer>
+</body>
+</html>
