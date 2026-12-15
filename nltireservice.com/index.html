@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N.L. Tire Service | 24 hour roadside truck and tractor tire service, Houston and Pearland</title>
+<meta name="description" content="24 hr roadside tire service for trucks, 18 wheelers and tractors in Houston, Pearland, Friendswood and Clear Lake. Call 281-250-0308.">
+<style>
+:root{
+  --asphalt:#15171a; --tar:#1f2226; --steel:#2c3036; --red:#d81f26; --red-d:#a3141a; --haz:#ffcf1a; --haz-d:#d9a900;
+  --paper:#f4f3ef; --ink:#17191c; --soft:#4d535b; --line:#dcd9d1;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55;font-size:17px}
+a{color:var(--red-d)}
+a:focus-visible{outline:3px solid var(--haz);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.08;margin:0 0 .5em;font-weight:900;letter-spacing:-.01em;text-transform:uppercase}
+h2{font-size:1.9rem}
+h3{font-size:1.1rem;letter-spacing:.02em}
+p{margin:0 0 1em}
+.eyebrow{font-size:.8rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--red-d);margin:0 0 .7em}
+
+.top{background:var(--asphalt);color:#fff;border-bottom:4px solid var(--red)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:900;font-size:1.1rem;text-transform:uppercase;letter-spacing:.02em;min-height:44px}
+.top-call{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:6px;background:var(--haz);color:#17130a;font-weight:800;text-decoration:none;white-space:nowrap;font-size:.95rem}
+.nav{display:none}
+
+/* hero */
+.hero{background:var(--asphalt);color:#fff;position:relative;overflow:hidden;
+  background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.035) 0 14px,transparent 14px 28px)}
+.hero .wrap{padding-top:44px;padding-bottom:0;position:relative;z-index:1}
+.live{display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:.85rem;padding:7px 14px;border-radius:4px;margin-bottom:18px}
+.live::before{content:"";width:10px;height:10px;border-radius:50%;background:#fff}
+.hero h1{font-size:2.6rem;margin-bottom:.3em}
+.hero h1 span{color:var(--haz)}
+.hero p.lead{font-size:1.12rem;color:#e4e6e9;max-width:32em;margin-bottom:1.4em}
+.cta{display:flex;flex-direction:column;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:60px;padding:0 24px;border-radius:8px;font-weight:900;text-decoration:none;font-size:1.2rem;letter-spacing:.01em}
+.btn-main{background:var(--haz);color:#17130a;box-shadow:0 5px 0 var(--haz-d)}
+.btn-two{background:transparent;color:#fff;border:2px solid #fff}
+.quote{margin:26px 0 0;font-style:italic;font-size:1.05rem;color:#f0f1f3;border-left:4px solid var(--haz);padding-left:14px;max-width:30em}
+.tire{display:block;width:240px;height:240px;margin:28px auto -110px}
+.stripe{height:16px;background:repeating-linear-gradient(135deg,var(--haz) 0 22px,#17130a 22px 44px)}
+
+section{padding:56px 0}
+#services{padding-top:72px}
+
+/* services */
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+.svc div{background:#fff;border:1px solid var(--line);border-left:6px solid var(--red);border-radius:8px;padding:16px 14px;font-weight:800;line-height:1.25;display:flex;flex-direction:column;gap:10px}
+.svc svg{flex:none}
+.svc .wide{grid-column:1 / -1}
+.svc small{display:block;font-weight:500;color:var(--soft);font-size:.9rem}
+
+/* specialty band */
+.spec{background:var(--red);color:#fff}
+.spec h2{color:#fff;font-size:2.1rem}
+.spec p{color:#ffeceb;max-width:36em;font-size:1.08rem}
+.types{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}
+.types li{background:rgba(0,0,0,.22);border-radius:8px;padding:16px 18px;font-weight:900;text-transform:uppercase;letter-spacing:.04em;font-size:1.05rem}
+
+/* numbers */
+.facts{display:grid;gap:14px}
+.fact{background:var(--tar);color:#fff;border-radius:10px;padding:24px}
+.fact strong{display:block;font-size:2.8rem;font-weight:900;line-height:1;color:var(--haz);margin-bottom:8px}
+.fact span{color:#d7dade}
+.areas{margin-top:34px}
+.areas ul{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.areas li{border:2px solid var(--ink);border-radius:999px;padding:6px 16px;font-weight:800;text-transform:uppercase;font-size:.88rem;letter-spacing:.05em}
+
+/* contact */
+.contact{background:var(--asphalt);color:#fff}
+.contact h2{color:#fff}
+.contact .eyebrow{color:var(--haz)}
+.c-grid{display:grid;gap:16px;margin-top:22px}
+.c-card{background:var(--steel);border-radius:10px;padding:24px}
+.c-card h3{color:var(--haz)}
+.c-card address{font-style:normal;color:#e4e6e9}
+.c-card p{color:#e4e6e9}
+.c-card a{color:#fff}
+.nums a{display:flex;align-items:center;min-height:52px;font-size:1.5rem;font-weight:900;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.18)}
+.c-card a.mail{display:inline-flex;align-items:center;min-height:44px;font-weight:700;word-break:break-word}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tags span{background:rgba(255,255,255,.1);border-radius:4px;padding:5px 10px;font-size:.88rem;font-weight:700}
+
+footer{background:#0c0d0f;color:#cfd2d6;padding:26px 0;font-size:.92rem;text-align:center}
+footer p{margin:.3em 0}
+
+@media (min-width:560px){
+  .cta{flex-direction:row;flex-wrap:wrap}
+  .svc{grid-template-columns:repeat(3,1fr)}
+  .types{grid-template-columns:repeat(3,1fr)}
+  .facts{grid-template-columns:repeat(3,1fr)}
+  .c-grid{grid-template-columns:1fr 1fr}
+}
+@media (min-width:900px){
+  body{font-size:18px}
+  .nav{display:flex;gap:26px}
+  .nav a{color:#e4e6e9;text-decoration:none;font-weight:700;font-size:.9rem;text-transform:uppercase;letter-spacing:.08em;min-height:44px;display:inline-flex;align-items:center}
+  .nav a:hover{color:var(--haz)}
+  .hero .wrap{padding-top:84px;padding-bottom:84px;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+  .hero h1{font-size:4.4rem}
+  .tire{width:380px;height:380px;margin:0 -60px 0 auto}
+  #services{padding-top:88px}
+  h2{font-size:2.6rem}
+  .spec h2{font-size:3rem}
+  section{padding:88px 0}
+  .svc{grid-template-columns:repeat(4,1fr)}
+  .svc .wide{grid-column:span 2}
+  .c-grid{grid-template-columns:1.1fr .9fr .9fr}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="N.L. Tire Service, home">
+      <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="#fff" stroke-width="4"/><circle cx="20" cy="20" r="9" fill="none" stroke="#ffcf1a" stroke-width="3"/><circle cx="20" cy="20" r="2.500" fill="#ffcf1a"/></svg>
+      <span>N.L. Tire Service</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#services">Services</a>
+      <a href="#tires">Tires</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="top-call" href="tel:+12812500308">Call now</a>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <div class="live">24 hr roadside service</div>
+      <h1>Flat tire? <span>We come to you.</span></h1>
+      <p class="lead">N.L. Tire Service brings truck, 18 wheeler and tractor tire service to the roadside in Houston, Pearland, Friendswood, Clear Lake and surrounding areas.</p>
+      <div class="cta">
+        <a class="btn btn-main" href="tel:+12812500308">Call 281-250-0308</a>
+        <a class="btn btn-two" href="tel:+12812262558">281-226-2558</a>
+      </div>
+      <p class="quote">&ldquo;If you can't come to us, we'll come to you! We'll keep you rolling.&rdquo;</p>
+    </div>
+    <svg class="tire" viewBox="0 0 200 200" aria-hidden="true">
+      <circle cx="100" cy="100" r="96" fill="#0b0c0e"/>
+      <circle cx="100" cy="100" r="90" fill="none" stroke="#2c3036" stroke-width="12" stroke-dasharray="9 7"/>
+      <circle cx="100" cy="100" r="74" fill="#1f2226"/>
+      <circle cx="100" cy="100" r="54" fill="#c9ccd1"/>
+      <circle cx="100" cy="100" r="46" fill="#e9ebee"/>
+      <g fill="#1f2226"><circle cx="100" cy="68" r="8"/><circle cx="130" cy="90" r="8"/><circle cx="119" cy="126" r="8"/><circle cx="81" cy="126" r="8"/><circle cx="70" cy="90" r="8"/></g>
+      <circle cx="100" cy="100" r="13" fill="#d81f26"/>
+    </svg>
+  </div>
+</div>
+<div class="stripe" aria-hidden="true"></div>
+
+<section id="services">
+  <div class="wrap">
+    <p class="eyebrow">Services</p>
+    <h2>What we do, day or night</h2>
+    <div class="svc">
+      <div class="wide"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="#d81f26" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v4.600l3.300 2-1 1.700L11 12.800V7h2z"/></svg><span>24 hr / 7 roadside service<small>Four trucks available to better serve you</small></span></div>
+      <div><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="#d81f26" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 4a6 6 0 1 1 0 12 6 6 0 0 1 0-12zm0 4a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/></svg>Flats fixed</div>
+      <div><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="#d81f26" d="M12 4V1L7 5l5 4V6a6 6 0 0 1 5.700 7.900l1.900.6A8 8 0 0 0 12 4zm-5.700 6.100-1.900-.6A8 8 0 0 0 12 20v3l5-4-5-4v3a6 6 0 0 1-5.700-7.900z"/></svg>Rotations</div>
+      <div><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="#d81f26" d="m21 6.500-4.500 4.500-3.500-3.500L17.500 3A6 6 0 0 0 10 10.300L2.500 17.800a2 2 0 0 0 0 2.800l.9.900a2 2 0 0 0 2.800 0L13.700 14A6 6 0 0 0 21 6.500z"/></svg>Tire changes</div>
+      <div><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="#d81f26" d="M13 2 5 13h5l-1 9 8-12h-5l1-8z"/></svg>Jump start</div>
+      <div><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="#d81f26" d="M3 6h11v9H3V6zm12 3h3.500l2.500 3v3h-6V9zM7 19a2 2 0 1 1 0-4 2 2 0 0 1 0 4zm10 0a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/></svg>New and used passenger and truck tires</div>
+      <div><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="#d81f26" d="M5 5h7l1 5h4l2 3v2h-1.100a4 4 0 1 0-7.800 0H9.900a3 3 0 1 0-5.800 0H3V9l2-4zm2 14a2 2 0 1 1 0-4 2 2 0 0 1 0 4zm7.500 1a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>Tractor tire services</div>
+    </div>
+  </div>
+</section>
+
+<section class="spec" id="tires">
+  <div class="wrap">
+    <h2>Specializing in truck and tractor tires</h2>
+    <p>Please call us for the best prices in town.</p>
+    <ul class="types">
+      <li>18 wheeler tires</li>
+      <li>Tractor tires</li>
+      <li>Truck tires</li>
+    </ul>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <p class="eyebrow">About us</p>
+    <h2>Prompt service, quality products, reliability</h2>
+    <div class="facts">
+      <div class="fact"><strong>15+</strong><span>years serving Houston and the surrounding areas</span></div>
+      <div class="fact"><strong>4</strong><span>service trucks available</span></div>
+      <div class="fact"><strong>24/7</strong><span>roadside service, every day of the week</span></div>
+    </div>
+    <div class="areas">
+      <h3>Areas we serve</h3>
+      <ul><li>Houston</li><li>Pearland</li><li>Friendswood</li><li>Clear Lake</li><li>Surrounding areas</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <p class="eyebrow">Contact us</p>
+    <h2>Stuck? Call either number.</h2>
+    <div class="c-grid">
+      <div class="c-card nums">
+        <h3>Call us</h3>
+        <a href="tel:+12812500308">281-250-0308</a>
+        <a href="tel:+12812262558">281-226-2558</a>
+        <div class="tags"><span>Se habla espa&ntilde;ol</span><span>All major cards accepted</span></div>
+      </div>
+      <div class="c-card">
+        <h3>Find us</h3>
+        <address>N.L. Tire Service<br>3010 S. Main St.<br>Pearland, TX 77581</address>
+      </div>
+      <div class="c-card">
+        <h3>Email us</h3>
+        <a class="mail" href="mailto:lgonza127@att.net">lgonza127@att.net</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>N.L. Tire Service &middot; 3010 S. Main St., Pearland, TX 77581 &middot; 24 hr roadside service</p>
+    <p>Demo concept. Not the live website of N.L. Tire Service.</p>
+  </div>
+</footer>
+
+</body>
+</html>
