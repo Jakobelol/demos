@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samurai Japanese Steak &amp; Sushi | Hibachi &amp; Sushi in Webster, TX</title>
+<meta name="description" content="Hibachi and fresh sushi on West Bay Area Blvd in Webster since 2006. Happy hour every day 5–7 PM. Call 281.338.0809.">
+<style>
+  :root{
+    --char:#151312; --char2:#201c1a; --cream:#f6efe2; --muted:#cfc5b4;
+    --flame:#e8722c; --seal:#c8302a; --sesame:#e9c46a; --line:#342e2a;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--char);color:var(--cream);font-family:"Segoe UI",system-ui,-apple-system,sans-serif;line-height:1.6}
+  a{color:var(--sesame)}
+  a:focus-visible,.btn:focus-visible{outline:3px solid var(--sesame);outline-offset:3px}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .serif{font-family:Georgia,"Palatino Linotype",serif}
+
+  header.top{position:sticky;top:0;z-index:5;background:rgba(21,19,18,.95);border-bottom:1px solid var(--line)}
+  .top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:10px;padding-bottom:10px}
+  .brand{display:flex;align-items:center;gap:10px;color:var(--cream);text-decoration:none}
+  .brand b{font-family:Georgia,serif;font-size:1.25rem;letter-spacing:.12em}
+  .top .call{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border-radius:6px;background:var(--seal);color:#fff;font-weight:700;text-decoration:none}
+
+  .hero{position:relative;overflow:hidden;padding:64px 0 72px;
+    background:
+      radial-gradient(ellipse at 50% 120%,rgba(232,114,44,.55),transparent 55%),
+      radial-gradient(ellipse at 20% 0%,rgba(200,48,42,.25),transparent 45%),
+      var(--char)}
+  .hero::after{content:"";position:absolute;inset:auto 0 0 0;height:6px;background:repeating-linear-gradient(90deg,var(--flame) 0 22px,var(--seal) 22px 44px)}
+  .seal{width:78px;height:78px;border-radius:10px;background:var(--seal);display:grid;place-items:center;transform:rotate(-4deg);margin-bottom:22px;box-shadow:0 0 0 4px var(--char),0 0 0 6px var(--seal)}
+  .eyebrow{text-transform:uppercase;letter-spacing:.2em;font-size:.8rem;color:var(--sesame);font-weight:700;margin:0 0 10px}
+  h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(2.6rem,11vw,5.2rem);line-height:1.02;margin:0}
+  h1 em{font-style:italic;color:var(--flame)}
+  .lede{font-size:1.15rem;color:var(--muted);max-width:44ch;margin:18px 0 28px}
+  .btns{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:6px;font-weight:700;text-decoration:none;font-size:1.05rem}
+  .btn.primary{background:var(--flame);color:#1a0f08}
+  .btn.primary:hover{background:#f08a49}
+  .btn.ghost{border:2px solid var(--cream);color:var(--cream)}
+  .flames{display:none}
+
+  .hh{background:var(--sesame);color:#241a08}
+  .hh .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding-top:20px;padding-bottom:20px}
+  .hh strong{font-family:Georgia,serif;font-size:1.5rem}
+  .hh p{margin:0;font-weight:600}
+
+  section{padding:68px 0}
+  h2{font-family:Georgia,serif;font-weight:400;font-size:clamp(2rem,7vw,3rem);margin:0 0 8px}
+  .sub{color:var(--muted);margin:0 0 34px;max-width:58ch}
+
+  .three{display:grid;gap:18px}
+  .feat{background:var(--char2);border:1px solid var(--line);border-radius:14px;padding:26px}
+  .feat h3{font-family:Georgia,serif;font-weight:400;font-size:1.5rem;margin:14px 0 6px}
+  .feat p{margin:0;color:var(--muted)}
+
+  .menu{background:var(--cream);color:#2a221c}
+  .menu h2{color:#2a221c}
+  .menu .sub{color:#5a4d40}
+  .tabs{display:grid;gap:22px}
+  .mcat{background:#fffaf1;border:1px solid #e4d8c3;border-radius:14px;padding:24px}
+  .mcat h3{font-family:Georgia,serif;font-weight:400;font-size:1.45rem;margin:0 0 4px;color:#9b241f}
+  .mcat .note{font-size:.9rem;color:#6b5d4f;margin:0 0 12px}
+  .mcat ul{list-style:none;margin:0;padding:0;columns:1}
+  .mcat li{padding:7px 0;border-bottom:1px dotted #d6c8b0;break-inside:avoid}
+  .menu .more{margin-top:28px;font-weight:600}
+  .menu .more a{color:#9b241f}
+
+  .party{display:grid;gap:30px;align-items:center}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0 0 26px;list-style:none}
+  .chips li{border:1px solid var(--flame);color:var(--cream);border-radius:999px;padding:8px 16px}
+  .grill{background:var(--char2);border-radius:16px;padding:28px;border:1px solid var(--line)}
+
+  .visit{background:var(--char2)}
+  .visit-grid{display:grid;gap:28px}
+  table{width:100%;border-collapse:collapse}
+  th,td{text-align:left;padding:12px 4px;border-bottom:1px solid var(--line);vertical-align:top}
+  td{text-align:right}
+  .hh-row th,.hh-row td{color:var(--sesame);font-weight:700}
+  address{font-style:normal;font-size:1.2rem;line-height:1.5;margin:6px 0 16px}
+  .card-visit{background:var(--char);border:1px solid var(--line);border-radius:14px;padding:26px}
+
+  footer{padding:32px 0 44px;color:var(--muted);font-size:.92rem;border-top:1px solid var(--line)}
+  footer .demo{color:var(--cream);font-weight:700}
+
+  @media (min-width:640px){ .mcat ul{columns:2;column-gap:28px} }
+  @media (min-width:860px){
+    .hero{padding:100px 0 110px}
+    .hero-grid{display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:40px}
+    .flames{display:block}
+    .three{grid-template-columns:repeat(3,1fr)}
+    .tabs{grid-template-columns:1fr 1fr}
+    .party{grid-template-columns:1.1fr .9fr}
+    .visit-grid{grid-template-columns:1.1fr .9fr}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Samurai Japanese Steak and Sushi, back to top">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="2" y="2" width="26" height="26" rx="5" fill="#c8302a"/><path d="M8 21 L22 9 M8 9 L22 21" stroke="#f6efe2" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <b>SAMURAI</b>
+    </a>
+    <a class="call" href="tel:+12813380809">281.338.0809</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="seal" aria-hidden="true">
+          <svg width="46" height="46" viewBox="0 0 46 46"><path d="M23 6c5 7 10 11 10 19a10 10 0 0 1-20 0c0-5 3-8 5-11 0 4 2 6 4 6-1-6 0-10 1-14z" fill="#f6efe2"/></svg>
+        </div>
+        <p class="eyebrow">Webster · Clear Lake · Since 2006</p>
+        <h1 id="h1">Samurai Japanese <em>Steak &amp; Sushi</em></h1>
+        <p class="lede">Lively hibachi cooked at your table and fresh sushi, on West Bay Area Blvd in Webster.</p>
+        <div class="btns">
+          <a class="btn primary" href="tel:+12813380809">
+            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+            Call for a table
+          </a>
+          <a class="btn ghost" href="#menu">See the menu</a>
+        </div>
+      </div>
+      <svg class="flames" viewBox="0 0 300 300" width="300" height="300" aria-hidden="true">
+        <rect x="30" y="200" width="240" height="26" rx="6" fill="#3a332e"/>
+        <rect x="20" y="226" width="260" height="12" rx="4" fill="#4a423b"/>
+        <path d="M80 200c-10-30 10-45 14-70 10 22 22 34 14 70z" fill="#e8722c"/>
+        <path d="M130 200c-14-46 18-70 22-110 16 34 30 56 18 110z" fill="#c8302a"/>
+        <path d="M140 200c-6-26 8-40 12-60 8 18 16 32 8 60z" fill="#e9c46a"/>
+        <path d="M190 200c-10-30 8-44 12-66 10 20 20 32 12 66z" fill="#e8722c"/>
+        <circle cx="236" cy="70" r="16" fill="none" stroke="#e9c46a" stroke-width="3"/>
+        <path d="M60 60 L120 110" stroke="#cfc5b4" stroke-width="5" stroke-linecap="round"/>
+        <path d="M74 52 L134 102" stroke="#cfc5b4" stroke-width="5" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </section>
+
+  <div class="hh">
+    <div class="wrap">
+      <strong>Happy Hour · every day 5–7 PM</strong>
+      <p>Drinks &amp; selected item specials</p>
+    </div>
+  </div>
+
+  <section aria-labelledby="exp">
+    <div class="wrap">
+      <h2 id="exp">Three ways to eat at Samurai</h2>
+      <p class="sub">Grill-side dinners, the sushi bar, or a quick hibachi lunch on a weekday.</p>
+      <div class="three">
+        <article class="feat">
+          <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M22 6c4 6 8 9 8 15a8 8 0 0 1-16 0c0-4 2-6 4-9 0 3 2 5 3 5-1-4 0-8 1-11z" fill="#e8722c"/><rect x="6" y="34" width="32" height="5" rx="2" fill="#cfc5b4"/></svg>
+          <h3>Hibachi</h3>
+          <p>Steak, chicken, shrimp, scallops, salmon and filet mignon cooked on the grill by entertaining chefs. Kids' hibachi for under 9.</p>
+        </article>
+        <article class="feat">
+          <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="15" fill="#151312" stroke="#cfc5b4" stroke-width="3"/><circle cx="22" cy="22" r="9" fill="#f6efe2"/><circle cx="22" cy="22" r="4" fill="#e8722c"/></svg>
+          <h3>Sushi bar</h3>
+          <p>Fresh sushi and sashimi, classic rolls and a long list of chef special rolls.</p>
+        </article>
+        <article class="feat">
+          <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect x="6" y="10" width="32" height="24" rx="4" fill="none" stroke="#e9c46a" stroke-width="3"/><path d="M22 10v24M6 22h32" stroke="#e9c46a" stroke-width="3"/></svg>
+          <h3>Weekday lunch</h3>
+          <p>Hibachi lunch, bento boxes, sushi combos and udon, Monday to Friday until 2:30 PM.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" class="menu" aria-labelledby="menu-h">
+    <div class="wrap">
+      <h2 id="menu-h">From the menu</h2>
+      <p class="sub">A taste of what's on offer. Prices and the full menu are available in the restaurant.</p>
+      <div class="tabs">
+        <div class="mcat">
+          <h3>Traditional Hibachi</h3>
+          <ul>
+            <li>Hibachi Chicken</li><li>Teriyaki Steak</li><li>Hibachi Steak</li><li>Filet Mignon</li>
+            <li>Hibachi Shrimp</li><li>Hibachi Scallops</li><li>Hibachi Salmon</li><li>Hibachi Calamari</li><li>Vegetable Delight</li>
+          </ul>
+        </div>
+        <div class="mcat">
+          <h3>Hibachi Specialties</h3>
+          <ul>
+            <li>Sumo Steak <small>(14 oz. hibachi steak)</small></li><li>Surf &amp; Turf</li><li>Hibachi Chateaubriand</li>
+            <li>Seafood Delight</li><li>House Delight</li><li>Samurai Special</li><li>Banzai's Choice</li><li>Seafood Combination</li>
+          </ul>
+        </div>
+        <div class="mcat">
+          <h3>Chef Special Rolls</h3>
+          <ul>
+            <li>Bay Area Roll</li><li>Hot Geisha Roll</li><li>Las Vegas Roll</li><li>Lion King</li>
+            <li>Scorpion Roll</li><li>Toledo</li><li>American Hero</li><li>John's Roll</li>
+          </ul>
+        </div>
+        <div class="mcat">
+          <h3>Appetizers</h3>
+          <p class="note">Hot &amp; cold</p>
+          <ul>
+            <li>Gyoza</li><li>Agedashi Tofu</li><li>Sake Steamed Black Mussels</li><li>Hamachi Kama</li>
+            <li>Beef Tataki</li><li>Tuna Tower</li><li>Cobia Crudo</li><li>Monalisa Roll</li>
+          </ul>
+        </div>
+        <div class="mcat">
+          <h3>Daily Hibachi Lunch</h3>
+          <p class="note">Every weekday until 2:30, served with onion soup or salad, hibachi vegetables, chicken fried rice and iced tea</p>
+          <ul>
+            <li>Teriyaki Chicken</li><li>Teriyaki Beef</li><li>Luncheon Steak</li><li>Combination of two</li><li>Combination of three</li>
+          </ul>
+        </div>
+        <div class="mcat">
+          <h3>Dessert</h3>
+          <ul>
+            <li>Banana Tempura</li><li>Ice Cream Tempura</li><li>Creme Brulee</li><li>Lava Chocolate Cake</li>
+            <li>New York Cheesecake</li><li>White Chocolate Raspberry Cheesecake</li>
+          </ul>
+        </div>
+      </div>
+      <p class="more">Udon, katsu, bento boxes, sushi &amp; sashimi combos, wine, Japanese beer and sake too. Call <a href="tel:+12813380809">281.338.0809</a> with any questions.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="party-h">
+    <div class="wrap party">
+      <div>
+        <h2 id="party-h">Parties at the grill</h2>
+        <p class="sub">Private party spaces and entertaining chefs make Samurai a natural fit for group gatherings.</p>
+        <ul class="chips">
+          <li>Corporate lunches &amp; dinners</li><li>Birthdays</li><li>Prom night</li><li>Rehearsal dinners</li><li>Large groups</li>
+        </ul>
+        <a class="btn primary" href="tel:+12813380809">Call to plan your event</a>
+      </div>
+      <div class="grill">
+        <p class="eyebrow">How it works</p>
+        <ol style="margin:0;padding-left:1.2em;display:grid;gap:10px;color:var(--muted)">
+          <li>Call the restaurant to talk about your celebration.</li>
+          <li>Pick a date and RSVP by phone.</li>
+          <li>Gather round the grill and enjoy the show.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit" aria-labelledby="visit-h">
+    <div class="wrap visit-grid">
+      <div>
+        <h2 id="visit-h">Hours</h2>
+        <table>
+          <tbody>
+            <tr><th scope="row">Lunch, Mon – Fri</th><td>11 AM – 2:30 PM</td></tr>
+            <tr><th scope="row">Dinner, Mon – Thu</th><td>5 PM – 10 PM</td></tr>
+            <tr><th scope="row">Dinner, Friday</th><td>5 PM – 11 PM</td></tr>
+            <tr><th scope="row">Saturday</th><td>Noon – 11 PM</td></tr>
+            <tr><th scope="row">Sunday</th><td>11:30 AM – 10 PM</td></tr>
+            <tr class="hh-row"><th scope="row">Happy hour, every day</th><td>5 PM – 7 PM</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card-visit">
+        <h3 class="serif" style="font-weight:400;font-size:1.6rem;margin:0">Find us</h3>
+        <address>133 West Bay Area Blvd.<br>Webster, TX 77598</address>
+        <p style="margin:0 0 18px">Phone: <a href="tel:+12813380809">281.338.0809</a><br>Fax: 281.338.0804</p>
+        <a class="btn primary" href="tel:+12813380809">Call 281.338.0809</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="demo">Demo concept. Not the live website of Samurai Japanese Steak &amp; Sushi.</p>
+    <p>Samurai Japanese Steak &amp; Sushi · 133 West Bay Area Blvd., Webster, TX 77598 · <a href="tel:+12813380809">281.338.0809</a></p>
+  </div>
+</footer>
+</body>
+</html>
