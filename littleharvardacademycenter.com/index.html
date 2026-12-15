@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Little Harvard Academy Center | Daycare and preschool in Spring, TX</title>
+<meta name="description" content="Infant, toddler, preschool and school-age care in Spring, TX. Open 6:00 AM to 6:30 PM, Monday to Friday. Call (713) 550-7412.">
+<style>
+:root{
+  --crimson:#9c1c2e; --crimson-d:#7a1322; --navy:#1e2a4a; --ink:#22263a; --soft:#515670;
+  --cream:#fff8ec; --sun:#ffc93c; --sky:#dff1fb; --mint:#dff5e6; --peach:#ffe3d3; --lilac:#ece4fb; --line:#eadfcb;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px}
+a{color:var(--crimson)}
+a:focus-visible{outline:3px solid var(--navy);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.15;margin:0 0 .5em;font-weight:800;letter-spacing:-.01em}
+h2{font-size:1.9rem;color:var(--navy)}
+h3{font-size:1.2rem;color:var(--navy)}
+p{margin:0 0 1em}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--crimson);margin:0 0 .7em}
+
+/* header */
+.top{background:#fff;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy);font-weight:800;line-height:1.1;min-height:44px}
+.brand small{display:block;font-weight:600;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--crimson)}
+.top-call{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:var(--crimson);color:#fff;font-weight:700;text-decoration:none;white-space:nowrap;font-size:.95rem}
+.nav{display:none}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(circle at 92% 12%,var(--sun) 0 70px,transparent 71px),
+  radial-gradient(circle at -4% 96%,var(--peach) 0 130px,transparent 131px),
+  linear-gradient(180deg,#fff 0%,var(--cream) 100%)}
+.hero .wrap{padding-top:44px;padding-bottom:52px;position:relative}
+.tag{display:inline-flex;align-items:center;gap:8px;background:var(--mint);color:#14522c;border-radius:999px;padding:6px 14px;font-size:.85rem;font-weight:700;margin-bottom:18px}
+.tag::before{content:"";width:9px;height:9px;border-radius:50%;background:#1d8a45}
+.hero h1{font-size:2.4rem;color:var(--navy);margin-bottom:.3em;max-width:9em}
+.hero h1 em{font-style:normal;color:var(--crimson)}
+.hero p.lead{font-size:1.1rem;color:var(--soft);max-width:32em;margin-bottom:1.4em}
+.cta{display:flex;flex-direction:column;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:16px;font-weight:800;text-decoration:none;font-size:1.05rem}
+.btn-main{background:var(--crimson);color:#fff;box-shadow:0 5px 0 var(--crimson-d)}
+.btn-alt{background:#fff;color:var(--navy);border:2px solid var(--navy)}
+.hours{margin-top:28px;background:var(--navy);color:#fff;border-radius:20px;padding:20px 22px;display:flex;gap:16px;align-items:center;max-width:460px}
+.hours svg{flex:none}
+.hours strong{display:block;font-size:1.45rem;line-height:1.2}
+.hours span{font-size:.92rem;color:#d9def0}
+.blocks{display:none}
+
+section{padding:56px 0}
+
+/* programs */
+.programs{display:grid;gap:16px;margin-top:26px}
+.prog{border-radius:22px;padding:24px;position:relative}
+.prog:nth-child(1){background:var(--peach)}
+.prog:nth-child(2){background:var(--sky)}
+.prog:nth-child(3){background:var(--mint)}
+.prog:nth-child(4){background:var(--lilac)}
+.prog .ico{width:56px;height:56px;border-radius:50%;background:#fff;display:grid;place-items:center;margin-bottom:14px}
+.prog p{color:#3a3f57;margin-bottom:14px}
+.open{display:inline-block;background:#fff;color:#14522c;font-weight:700;font-size:.82rem;border-radius:999px;padding:5px 12px}
+
+/* why */
+.why{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.why-grid{display:grid;gap:28px}
+.feats{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:12px}
+.feats li{display:flex;gap:14px;align-items:flex-start;background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:16px}
+.feats .dot{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--sun)}
+.feats strong{display:block;color:var(--navy)}
+.feats span{color:var(--soft);font-size:.95rem}
+
+/* about band */
+.about{background:var(--navy);color:#fff;background-image:radial-gradient(rgba(255,255,255,.07) 2px,transparent 2px);background-size:26px 26px}
+.about h2{color:#fff}
+.about .eyebrow{color:var(--sun)}
+.about p{color:#e3e7f5;max-width:44em}
+.chips{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:7px 14px;font-size:.92rem;font-weight:600}
+
+/* steps */
+.steps{list-style:none;counter-reset:n;margin:26px 0 0;padding:0;display:grid;gap:16px}
+.steps li{counter-increment:n;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 22px 22px 76px;position:relative}
+.steps li::before{content:counter(n);position:absolute;left:20px;top:20px;width:40px;height:40px;border-radius:50%;background:var(--crimson);color:#fff;font-weight:800;display:grid;place-items:center;font-size:1.1rem}
+.steps p{margin:0;color:var(--soft)}
+
+/* visit */
+.visit{background:var(--peach)}
+.visit-grid{display:grid;gap:18px;margin-top:22px}
+.vcard{background:#fff;border-radius:20px;padding:24px}
+.vcard address{font-style:normal;margin-bottom:0}
+.vcard p{margin-bottom:.4em}
+.vcard .btn{width:100%;margin-top:14px}
+.big{font-size:1.3rem;font-weight:800;color:var(--navy)}
+.vcard a.plain{display:inline-flex;align-items:center;min-height:44px;font-weight:700;word-break:break-word}
+
+footer{background:#161f38;color:#dfe3f1;padding:28px 0;font-size:.92rem;text-align:center}
+footer p{margin:.3em 0}
+
+@media (min-width:560px){
+  .cta{flex-direction:row;flex-wrap:wrap}
+  .programs{grid-template-columns:1fr 1fr}
+  .feats{grid-template-columns:1fr 1fr}
+  .visit-grid{grid-template-columns:1fr 1fr}
+}
+@media (min-width:900px){
+  body{font-size:18px}
+  .nav{display:flex;gap:26px}
+  .nav a{color:var(--navy);text-decoration:none;font-weight:700;font-size:.95rem;min-height:44px;display:inline-flex;align-items:center}
+  .nav a:hover{color:var(--crimson);text-decoration:underline}
+  .hero .wrap{padding-top:84px;padding-bottom:92px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+  .hero h1{font-size:4rem}
+  .hero{background:
+    radial-gradient(circle at 96% 8%,var(--sun) 0 110px,transparent 111px),
+    radial-gradient(circle at -3% 100%,var(--peach) 0 180px,transparent 181px),
+    linear-gradient(180deg,#fff 0%,var(--cream) 100%)}
+  .blocks{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;transform:rotate(-4deg)}
+  .blocks div{aspect-ratio:1;border-radius:22px;display:grid;place-items:center;font-size:3.2rem;font-weight:800;color:#fff;box-shadow:0 8px 0 rgba(30,42,74,.14)}
+  h2{font-size:2.5rem}
+  section{padding:88px 0}
+  .programs{grid-template-columns:repeat(4,1fr)}
+  .why-grid{grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+  .steps{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Little Harvard Academy Center, home">
+      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#9c1c2e"/><path d="M20 10 6 17l14 7 11-5.500V26h3v-9L20 10z" fill="#fff"/><path d="M12 22.500V27c0 1.700 3.600 3.500 8 3.500s8-1.800 8-3.500v-4.500l-8 4-8-4z" fill="#ffc93c"/></svg>
+      <span>Little Harvard<small>Academy Center</small></span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#programs">Programs</a>
+      <a href="#why">Why us</a>
+      <a href="#enroll">Enrollment</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="top-call" href="tel:+17135507412">Call us</a>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <div class="tag">Now enrolling &middot; Limited openings</div>
+      <h1>Big dreams. <em>Little learners!</em></h1>
+      <p class="lead">Little Harvard Academy Center is a safe, caring and educational daycare in Spring, Texas, where children learn, play, grow and build confidence every day.</p>
+      <div class="cta">
+        <a class="btn btn-main" href="tel:+17135507412">Call (713) 550-7412</a>
+        <a class="btn btn-alt" href="#programs">See our programs</a>
+      </div>
+      <div class="hours">
+        <svg width="44" height="44" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#ffc93c"/><path d="M12 6v6.300l4 2.400" stroke="#1e2a4a" stroke-width="2.200" fill="none" stroke-linecap="round"/></svg>
+        <div><strong>6:00 AM &ndash; 6:30 PM</strong><span>Monday to Friday &middot; Early start, late pickup</span></div>
+      </div>
+    </div>
+    <div class="blocks" aria-hidden="true">
+      <div style="background:#9c1c2e">A</div><div style="background:#ffc93c;color:#1e2a4a">B</div><div style="background:#2d8fc4">C</div>
+      <div style="background:#2a9d5c">1</div><div style="background:#1e2a4a">2</div><div style="background:#e8743b">3</div>
+    </div>
+  </div>
+</div>
+
+<section id="programs">
+  <div class="wrap">
+    <p class="eyebrow">Programs</p>
+    <h2>A program for every little learner</h2>
+    <p style="max-width:38em;color:var(--soft)">Quality care and age-appropriate learning designed to help your child thrive.</p>
+    <div class="programs">
+      <div class="prog">
+        <div class="ico"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5" fill="#e8743b"/><path d="M4 21c0-4 3.600-6 8-6s8 2 8 6H4z" fill="#e8743b"/></svg></div>
+        <h3>Infants</h3>
+        <p>Gentle, nurturing care in a safe and loving environment for your little one.</p>
+        <span class="open">Openings available</span>
+      </div>
+      <div class="prog">
+        <div class="ico"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="12" width="8" height="8" rx="1.500" fill="#2d8fc4"/><rect x="13" y="12" width="8" height="8" rx="1.500" fill="#1e2a4a"/><rect x="8" y="3" width="8" height="8" rx="1.500" fill="#2d8fc4"/></svg></div>
+        <h3>Toddlers</h3>
+        <p>Encouraging early development through play, discovery and engaging activities.</p>
+        <span class="open">Openings available</span>
+      </div>
+      <div class="prog">
+        <div class="ico"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 15.500 8.500l3 3L7 23H4v-3z" fill="#2a9d5c" transform="translate(0 -3)"/><path d="m16.500 4.500 3 3 1.500-1.500a1.400 1.400 0 0 0 0-2l-1-1a1.400 1.400 0 0 0-2 0l-1.500 1.500z" fill="#1e2a4a"/></svg></div>
+        <h3>Preschool / Pre-K</h3>
+        <p>Building early academic skills, confidence, creativity and school readiness.</p>
+        <span class="open">Openings available</span>
+      </div>
+      <div class="prog">
+        <div class="ico"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5c3-1 6-1 9 1v14c-3-2-6-2-9-1V5z" fill="#7a55c7"/><path d="M21 5c-3-1-6-1-9 1v14c3-2 6-2 9-1V5z" fill="#1e2a4a"/></svg></div>
+        <h3>School-age</h3>
+        <p>Convenient before and after-school care with learning and enrichment opportunities.</p>
+        <span class="open">Openings available</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap why-grid">
+    <div>
+      <p class="eyebrow">Why families choose us</p>
+      <h2>More than child care</h2>
+      <p style="color:var(--soft)">Everything your child needs to feel safe, supported and excited to learn, with hours designed around your family's busy schedule.</p>
+      <a class="btn btn-main" href="tel:+17135507412">Ask about openings</a>
+    </div>
+    <ul class="feats">
+      <li><div class="dot" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><path fill="#1e2a4a" d="M7 2v8a3 3 0 0 0 2 2.800V22h2v-9.200A3 3 0 0 0 13 10V2h-2v7h-1V2H9v7H8V2H7zm9 0c-1.700 1-3 3.500-3 6.500 0 2 .800 3.500 2 4V22h2V2h-1z"/></svg></div><div><strong>Meals included</strong><span>Nutritious meals provided for enrolled children.</span></div></li>
+      <li><div class="dot" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><path fill="#1e2a4a" d="m12 2 3 6.500 7 .800-5.200 4.800 1.400 7L12 17.600 5.800 21.100l1.400-7L2 9.300l7-.800L12 2z"/></svg></div><div><strong>Texas Rising Star</strong><span>Quality-focused early childhood education.</span></div></li>
+      <li><div class="dot" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><path fill="#1e2a4a" d="M9.200 16.600 4.600 12l-1.600 1.600 6.200 6.200L21 8l-1.600-1.600z"/></svg></div><div><strong>CCS accepted</strong><span>Child Care Services assistance accepted.</span></div></li>
+      <li><div class="dot" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><path fill="#1e2a4a" d="M9.200 16.600 4.600 12l-1.600 1.600 6.200 6.200L21 8l-1.600-1.600z"/></svg></div><div><strong>TEFA program</strong><span>TEFA program accepted.</span></div></li>
+      <li><div class="dot" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><path fill="#1e2a4a" d="M4 4h16v11H9l-5 4V4z"/></svg></div><div><strong>Bilingual classrooms</strong><span>Supporting communication and language development.</span></div></li>
+      <li><div class="dot" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><path fill="#1e2a4a" d="M3 5c3-1 6-1 9 1v14c-3-2-6-2-9-1V5zm18 0c-3-1-6-1-9 1v14c3-2 6-2 9-1V5z"/></svg></div><div><strong>Educational curriculum</strong><span>Learning activities focused on early development.</span></div></li>
+      <li><div class="dot" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><path fill="#1e2a4a" d="M12 2 4 5v6c0 5 3.400 9.400 8 11 4.600-1.600 8-6 8-11V5l-8-3z"/></svg></div><div><strong>Safe and caring</strong><span>A clean, secure and nurturing environment.</span></div></li>
+      <li><div class="dot" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><path fill="#1e2a4a" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v4.600l3.300 2-1 1.700L11 12.800V7h2z"/></svg></div><div><strong>Extended hours</strong><span>Early drop-off and convenient late pickup.</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="about">
+  <div class="wrap">
+    <p class="eyebrow">Our approach</p>
+    <h2>Learning that feels like play</h2>
+    <p>We offer a program that meets the intellectual, moral, social, emotional and physical needs of each child, in a caring, family-like atmosphere. Clean, furnished classrooms, play areas, CCTV security cameras, qualified and caring teachers and extra-curricular activities make the center a place children enjoy.</p>
+    <ul class="chips">
+      <li>Playing</li><li>Exploring</li><li>Family environment</li><li>Early childhood education</li><li>Care</li>
+    </ul>
+  </div>
+</section>
+
+<section id="enroll">
+  <div class="wrap">
+    <p class="eyebrow">Enrollment</p>
+    <h2>Your child's next big adventure starts here</h2>
+    <p style="max-width:38em;color:var(--soft)">Limited openings are available. Here is how to get started.</p>
+    <ol class="steps">
+      <li><h3>Get in touch</h3><p>Call or WhatsApp us on <a href="tel:+17135507412">(713) 550-7412</a>, or send an email. Our team will get back to you.</p></li>
+      <li><h3>Come and visit</h3><p>See the classrooms and play areas at 5751 Treaschwig Rd and meet the teachers.</p></li>
+      <li><h3>Complete the enrollment package</h3><p>Admission form, guidelines and procedure, contract, meal form and policies, all in one package.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <p class="eyebrow">Visit us</p>
+    <h2>Come see where your child will learn and play</h2>
+    <div class="visit-grid">
+      <div class="vcard">
+        <h3>Find us</h3>
+        <address>Little Harvard Academy Center<br>5751 Treaschwig Rd<br>Spring, TX 77373</address>
+        <p style="margin-top:14px"><span class="big">6:00 AM &ndash; 6:30 PM</span><br>Monday to Friday</p>
+      </div>
+      <div class="vcard">
+        <h3>Talk to us</h3>
+        <p>Call or WhatsApp</p>
+        <p class="big">(713) 550-7412</p>
+        <a class="plain" href="mailto:littleharvardacademycenter@gmail.com">littleharvardacademycenter@gmail.com</a>
+        <a class="btn btn-main" href="tel:+17135507412">Call to enroll</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Little Harvard Academy Center &middot; 5751 Treaschwig Rd, Spring, TX 77373</p>
+    <p>Demo concept. Not the live website of Little Harvard Academy Center.</p>
+  </div>
+</footer>
+
+</body>
+</html>
