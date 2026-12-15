@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pearland Family Chiropractic | Dr. Brandi Griffin, Pearland TX</title>
+<meta name="description" content="Family chiropractic care for babies, children, moms and athletes at 2404 Park Avenue, Pearland. Call (281) 485-5705.">
+<style>
+  :root{
+    --sage:#5f7a62; --sage-d:#3f5743; --mist:#eef2ec; --cream:#fbf8f2; --sand:#efe6d6;
+    --text:#24302a; --muted:#56635b; --line:#dbe2d8; --peach:#e9b48f;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,sans-serif;color:var(--text);background:var(--cream);line-height:1.65}
+  a{color:var(--sage-d)}
+  a:focus-visible,.btn:focus-visible{outline:3px solid #b5651d;outline-offset:3px}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .serif,h1,h2{font-family:Georgia,"Palatino Linotype",serif;font-weight:400}
+
+  .top{background:var(--cream);border-bottom:1px solid var(--line)}
+  .top .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:10px;padding-bottom:10px}
+  .logo{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-family:Georgia,serif;font-size:1.05rem;line-height:1.15}
+  .logo small{display:block;font-family:"Segoe UI",system-ui,sans-serif;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .top .call{white-space:nowrap;min-height:44px;display:inline-flex;align-items:center;padding:0 16px;background:var(--sage-d);color:#fff;font-weight:700;border-radius:999px;text-decoration:none}
+
+  .hero{background:radial-gradient(circle at 100% 0%,rgba(233,180,143,.35),transparent 45%),var(--mist)}
+  .hero .wrap{display:grid;gap:34px;padding-top:48px;padding-bottom:56px;align-items:center}
+  .eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.8rem;color:var(--sage-d);font-weight:700;margin:0 0 12px}
+  h1{font-size:clamp(2.4rem,10vw,4.4rem);line-height:1.05;margin:0}
+  h1 em{color:var(--sage)}
+  .lede{color:var(--muted);font-size:1.15rem;max-width:42ch;margin:18px 0 28px}
+  .btns{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font-weight:700;font-size:1.05rem;text-decoration:none;white-space:nowrap}
+  .btn.primary{background:var(--sage-d);color:#fff}
+  .btn.primary:hover{background:#334838}
+  .btn.ghost{border:2px solid var(--sage-d);color:var(--sage-d)}
+  .portrait{position:relative;justify-self:center;width:min(340px,86vw)}
+  .portrait img{width:100%;height:440px;object-fit:cover;object-position:50% 20%;border-radius:200px 200px 24px 24px;display:block}
+  .portrait figcaption{position:absolute;left:-6px;bottom:22px;background:#fff;border-radius:14px;padding:10px 16px;box-shadow:0 6px 20px rgba(36,48,42,.15);font-size:.95rem}
+  .portrait figcaption b{display:block;font-family:Georgia,serif;font-weight:400;font-size:1.1rem}
+
+  .purpose{background:var(--sage-d);color:#fff;text-align:center}
+  .purpose .wrap{padding-top:44px;padding-bottom:44px}
+  .purpose p{font-family:Georgia,serif;font-size:clamp(1.3rem,5vw,1.9rem);line-height:1.4;margin:0 auto;max-width:34ch}
+
+  section{padding:64px 0}
+  h2{font-size:clamp(2rem,7vw,2.9rem);line-height:1.1;margin:0 0 10px}
+  .sub{color:var(--muted);margin:0 0 32px;max-width:58ch;font-size:1.05rem}
+
+  .who{display:grid;gap:16px}
+  .who article{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px}
+  .who h3{margin:12px 0 6px;font-size:1.25rem}
+  .who p{margin:0;color:var(--muted)}
+
+  .tech{background:var(--sand)}
+  .tech-grid{display:grid;gap:14px}
+  .t{display:grid;grid-template-columns:52px 1fr;gap:14px;align-items:center;background:var(--cream);border-radius:14px;padding:18px}
+  .t .n{width:52px;height:52px;border-radius:50%;background:var(--sage);color:#fff;display:grid;place-items:center;font-family:Georgia,serif;font-size:1.3rem}
+  .t h3{margin:0;font-size:1.1rem}
+  .t p{margin:0;color:var(--muted);font-size:.95rem}
+
+  .docs{display:grid;gap:22px}
+  .doc{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:grid}
+  .doc img{width:100%;height:320px;object-fit:cover;object-position:50% 18%;display:block}
+  .doc .body{padding:24px}
+  .doc h3{font-family:Georgia,serif;font-weight:400;font-size:1.5rem;margin:0}
+  .doc .role{color:var(--sage-d);font-weight:700;font-size:.9rem;letter-spacing:.06em;text-transform:uppercase;margin:2px 0 10px}
+  .doc ul{margin:0;padding-left:1.1em;color:var(--muted)}
+  .doc li{margin:4px 0}
+  .doc.noimg{background:var(--mist)}
+
+  .visit-steps{counter-reset:v;list-style:none;padding:0;margin:0;display:grid;gap:16px}
+  .visit-steps li{counter-increment:v;position:relative;padding:20px 20px 20px 70px;background:#fff;border:1px solid var(--line);border-radius:14px}
+  .visit-steps li::before{content:counter(v);position:absolute;left:18px;top:18px;width:36px;height:36px;border-radius:50%;background:var(--peach);color:#4a2c16;font-weight:800;display:grid;place-items:center}
+  .visit-steps b{display:block}
+  .ins{margin-top:28px;background:var(--mist);border-radius:14px;padding:20px 22px}
+
+  .contact{background:var(--sage-d);color:#fff}
+  .contact h2{color:#fff}
+  .contact-grid{display:grid;gap:22px}
+  .card-c{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:24px}
+  .card-c h3{margin:0 0 8px;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;color:#f3d6c1}
+  .card-c a{color:#fff;font-weight:700;word-break:break-word}
+  address{font-style:normal;font-size:1.15rem}
+  table{width:100%;border-collapse:collapse}
+  th,td{text-align:left;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.18);vertical-align:top}
+  td{text-align:right}
+  td small{display:block;color:#d9e3da}
+
+  footer{background:#2c3d30;color:#d3dcd4;padding:28px 0 40px;font-size:.92rem}
+  footer a{color:#fff}
+  footer .demo{color:#fff;font-weight:700}
+
+  @media (min-width:860px){
+    .hero .wrap{grid-template-columns:1.2fr .8fr;padding-top:80px;padding-bottom:84px}
+    .portrait img{height:520px}
+    .who{grid-template-columns:repeat(3,1fr)}
+    .tech-grid{grid-template-columns:1fr 1fr}
+    .docs{grid-template-columns:repeat(3,1fr)}
+    .two{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+    .contact-grid{grid-template-columns:repeat(3,1fr)}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Pearland Family Chiropractic, back to top">
+      <svg width="30" height="34" viewBox="0 0 30 34" aria-hidden="true"><g fill="#5f7a62"><rect x="11" y="1" width="8" height="5" rx="2"/><rect x="10" y="8" width="10" height="5" rx="2"/><rect x="9" y="15" width="12" height="5" rx="2"/><rect x="10" y="22" width="10" height="5" rx="2"/></g><path d="M8 30 q7 5 14 0" fill="none" stroke="#e9b48f" stroke-width="3" stroke-linecap="round"/></svg>
+      <span>Pearland Family<br>Chiropractic<small>Dr. Brandi Griffin</small></span>
+    </a>
+    <a class="call" href="tel:+12814855705">(281) 485-5705</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="h1" style="padding:0">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Family chiropractic · Pearland, TX</p>
+        <h1 id="h1">Chiropractic care for the <em>whole family</em>, from newborns up.</h1>
+        <p class="lede">Gentle, family-focused care at 2404 Park Avenue: babies and children, moms before and after birth, and athletes.</p>
+        <div class="btns">
+          <a class="btn primary" href="tel:+12814855705">Call to book a visit</a>
+          <a class="btn ghost" href="#first-visit">Your first visit</a>
+        </div>
+      </div>
+      <figure class="portrait" style="margin:0">
+        <img src="img/01.jpg" width="600" height="1067" alt="Dr. Brandi Griffin smiling in her clinic, wearing a vest with her name and holding a spine model">
+        <figcaption><b>Dr. Brandi Griffin</b>Chiropractor</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="purpose">
+    <div class="wrap">
+      <p>“Our purpose is to educate, adjust, and love as many families as possible to optimal being through Chiropractic care.”</p>
+    </div>
+  </div>
+
+  <section aria-labelledby="who-h">
+    <div class="wrap">
+      <h2 id="who-h">Who we see</h2>
+      <p class="sub">A family practice, with special training in caring for the youngest patients.</p>
+      <div class="who">
+        <article>
+          <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="14" r="8" fill="#e9b48f"/><path d="M8 36c0-8 5-12 12-12s12 4 12 12z" fill="#5f7a62"/></svg>
+          <h3>Newborns &amp; children</h3>
+          <p>Dr. Griffin has extensive training through the International Chiropractic Pediatric Association (ICPA), and much of her work is with infants and children.</p>
+        </article>
+        <article>
+          <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="10" r="6" fill="#e9b48f"/><path d="M12 36l2-14c1-5 11-5 12 0 3 2 4 6 2 9l-4 1 1 4z" fill="#5f7a62"/></svg>
+          <h3>Moms</h3>
+          <p>Care during and after pregnancy, including a pregnancy intake form, plus infant massage.</p>
+        </article>
+        <article>
+          <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="26" cy="8" r="5" fill="#e9b48f"/><path d="M8 34l8-10 4 3 6-10 6 5" fill="none" stroke="#5f7a62" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>Athletes &amp; injuries</h3>
+          <p>Injury prevention, maintenance and recovery, and care after an unexpected injury.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="tech" aria-labelledby="tech-h">
+    <div class="wrap">
+      <h2 id="tech-h">Our techniques</h2>
+      <p class="sub">Adjustments and therapies used in the office.</p>
+      <div class="tech-grid">
+        <div class="t"><span class="n" aria-hidden="true">1</span><div><h3>The Thompson Technique</h3><p>Precise adjustments on a specialised table.</p></div></div>
+        <div class="t"><span class="n" aria-hidden="true">2</span><div><h3>Drop Table</h3><p>Adjustments using a drop-section table.</p></div></div>
+        <div class="t"><span class="n" aria-hidden="true">3</span><div><h3>Trigger Point Therapy</h3><p>Hands-on work on tight muscle knots.</p></div></div>
+        <div class="t"><span class="n" aria-hidden="true">4</span><div><h3>Additional therapies</h3><p>Ultrasound, electrical muscle stimulation, cold laser and massage therapy.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="docs-h">
+    <div class="wrap">
+      <h2 id="docs-h">Meet the doctors</h2>
+      <p class="sub">Three chiropractors, all trained at Texas Chiropractic College.</p>
+      <div class="docs">
+        <article class="doc noimg">
+          <div class="body">
+            <h3>Dr. Brandi Griffin</h3>
+            <p class="role">Chiropractor</p>
+            <ul>
+              <li>Graduate of Baylor University and Texas Chiropractic College</li>
+              <li>Extensive training through the ICPA</li>
+              <li>Works extensively with infants and children</li>
+            </ul>
+          </div>
+        </article>
+        <article class="doc">
+          <img src="img/02.jpg" width="600" height="1067" loading="lazy" alt="A chiropractor in the treatment room holding a spine model beside an adjusting table">
+          <div class="body">
+            <h3>Dr. Michelle Williams-Hutson</h3>
+            <p class="role">Chiropractor &amp; massage therapist</p>
+            <ul>
+              <li>B.S. in Biology, Morris Brown College</li>
+              <li>Licensed massage therapist and massage therapy instructor</li>
+              <li>Moms during and after pregnancy, infant massage, athletes</li>
+            </ul>
+          </div>
+        </article>
+        <article class="doc noimg">
+          <div class="body">
+            <h3>Dr. Michelle Baldwin</h3>
+            <p class="role">Chiropractor</p>
+            <ul>
+              <li>Doctor of Chiropractic, Texas Chiropractic College (2023)</li>
+              <li>Activator certified; 100-hour acupuncture course</li>
+              <li>Working toward ICPA certification</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="first-visit" style="background:var(--mist)" aria-labelledby="fv-h">
+    <div class="wrap two">
+      <div>
+        <h2 id="fv-h">Your first visit</h2>
+        <p class="sub">What to expect when you come in for the first time.</p>
+        <div class="ins">
+          <b>Insurance &amp; payment</b>
+          <p style="margin:6px 0 0;color:var(--muted)">Many of our patients have coverage through BCBS, UHC and Aetna. Payment plans are available if you pay out of pocket.</p>
+        </div>
+      </div>
+      <ol class="visit-steps">
+        <li><b>Tell us about you</b>Your background, medical history and what brings you in. Intake forms for pregnancy and for babies up to 2 are available.</li>
+        <li><b>Consultation &amp; exam</b>A history and examination with a range of targeted tests. Sometimes we recommend X-rays.</li>
+        <li><b>First treatment</b>Usually on the same visit: adjustments, therapies and/or massage, plus instructions for home.</li>
+        <li><b>Follow-up</b>Most patients are seen again within 1–2 days.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="contact" aria-labelledby="c-h">
+    <div class="wrap">
+      <h2 id="c-h">Visit us in Pearland</h2>
+      <div class="contact-grid">
+        <div class="card-c">
+          <h3>Address</h3>
+          <address>2404 Park Avenue<br>Pearland, TX 77581</address>
+        </div>
+        <div class="card-c">
+          <h3>Call or email</h3>
+          <p style="margin:0 0 6px"><a href="tel:+12814855705">(281) 485-5705</a></p>
+          <p style="margin:0"><a href="mailto:pearlandfamilychiropractic@gmail.com">pearlandfamilychiropractic@gmail.com</a></p>
+        </div>
+        <div class="card-c">
+          <h3>Practice hours</h3>
+          <table>
+            <tbody>
+              <tr><th scope="row">Monday</th><td>9 AM – 7 PM<small>Lunch 12 – 2</small></td></tr>
+              <tr><th scope="row">Wednesday</th><td>9 AM – 5 PM<small>Lunch 12 – 2</small></td></tr>
+              <tr><th scope="row">Friday</th><td>9 AM – 1 PM</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <p style="margin-top:28px"><a class="btn" style="background:#fff;color:var(--sage-d)" href="tel:+12814855705">Call (281) 485-5705</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="demo">Demo concept. Not the live website of Pearland Family Chiropractic.</p>
+    <p>Pearland Family Chiropractic · 2404 Park Avenue, Pearland, TX 77581 · <a href="tel:+12814855705">(281) 485-5705</a></p>
+  </div>
+</footer>
+</body>
+</html>
