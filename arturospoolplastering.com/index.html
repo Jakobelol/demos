@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arturo's Pool Plastering, LLC | Pool Replastering &amp; Renovation, Pasadena TX</title>
+<meta name="description" content="Family-owned pool replastering, renovation and repair since 1993. Serving Houston, Galveston and Beaumont, TX areas. Free estimates: 713-473-2058.">
+<style>
+:root{
+  --deep:#06344a; --navy:#04222f; --aqua:#086a7e; --pool:#18b6cf; --foam:#e6f7fa;
+  --plaster:#fbfaf6; --sand:#f1ead9; --ink:#12303b; --sun:#ffc94a; --line:#cfe3e8;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--plaster);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Georgia,"Palatino Linotype","Book Antiqua",serif;line-height:1.12;margin:0;font-weight:700;letter-spacing:-.01em}
+p{margin:0 0 1em}
+a{color:var(--aqua)}
+a:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.eyebrow{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700}
+
+/* header */
+.top{background:var(--navy);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;min-height:44px}
+.brand svg{flex:none}
+.brand b{font-family:Georgia,serif;font-size:1.05rem;line-height:1.1}
+.brand small{display:block;font-family:"Segoe UI",system-ui,sans-serif;font-weight:400;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:#a9dfe9}
+.callpill{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;background:var(--sun);color:#1c1500;font-weight:700;text-decoration:none;white-space:nowrap;font-size:.95rem}
+.callpill span{display:none}
+
+/* hero */
+.hero{position:relative;color:#fff;overflow:hidden;
+  background:
+   radial-gradient(120% 70% at 85% 0%,rgba(255,255,255,.22),transparent 55%),
+   radial-gradient(60% 45% at 10% 95%,rgba(255,255,255,.13),transparent 60%),
+   linear-gradient(165deg,#04222f 0%,#06465f 38%,#0b7f97 78%,#14a3bb 100%)}
+.hero:before{content:"";position:absolute;inset:0;opacity:.16;
+  background-image:
+    linear-gradient(rgba(255,255,255,.9) 2px,transparent 2px),
+    linear-gradient(90deg,rgba(255,255,255,.9) 2px,transparent 2px);
+  background-size:46px 46px;transform:perspective(600px) rotateX(58deg) scale(1.9);transform-origin:50% 100%;
+  -webkit-mask-image:linear-gradient(transparent 35%,#000 100%);mask-image:linear-gradient(transparent 35%,#000 100%)}
+.hero .wrap{position:relative;padding-top:54px;padding-bottom:96px}
+.hero .eyebrow{color:#b9eef6}
+.hero h1{font-size:clamp(2.35rem,10.5vw,4.6rem);margin:14px 0 16px;max-width:13ch}
+.hero h1 em{font-style:italic;color:var(--sun)}
+.hero p.lead{font-size:1.1rem;max-width:34em;color:#eaf8fb}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;border-radius:12px;font-weight:700;text-decoration:none;font-size:1.05rem}
+.btn.sun{background:var(--sun);color:#1c1500;box-shadow:0 8px 22px rgba(0,0,0,.25)}
+.btn.ghost{border:2px solid rgba(255,255,255,.75);color:#fff}
+.since{display:inline-block;margin-top:30px;padding:8px 14px;border-radius:999px;background:rgba(4,34,47,.55);border:1px solid rgba(255,255,255,.3);font-size:.9rem}
+.wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:60px;display:block}
+
+/* expect */
+.expect{padding:56px 0 30px}
+.sec-head{margin-bottom:26px}
+.sec-head .eyebrow{color:var(--aqua)}
+.sec-head h2{font-size:clamp(1.8rem,6vw,2.6rem);margin-top:8px;color:var(--deep)}
+.cards{display:grid;gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 20px;position:relative;box-shadow:0 2px 0 var(--line)}
+.card .num{font-family:Georgia,serif;font-size:2.2rem;line-height:1;color:#086a7e;font-style:italic}
+.card h3{font-size:1.2rem;margin:10px 0 8px;color:var(--deep)}
+.card p{margin:0;font-size:.98rem}
+
+/* services */
+.services{background:var(--deep);color:#fff;padding:60px 0;margin-top:30px;position:relative}
+.services .sec-head .eyebrow{color:#8fe1ee}
+.services .sec-head h2{color:#fff}
+.svc-grid{display:grid;gap:28px}
+.svc-list{list-style:none;margin:0;padding:0;border-top:1px solid rgba(255,255,255,.22)}
+.svc-list li{display:flex;align-items:center;gap:14px;padding:15px 2px;border-bottom:1px solid rgba(255,255,255,.22);font-size:1.08rem;font-weight:600}
+.svc-list svg{flex:none}
+.svc-list small{display:block;font-weight:400;color:#bfe6ee;font-size:.88rem}
+.promise{background:linear-gradient(160deg,#0b7f97,#0a5d75);border-radius:18px;padding:26px 22px;border:1px solid rgba(255,255,255,.18)}
+.promise h3{font-size:1.45rem;margin-bottom:12px}
+.promise p{color:#e9f8fb}
+.promise .big{font-family:Georgia,serif;font-size:3rem;line-height:1;color:var(--sun);display:block}
+.promise .row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px;padding-top:18px;border-top:1px solid rgba(255,255,255,.25)}
+.promise .row span{font-size:.9rem;color:#e9f8fb;display:block}
+
+/* finishes */
+.finishes{padding:60px 0}
+.swatches{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.sw{border-radius:16px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.sw i{display:block;height:110px}
+.sw b{display:block;padding:12px 14px 14px;font-family:Georgia,serif;font-size:1.05rem;color:var(--deep)}
+.sw.pebble i{background:
+  radial-gradient(circle at 20% 30%,#d8c9a6 0 9px,transparent 10px),radial-gradient(circle at 62% 22%,#8fa7a9 0 11px,transparent 12px),
+  radial-gradient(circle at 82% 62%,#c2b08a 0 10px,transparent 11px),radial-gradient(circle at 38% 70%,#6f8f96 0 12px,transparent 13px),
+  radial-gradient(circle at 10% 82%,#b9c7c2 0 8px,transparent 9px),radial-gradient(circle at 55% 50%,#e4dcc7 0 7px,transparent 8px),#3d7f8f;background-size:92px 92px}
+.sw.quartz i{background:
+  radial-gradient(circle at 25% 25%,rgba(255,255,255,.9) 0 1.6px,transparent 2px),radial-gradient(circle at 70% 60%,rgba(255,255,255,.8) 0 1.3px,transparent 2px),
+  radial-gradient(circle at 45% 85%,rgba(6,52,74,.5) 0 1.4px,transparent 2px),linear-gradient(135deg,#2aa6c4,#1784a8);background-size:19px 19px,23px 23px,17px 17px,auto}
+.sw.bead i{background:
+  radial-gradient(circle at 50% 50%,rgba(255,255,255,.85) 0 2px,rgba(255,255,255,.25) 3px,transparent 5px),linear-gradient(135deg,#47c9d8,#19a0bb);background-size:13px 13px,auto}
+.sw.plaster i{background:
+  repeating-linear-gradient(115deg,rgba(6,52,74,.035) 0 3px,transparent 3px 11px),linear-gradient(135deg,#ffffff,#e3f1f3)}
+.fin-note{margin-top:18px;font-size:.98rem;max-width:44em}
+
+/* who + area */
+.band{background:var(--sand);padding:56px 0}
+.two{display:grid;gap:36px}
+.who{list-style:none;margin:0;padding:0;columns:2;column-gap:18px}
+.who li{padding:9px 0 9px 24px;position:relative;break-inside:avoid;border-bottom:1px dashed #d8cdb2;font-weight:600}
+.who li:before{content:"";position:absolute;left:2px;top:17px;width:12px;height:7px;border-radius:50%;background:var(--pool)}
+.chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{background:#fff;border:1px solid #dcd2b9;border-radius:999px;padding:7px 14px;font-size:.93rem;font-weight:600}
+.chips li.home{background:var(--deep);color:#fff;border-color:var(--deep)}
+.band h2{font-size:clamp(1.5rem,5vw,2rem);color:var(--deep);margin:8px 0 18px}
+.band .eyebrow{color:#7a5a12}
+
+/* about */
+.about{padding:60px 0}
+.about .two{align-items:center}
+.quote{font-family:Georgia,serif;font-style:italic;font-size:clamp(1.9rem,7vw,3rem);line-height:1.1;color:var(--aqua);border-left:6px solid var(--sun);padding-left:18px;margin:0}
+.quote small{display:block;font-family:"Segoe UI",system-ui,sans-serif;font-style:normal;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;color:#4a6670;margin-top:14px;font-weight:700}
+
+/* contact */
+.contact{background:var(--navy);color:#fff;padding:60px 0}
+.contact h2{font-size:clamp(1.9rem,7vw,3rem);margin:8px 0 12px}
+.contact .eyebrow{color:#8fe1ee}
+.contact p{color:#d6eef3}
+.info{display:grid;gap:14px;margin-top:8px}
+.tile{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:20px}
+.tile h3{font-family:"Segoe UI",system-ui,sans-serif;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:#8fe1ee;margin-bottom:10px}
+.tile p{margin:0;color:#fff}
+.hours{width:100%;border-collapse:collapse}
+.hours th,.hours td{text-align:left;padding:5px 0;font-weight:400;color:#fff;white-space:nowrap;font-size:.95rem}
+.hours td{text-align:right;font-weight:600}
+.bigtel{display:inline-flex;align-items:center;min-height:54px;font-family:Georgia,serif;font-size:clamp(2rem,9vw,3rem);color:var(--sun);text-decoration:none;font-weight:700}
+
+footer{background:#021820;color:#b8d3da;padding:22px 0;font-size:.9rem;text-align:center}
+footer p{margin:0}
+
+@media (min-width:560px){
+  .callpill span{display:inline}
+  .cards{grid-template-columns:1fr 1fr}
+  .swatches{grid-template-columns:repeat(4,1fr)}
+  .info{grid-template-columns:1fr 1.25fr}
+}
+@media (min-width:900px){
+  body{font-size:18px}
+  .hero .wrap{padding-top:96px;padding-bottom:150px}
+  .wave{height:100px}
+  .cards{grid-template-columns:repeat(4,1fr)}
+  .svc-grid{grid-template-columns:1.15fr .85fr;gap:56px;align-items:start}
+  .two{grid-template-columns:1fr 1fr;gap:64px}
+  .contact .two{grid-template-columns:.9fr 1.1fr}
+  .sw i{height:150px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Arturo's Pool Plastering, LLC home">
+      <svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><circle cx="19" cy="19" r="18" fill="#0b7f97"/><path d="M5 17c3.5-3 7-3 10.500 0s7 3 10.500 0 5-2.500 7-1M5 24c3.500-3 7-3 10.500 0s7 3 10.500 0 5-2.500 7-1" fill="none" stroke="#fff" stroke-width="2.600" stroke-linecap="round"/></svg>
+      <b>Arturo's Pool Plastering<small>Since 1993 · Pasadena, TX</small></b>
+    </a>
+    <a class="callpill" href="tel:+17134732058"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#1c1500" d="M6.600 10.800a15.100 15.100 0 0 0 6.600 6.600l2.200-2.200a1 1 0 0 1 1-.250 11.400 11.400 0 0 0 3.600.600 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.500a1 1 0 0 1 1 1c0 1.250.200 2.450.600 3.600a1 1 0 0 1-.250 1z"/></svg>Call <span>713-473-2058</span></a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Houston · Galveston · Beaumont, TX areas</p>
+    <h1>Experts in pool <em>resurfacing.</em></h1>
+    <p class="lead">Arturo's Pool Plastering, LLC is a family-owned swimming pool contractor specializing in plastering, renovations and repairs for residential and commercial pools.</p>
+    <div class="cta">
+      <a class="btn sun" href="tel:+17134732058">Call for a free estimate</a>
+      <a class="btn ghost" href="#services">See our services</a>
+    </div>
+    <p class="since">Family-owned since 1993 · Licensed and insured</p>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true"><path fill="#fbfaf6" d="M0 60c120-40 240-40 360 0s240 40 360 0 240-40 360 0 240 40 360 0v40H0z"/><path fill="#fbfaf6" opacity=".45" d="M0 44c120-34 240-34 360 0s240 34 360 0 240-34 360 0 240 34 360 0v56H0z"/></svg>
+</section>
+
+<section class="expect" aria-labelledby="expect-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">What you can expect</p>
+      <h2 id="expect-h">“When you expect the best.”</h2>
+    </div>
+    <div class="cards">
+      <div class="card"><span class="num">01</span><h3>One-stop solution</h3><p>Pool design, remodeling, renovations, re-plastering and maintenance, all from one company.</p></div>
+      <div class="card"><span class="num">02</span><h3>Free estimates</h3><p>Professional consultants give you the knowledge you need to upgrade, maintain or simply beautify your pool.</p></div>
+      <div class="card"><span class="num">03</span><h3>Hundreds of finishes</h3><p>Select from hundreds of diverse plaster finishes, tiles and cool decks.</p></div>
+      <div class="card"><span class="num">04</span><h3>Licensed and insured</h3><p>We guarantee fast work so you can hurry and enjoy your pool.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services" aria-labelledby="svc-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Our services</p>
+      <h2 id="svc-h">Everything your pool surface needs.</h2>
+    </div>
+    <div class="svc-grid">
+      <ul class="svc-list">
+        <li><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M2 10c3-3 6-3 9 0s6 3 9 0 3-2 4-2M2 17c3-3 6-3 9 0s6 3 9 0 3-2 4-2" fill="none" stroke="#18b6cf" stroke-width="2.400" stroke-linecap="round"/></svg><span>Re-plastering / re-surfacing</span></li>
+        <li><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M2 10c3-3 6-3 9 0s6 3 9 0 3-2 4-2M2 17c3-3 6-3 9 0s6 3 9 0 3-2 4-2" fill="none" stroke="#18b6cf" stroke-width="2.400" stroke-linecap="round"/></svg><span>Renovations / remodeling</span></li>
+        <li><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M2 10c3-3 6-3 9 0s6 3 9 0 3-2 4-2M2 17c3-3 6-3 9 0s6 3 9 0 3-2 4-2" fill="none" stroke="#18b6cf" stroke-width="2.400" stroke-linecap="round"/></svg><span>Tile &amp; coping</span></li>
+        <li><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M2 10c3-3 6-3 9 0s6 3 9 0 3-2 4-2M2 17c3-3 6-3 9 0s6 3 9 0 3-2 4-2" fill="none" stroke="#18b6cf" stroke-width="2.400" stroke-linecap="round"/></svg><span>Pool cleaning<small>Weekly or monthly maintenance</small></span></li>
+        <li><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M2 10c3-3 6-3 9 0s6 3 9 0 3-2 4-2M2 17c3-3 6-3 9 0s6 3 9 0 3-2 4-2" fill="none" stroke="#18b6cf" stroke-width="2.400" stroke-linecap="round"/></svg><span>Decks and cool decks</span></li>
+        <li><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M2 10c3-3 6-3 9 0s6 3 9 0 3-2 4-2M2 17c3-3 6-3 9 0s6 3 9 0 3-2 4-2" fill="none" stroke="#18b6cf" stroke-width="2.400" stroke-linecap="round"/></svg><span>Acid wash</span></li>
+        <li><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M2 10c3-3 6-3 9 0s6 3 9 0 3-2 4-2M2 17c3-3 6-3 9 0s6 3 9 0 3-2 4-2" fill="none" stroke="#18b6cf" stroke-width="2.400" stroke-linecap="round"/></svg><span>Pool repairs and leaks<small>Including underwater repairs</small></span></li>
+        <li><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M2 10c3-3 6-3 9 0s6 3 9 0 3-2 4-2M2 17c3-3 6-3 9 0s6 3 9 0 3-2 4-2" fill="none" stroke="#18b6cf" stroke-width="2.400" stroke-linecap="round"/></svg><span>Pool heater installation</span></li>
+      </ul>
+      <aside class="promise">
+        <h3>A complimentary inspection comes first.</h3>
+        <p>Our consultants assess your pool's surface, tile, coping, decking and equipment, then help you find the right match for you and your budget.</p>
+        <div class="row">
+          <div><span class="big">2–5</span><span>days for a typical pool remodel, weather permitting</span></div>
+          <div><span class="big">1 yr</span><span>warranty on materials and labor</span></div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="finishes" aria-labelledby="fin-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Re-plastering finishes</p>
+      <h2 id="fin-h">Pick the finish that reflects your style.</h2>
+    </div>
+    <div class="swatches">
+      <div class="sw pebble"><i></i><b>Pebble</b></div>
+      <div class="sw quartz"><i></i><b>Quartz</b></div>
+      <div class="sw bead"><i></i><b>Beadcrete</b></div>
+      <div class="sw plaster"><i></i><b>Traditional plaster</b></div>
+    </div>
+    <p class="fin-note">Swatches above are illustrations, not photos of the materials. Additions such as waterfalls, creative lighting, tile mosaics, slides or diving boards can turn a 20, 10 or 5 year old pool into something new.</p>
+  </div>
+</section>
+
+<section class="band" aria-label="Who we serve and where">
+  <div class="wrap two">
+    <div>
+      <p class="eyebrow">Residential to commercial</p>
+      <h2>Who we serve</h2>
+      <ul class="who">
+        <li>Homeowners</li><li>Apartment managers</li><li>Condominiums</li><li>Subdivisions</li><li>Management companies</li><li>Community pools</li><li>Homeowners associations</li><li>Hotels</li><li>School districts</li>
+      </ul>
+    </div>
+    <div>
+      <p class="eyebrow">Service area</p>
+      <h2>Cities and surrounding areas</h2>
+      <ul class="chips">
+        <li class="home">Pasadena</li><li>Houston</li><li>Galveston</li><li>Beaumont</li><li>Orange</li><li>Port Arthur</li><li>Nederland</li><li>Winnie</li><li>Mont Belvieu</li><li>Pearland</li><li>Friendswood</li><li>League City</li><li>Webster</li><li>Kingwood</li><li>Spring</li><li>Cypress</li><li>Victoria</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="about" aria-labelledby="about-h">
+  <div class="wrap two">
+    <p class="quote">A “Splash of Class” for your family or business.<small>Our family's commitment since 1993</small></p>
+    <div>
+      <h2 id="about-h" class="eyebrow" style="font-family:'Segoe UI',system-ui,sans-serif;color:#0b7f97;margin-bottom:12px">About Arturo's</h2>
+      <p>Arturo's Pool Plastering, LLC is a family-owned business that has been in operation since 1993, with more than 30 years of experience in pool replastering, remodeling and renovation.</p>
+      <p>Unlike companies that hire and lay off with the season, our employees work year long. Any time you call, the same trained crew handles every detail of your pool remodel.</p>
+      <p>From residential pools to Olympic-sized aquatic complexes and hotel pools with swim-up bars, our goal is exceptional customer service and a job well done.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="contact-h">
+  <div class="wrap two">
+    <div>
+      <p class="eyebrow">Free estimates on all services</p>
+      <h2 id="contact-h">Let's talk about your pool.</h2>
+      <p>Call to schedule an appointment with one of our consultants.</p>
+      <a class="bigtel" href="tel:+17134732058">713-473-2058</a>
+    </div>
+    <div class="info">
+      <div class="tile">
+        <h3>Our store front</h3>
+        <p>1903 S. Houston Rd.<br>Pasadena, TX 77502</p>
+      </div>
+      <div class="tile">
+        <h3>Hours</h3>
+        <table class="hours">
+          <tr><th scope="row">Mon – Fri</th><td>8:00 am – 7:00 pm</td></tr>
+          <tr><th scope="row">Saturday</th><td>9:00 am – 4:00 pm</td></tr>
+          <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap"><p>Demo concept. Not the live website of Arturo's Pool Plastering, LLC.</p></div>
+</footer>
+</body>
+</html>
