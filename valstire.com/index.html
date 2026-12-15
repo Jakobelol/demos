@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Val's Tire &amp; Mechanical LLC | 24 Hour Roadside Service, Houston</title>
+<meta name="description" content="24 hour roadside assistance in the Houston area: tires, jumpstarts, lockouts, and gas and diesel mechanics on duty around the clock.">
+<style>
+  :root{
+    --night:#0c1220; --night2:#141d31; --panel:#1b2640;
+    --amber:#ffb81c; --amber-d:#e09a00; --ink:#f4f6fa; --muted:#b9c2d3;
+    --red:#e2453c;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--night);color:var(--ink);
+    font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;line-height:1.55}
+  img{max-width:100%;display:block}
+  a{color:var(--amber)}
+  a:focus-visible,.btn:focus-visible{outline:3px solid #fff;outline-offset:3px;border-radius:6px}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+  /* top bar */
+  .bar{position:sticky;top:0;z-index:10;background:rgba(12,18,32,.96);border-bottom:3px solid var(--amber)}
+  .bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;letter-spacing:.02em;line-height:1.1}
+  .brand small{display:block;font-weight:600;font-size:.72rem;color:var(--amber);letter-spacing:.14em;text-transform:uppercase}
+  .bar-call{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:8px;
+    background:var(--amber);color:#111;font-weight:800;text-decoration:none;white-space:nowrap}
+  .bar-call span{display:none}
+  @media(min-width:560px){.bar-call span{display:inline}}
+
+  /* hero */
+  .hero{position:relative;overflow:hidden;
+    background:linear-gradient(180deg,rgba(12,18,32,.55) 0%,rgba(12,18,32,.82) 60%,var(--night) 100%),url(img/02.jpg) center/cover no-repeat;}
+  .hero .wrap{padding-top:56px;padding-bottom:64px}
+  .pill{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;
+    background:rgba(226,69,60,.18);border:1px solid var(--red);color:#ffd9d6;font-weight:700;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase}
+  .dot{width:9px;height:9px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px rgba(226,69,60,.3)}
+  h1{font-size:clamp(2.1rem,8vw,4rem);line-height:1.02;margin:18px 0 14px;font-weight:900;letter-spacing:-.01em;text-transform:uppercase}
+  h1 em{font-style:normal;color:var(--amber);display:block}
+  .lede{font-size:1.12rem;color:#e2e7f0;max-width:34em;margin:0 0 26px}
+  .ctas{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 24px;border-radius:10px;
+    font-weight:800;font-size:1.1rem;text-decoration:none}
+  .btn-call{background:var(--amber);color:#111;box-shadow:0 8px 24px rgba(255,184,28,.25)}
+  .btn-call:hover{background:var(--amber-d)}
+  .btn-ghost{border:2px solid #fff;color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.1)}
+  .btn svg{flex:none}
+
+  /* hazard strip */
+  .hazard{height:14px;background:repeating-linear-gradient(-45deg,var(--amber) 0 18px,#111 18px 36px)}
+
+  /* services */
+  section{padding:64px 0}
+  .kicker{color:var(--amber);font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.82rem;margin:0 0 6px}
+  h2{font-size:clamp(1.7rem,5vw,2.5rem);line-height:1.1;margin:0 0 14px;font-weight:900}
+  .intro{color:var(--muted);max-width:38em;margin:0 0 32px}
+  .grid{display:grid;gap:16px;grid-template-columns:1fr}
+  @media(min-width:620px){.grid{grid-template-columns:1fr 1fr}}
+  @media(min-width:960px){.grid{grid-template-columns:repeat(3,1fr)}}
+  .card{background:var(--panel);border-radius:14px;padding:22px;border-top:4px solid var(--amber);display:flex;flex-direction:column;gap:6px}
+  .card .ic{width:52px;height:52px;border-radius:12px;background:rgba(255,184,28,.12);display:grid;place-items:center;margin-bottom:6px}
+  .card h3{margin:0;font-size:1.25rem}
+  .card p{margin:0;color:var(--muted)}
+  .card.feature{background:linear-gradient(135deg,#25324f,#1b2640);border-top-color:var(--red)}
+
+  /* split with photo */
+  .split{background:var(--night2)}
+  .split .wrap{display:grid;gap:28px;align-items:center}
+  @media(min-width:860px){.split .wrap{grid-template-columns:1.1fr 1fr;gap:48px}}
+  .photo{border-radius:16px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.45);aspect-ratio:16/10}
+  .photo img{width:100%;height:100%;object-fit:cover}
+  .checks{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}
+  .checks li{display:flex;gap:12px;align-items:flex-start}
+  .checks li::before{content:"";flex:none;width:22px;height:22px;margin-top:2px;border-radius:50%;
+    background:var(--amber) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='%23111' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+  .quote{border-left:4px solid var(--amber);padding:6px 0 6px 16px;margin:24px 0 0;color:#e2e7f0}
+  .quote cite{display:block;margin-top:6px;color:var(--muted);font-style:normal;font-size:.95rem}
+
+  /* steps */
+  .steps{display:grid;gap:16px;grid-template-columns:1fr;counter-reset:s}
+  @media(min-width:760px){.steps{grid-template-columns:repeat(3,1fr)}}
+  .step{position:relative;padding:22px 22px 22px 76px;background:var(--panel);border-radius:14px;min-height:96px}
+  .step::before{counter-increment:s;content:counter(s);position:absolute;left:20px;top:20px;width:42px;height:42px;border-radius:50%;
+    background:var(--amber);color:#111;font-weight:900;font-size:1.3rem;display:grid;place-items:center}
+  .step h3{margin:0 0 4px;font-size:1.1rem}
+  .step p{margin:0;color:var(--muted)}
+
+  /* call band */
+  .band{background:var(--amber);color:#111;text-align:center}
+  .band h2{color:#111}
+  .band p{margin:0 0 22px;font-size:1.1rem}
+  .band .btn-call{background:#111;color:#fff;box-shadow:none}
+  .band .btn-call:hover{background:#000}
+  .band a:focus-visible{outline-color:#111}
+  .band .mail{display:inline-flex;align-items:center;min-height:44px;margin-top:14px;color:#111;font-weight:700}
+
+  footer{padding:32px 0 40px;color:var(--muted);font-size:.95rem;border-top:1px solid #26314a}
+  footer .wrap{display:grid;gap:8px}
+  footer strong{color:var(--ink)}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Val's Tire and Mechanical, back to top">
+      <svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="none" stroke="#ffb81c" stroke-width="5"/><circle cx="24" cy="24" r="9" fill="none" stroke="#ffb81c" stroke-width="4"/><g stroke="#ffb81c" stroke-width="3"><path d="M24 3v9M24 36v9M3 24h9M36 24h9"/></g></svg>
+      <span>VAL'S TIRE<small>&amp; Mechanical LLC</small></span>
+    </a>
+    <a class="bar-call" href="tel:+13466462934">
+      <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#111" d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z"/></svg>
+      <span>Call</span> 346-646-2934
+    </a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="h1" style="padding:0">
+    <div class="wrap">
+      <span class="pill"><span class="dot" aria-hidden="true"></span> On duty 24 hours</span>
+      <h1 id="h1">Flat tire? Dead battery?<em>Val comes to you.</em></h1>
+      <p class="lede">Val's Tire &amp; Mechanical is a 24 hour roadside service around Houston: tires, jumpstarts, lockouts, and gas and diesel mechanics on duty around the clock.</p>
+      <div class="ctas">
+        <a class="btn btn-call" href="tel:+13466462934">
+          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="#111" d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z"/></svg>
+          Call Val: 346-646-2934
+        </a>
+        <a class="btn btn-ghost" href="#services">What we fix</a>
+      </div>
+    </div>
+  </section>
+  <div class="hazard" aria-hidden="true"></div>
+
+  <section id="services" aria-labelledby="svc">
+    <div class="wrap">
+      <p class="kicker">Roadside &amp; mobile service</p>
+      <h2 id="svc">What we fix, wherever you're stuck</h2>
+      <p class="intro">Every job is quoted on the call. Prices vary with distance, tire size, the service and the time of day, so call for a free quote.</p>
+      <div class="grid">
+        <article class="card feature">
+          <div class="ic"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19" fill="none" stroke="#ffb81c" stroke-width="5"/><circle cx="24" cy="24" r="7" fill="#ffb81c"/></svg></div>
+          <h3>Roadside tire service</h3>
+          <p>Flat tire help where you are, day or night.</p>
+        </article>
+        <article class="card">
+          <div class="ic"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34l8-20h16l8 20z" fill="none" stroke="#ffb81c" stroke-width="4" stroke-linejoin="round"/><path d="M4 34h40" stroke="#ffb81c" stroke-width="4"/></svg></div>
+          <h3>Tire sales</h3>
+          <p>Need a replacement rather than a repair? Val sells tires too.</p>
+        </article>
+        <article class="card">
+          <div class="ic"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><path d="M26 4L10 28h12l-2 16 18-26H26z" fill="#ffb81c"/></svg></div>
+          <h3>Jumpstarts</h3>
+          <p>Battery gone flat? Get started and back on the road.</p>
+        </article>
+        <article class="card">
+          <div class="ic"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><circle cx="16" cy="24" r="9" fill="none" stroke="#ffb81c" stroke-width="4"/><path d="M25 24h19M38 24v7M32 24v5" stroke="#ffb81c" stroke-width="4" stroke-linecap="round"/></svg></div>
+          <h3>Lockouts</h3>
+          <p>Keys locked inside? Call and get back in your vehicle.</p>
+        </article>
+        <article class="card">
+          <div class="ic"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><path d="M30 6a10 10 0 00-9.5 13L6 33.5 14.5 42 29 27.5A10 10 0 0042 18l-6 6-7-1-1-7 6-6a10 10 0 00-4-4z" fill="none" stroke="#ffb81c" stroke-width="4" stroke-linejoin="round"/></svg></div>
+          <h3>Gas &amp; diesel diagnostics</h3>
+          <p>Gas and diesel mechanics on duty 24 hours to find out what's wrong.</p>
+        </article>
+        <article class="card">
+          <div class="ic"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19" fill="none" stroke="#ffb81c" stroke-width="4"/><path d="M24 13v12l8 5" stroke="#ffb81c" stroke-width="4" stroke-linecap="round" fill="none"/></svg></div>
+          <h3>After-hours calls</h3>
+          <p>Breakdowns don't keep office hours, and neither does Val.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="split" aria-labelledby="who">
+    <div class="wrap">
+      <div class="photo">
+        <img src="img/01.jpg" width="1200" height="675" loading="lazy" alt="At night, a black pickup with service lights parked behind a white charter bus, an air hose running to the bus's wheel">
+      </div>
+      <div>
+        <p class="kicker">Owner-operated</p>
+        <h2 id="who">One call, straight to Val</h2>
+        <p class="intro" style="margin-bottom:0">Val's is run by its owner, Valdemar Valdez. Call Val directly for a free quote or any information you need.</p>
+        <ul class="checks">
+          <li>On duty 24 hours for roadside calls</li>
+          <li>Mobile tire service, even on charter buses</li>
+          <li>Free quote over the phone before any work starts</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="how">
+    <div class="wrap">
+      <p class="kicker">How it works</p>
+      <h2 id="how">Back on the road in three steps</h2>
+      <div class="steps" style="margin-top:28px">
+        <div class="step"><h3>Call Val</h3><p>Tell him where you are and what happened.</p></div>
+        <div class="step"><h3>Get a free quote</h3><p>Price depends on distance, tire size and time of day.</p></div>
+        <div class="step"><h3>Val comes to you</h3><p>Mobile service comes to where you are.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="call">
+    <div class="wrap">
+      <h2 id="call">Stuck right now?</h2>
+      <p>Call Val any hour for tires, jumpstarts, lockouts and mechanics.</p>
+      <a class="btn btn-call" href="tel:+13466462934">Call 346-646-2934</a><br>
+      <a class="mail" href="mailto:valsmobiletire@gmail.com">or email valsmobiletire@gmail.com</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><strong>Val's Tire &amp; Mechanical LLC</strong> · 24 hour roadside service, Houston area</div>
+    <div><a href="tel:+13466462934">346-646-2934</a> · <a href="mailto:valsmobiletire@gmail.com">valsmobiletire@gmail.com</a></div>
+    <p style="margin:10px 0 0">Demo concept. Not the live website of Vals Tire And Mechanical llc.</p>
+  </div>
+</footer>
+</body>
+</html>
