@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tony TNT Locksmith | 24-hour locksmith in Pasadena and Baytown, TX</title>
+<meta name="description" content="Local, family-owned locksmith for home, business and car lockouts in Pasadena and Baytown, Texas. Open 24 hours every day.">
+<style>
+  :root{
+    --ink:#0d131f; --ink2:#161f31; --line:#2a3650;
+    --gold:#ffc21a; --gold-d:#8a5a00; --paper:#f6f3ec; --card:#ffffff;
+    --text:#1c2333; --muted:#4d566b; --red:#d8401f;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--text);background:var(--paper);line-height:1.55;font-size:17px}
+  h1,h2,h3{font-family:"Arial Black","Segoe UI",system-ui,sans-serif;font-weight:900;line-height:1.08;margin:0;letter-spacing:-.01em}
+  p{margin:0}
+  a{color:inherit}
+  a:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 6px var(--red);border-radius:6px}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+  /* top bar */
+  .top{background:var(--ink);color:#fff;border-bottom:1px solid var(--line)}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Arial Black","Segoe UI",sans-serif;font-weight:900;font-size:17px;letter-spacing:.02em;min-height:44px}
+  .brand svg{flex:none}
+  .brand b{color:var(--gold)}
+  .top-call{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:8px;background:var(--gold);color:#111;font-weight:800;text-decoration:none;font-size:15px;white-space:nowrap}
+
+  /* hero */
+  .hero{position:relative;background:var(--ink);color:#fff;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background:
+    radial-gradient(700px 380px at 85% 10%,rgba(255,194,26,.20),transparent 60%),
+    repeating-linear-gradient(135deg,rgba(255,255,255,.035) 0 2px,transparent 2px 22px)}
+  .hero .wrap{position:relative;padding-top:38px;padding-bottom:0;display:grid;gap:28px}
+  .tag{display:inline-flex;align-items:center;gap:8px;background:rgba(255,194,26,.14);border:1px solid rgba(255,194,26,.5);color:var(--gold);font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase;padding:7px 12px;border-radius:999px}
+  .dot{width:9px;height:9px;border-radius:50%;background:#5be37d;box-shadow:0 0 0 4px rgba(91,227,125,.22)}
+  .hero h1{font-size:clamp(38px,11vw,72px);margin:16px 0 14px}
+  .hero h1 span{color:var(--gold);display:block}
+  .lede{font-size:19px;color:#d5dbe8;max-width:34em}
+  .cta{display:flex;flex-direction:column;gap:12px;margin-top:24px}
+  .btn{display:flex;align-items:center;justify-content:center;gap:12px;min-height:64px;padding:12px 22px;border-radius:12px;text-decoration:none;font-weight:900;font-size:22px;font-family:"Arial Black","Segoe UI",sans-serif}
+  .btn-call{background:var(--gold);color:#111;box-shadow:0 6px 0 #a87400}
+  .btn-call small{display:block;font:700 13px "Segoe UI",system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+  .btn-ghost{min-height:52px;font-size:16px;font-family:inherit;font-weight:700;border:2px solid #56637f;color:#fff}
+  .keyart{justify-self:center;width:min(300px,78%);height:auto;display:block}
+  .hazard{height:14px;background:repeating-linear-gradient(135deg,var(--gold) 0 18px,#111 18px 36px)}
+
+  /* facts strip */
+  .facts{background:var(--ink2);color:#fff}
+  .facts ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr}
+  .facts li{padding:18px 14px;border-bottom:1px solid var(--line);border-right:1px solid var(--line)}
+  .facts li:nth-child(2n){border-right:0}
+  .facts strong{display:block;font-family:"Arial Black","Segoe UI",sans-serif;font-size:19px;color:var(--gold);line-height:1.15}
+  .facts span{font-size:14px;color:#c9d0de}
+
+  section{padding:56px 0}
+  .eyebrow{font-weight:800;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-d);margin-bottom:8px}
+  h2{font-size:clamp(28px,7vw,42px);margin-bottom:12px}
+  .sub{color:var(--muted);max-width:40em}
+
+  /* service cards */
+  .cards{display:grid;gap:16px;margin-top:28px}
+  .card{background:var(--card);border-radius:14px;padding:22px;border:1px solid #e2dccf;border-top:6px solid var(--ink);position:relative}
+  .card .num{position:absolute;top:16px;right:18px;font-family:"Arial Black",sans-serif;font-size:14px;color:#6b7386}
+  .ico{width:54px;height:54px;border-radius:12px;background:var(--gold);display:grid;place-items:center;margin-bottom:14px}
+  .card h3{font-size:21px;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:16px}
+  .card ul{margin:12px 0 0;padding:0;list-style:none;font-size:15px}
+  .card li{padding-left:22px;position:relative;margin-top:6px}
+  .card li::before{content:"";position:absolute;left:0;top:.45em;width:11px;height:6px;border-left:3px solid var(--gold-d);border-bottom:3px solid var(--gold-d);transform:rotate(-45deg)}
+
+  /* price band */
+  .price{background:var(--gold);color:#111}
+  .price .wrap{display:grid;gap:22px}
+  .price h2{margin-bottom:10px}
+  .price p{font-size:18px;max-width:36em}
+  .steps{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:s}
+  .steps li{counter-increment:s;background:#111;color:#fff;border-radius:12px;padding:14px 16px 14px 58px;position:relative;font-weight:600}
+  .steps li::before{content:counter(s);position:absolute;left:14px;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:50%;background:var(--gold);color:#111;display:grid;place-items:center;font-family:"Arial Black",sans-serif}
+
+  /* why */
+  .why{display:grid;gap:26px}
+  .why-list{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+  .why-list li{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid #e2dccf;border-radius:12px;padding:16px}
+  .why-list svg{flex:none;margin-top:2px}
+  .why-list strong{display:block;font-size:18px}
+  .why-list span{color:var(--muted);font-size:15.5px}
+  .licence{background:var(--ink);color:#fff;border-radius:16px;padding:26px;text-align:center;align-self:start}
+  .licence .lbl{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#c9d0de;font-weight:700}
+  .licence .no{font-family:"Arial Black","Segoe UI",sans-serif;font-size:clamp(28px,8vw,38px);color:var(--gold);margin:6px 0 10px;letter-spacing:.03em}
+  .licence p{color:#d5dbe8;font-size:15.5px}
+
+  /* faq */
+  .faq{background:#ece7db}
+  .qa{display:grid;gap:12px;margin-top:24px}
+  details{background:#fff;border-radius:12px;border:1px solid #dcd5c5}
+  summary{cursor:pointer;list-style:none;padding:16px 50px 16px 18px;font-weight:800;position:relative;min-height:56px;display:flex;align-items:center}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:26px;font-weight:400;color:var(--gold-d)}
+  details[open] summary::after{content:"\2212"}
+  summary:focus-visible{outline:3px solid var(--red);outline-offset:2px;border-radius:12px}
+  details p{padding:0 18px 18px;color:var(--muted)}
+
+  /* locations */
+  .loc{background:var(--ink);color:#fff}
+  .loc .eyebrow{color:var(--gold)}
+  .loc .sub{color:#c9d0de}
+  .places{display:grid;gap:16px;margin-top:26px}
+  .place{background:var(--ink2);border:1px solid var(--line);border-radius:14px;padding:22px}
+  .place h3{font-size:22px;color:var(--gold);margin-bottom:6px}
+  .place address{font-style:normal;font-size:18px;line-height:1.4}
+  .place .hrs{margin-top:12px;color:#c9d0de;font-size:15px}
+  .bigcall{margin-top:30px;text-align:center}
+  .bigcall .btn{max-width:460px;margin:0 auto}
+  .bigcall p{margin-top:14px;color:#c9d0de;font-size:15px}
+
+  footer{background:#070b13;color:#b9c1d1;padding:26px 0 96px;font-size:14.5px;text-align:center}
+  footer p+p{margin-top:6px}
+
+  /* sticky call on phones */
+  .sticky{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--ink);padding:10px 14px;border-top:3px solid var(--gold)}
+  .sticky a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:50px;border-radius:10px;background:var(--gold);color:#111;font-weight:900;font-size:18px;text-decoration:none}
+
+  @media (min-width:760px){
+    body{font-size:18px}
+    .hero .wrap{grid-template-columns:1.25fr .75fr;align-items:center;padding-top:64px;padding-bottom:30px}
+    .cta{flex-direction:row;align-items:center}
+    .btn-call{padding:12px 30px}
+    .btn-ghost{min-height:64px}
+    .keyart{width:100%;max-width:330px}
+    .facts ul{grid-template-columns:repeat(4,1fr)}
+    .facts li{border-bottom:0;padding:22px 18px}
+    .facts li:nth-child(2n){border-right:1px solid var(--line)}
+    .facts li:last-child{border-right:0}
+    section{padding:80px 0}
+    .cards{grid-template-columns:repeat(3,1fr)}
+    .price .wrap{grid-template-columns:1fr 1fr;align-items:center;gap:48px}
+    .why{grid-template-columns:1.4fr 1fr;gap:40px}
+    .qa{grid-template-columns:1fr 1fr;align-items:start}
+    .places{grid-template-columns:1fr 1fr}
+    .sticky{display:none}
+    footer{padding-bottom:26px}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Tony TNT Locksmith, top of page">
+      <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#ffc21a"/><circle cx="12" cy="16" r="5.2" fill="none" stroke="#111" stroke-width="3"/><path d="M17 16h10M23 16v4M27 16v3" stroke="#111" stroke-width="3" stroke-linecap="round"/></svg>
+      <span>TONY <b>TNT</b> LOCKSMITH</span>
+    </a>
+    <a class="top-call" href="tel:+17132314768">Call now</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <p class="tag"><span class="dot"></span> Open 24 hours, every day</p>
+        <h1>Locked out? <span>We're here to help.</span></h1>
+        <p class="lede">Tony TNT Locksmith is a local, family-owned locksmith for home, business and car lockouts in Pasadena and Baytown, Texas. Day or night.</p>
+        <div class="cta">
+          <a class="btn btn-call" href="tel:+17132314768">
+            <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path fill="#111" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+            <span><small>Call for lockout help</small>(713) 231-4768</span>
+          </a>
+          <a class="btn btn-ghost" href="#services">What we unlock</a>
+        </div>
+      </div>
+      <svg class="keyart" viewBox="0 0 300 260" role="img" aria-label="Drawing of a door lock with a key turning in it">
+        <rect x="70" y="10" width="160" height="240" rx="26" fill="#161f31" stroke="#ffc21a" stroke-width="4"/>
+        <circle cx="150" cy="92" r="46" fill="#0d131f" stroke="#56637f" stroke-width="4"/>
+        <circle cx="150" cy="92" r="20" fill="#ffc21a"/>
+        <rect x="144" y="92" width="12" height="40" rx="4" fill="#ffc21a"/>
+        <g transform="rotate(-18 150 195)">
+          <circle cx="92" cy="195" r="26" fill="none" stroke="#ffc21a" stroke-width="10"/>
+          <path d="M118 195h110M196 195v20M216 195v15" stroke="#ffc21a" stroke-width="10" stroke-linecap="round" fill="none"/>
+        </g>
+        <g stroke="#5be37d" stroke-width="5" stroke-linecap="round"><path d="M248 60l22-12M252 88h26M248 116l22 12"/></g>
+      </svg>
+    </div>
+    <div class="hazard" aria-hidden="true"></div>
+  </div>
+
+  <div class="facts">
+    <div class="wrap">
+      <ul>
+        <li><strong>24 hours</strong><span>Monday to Sunday</span></li>
+        <li><strong>Family-owned</strong><span>A local business</span></li>
+        <li><strong>Licensed</strong><span>Texas licence B04147501</span></li>
+        <li><strong>Price first</strong><span>Quoted before work starts</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <p class="eyebrow">What we unlock</p>
+      <h2>Home, business or car. One call.</h2>
+      <p class="sub">Careful entry methods designed to protect your door, your lock and your paint.</p>
+
+      <div class="cards">
+        <article class="card">
+          <span class="num">01</span>
+          <div class="ico"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" fill="#111"/></svg></div>
+          <h3>Home lockouts</h3>
+          <p>Locked out of your home? Our emergency lockout service gets you back inside quickly.</p>
+          <ul>
+            <li>Careful, non-destructive entry wherever possible</li>
+            <li>Available weekends and holidays</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <div class="ico"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11l1.6-4.5A2 2 0 0 1 8.5 5h7a2 2 0 0 1 1.9 1.5L19 11a2 2 0 0 1 2 2v4h-2a2 2 0 0 1-4 0H9a2 2 0 0 1-4 0H3v-4a2 2 0 0 1 2-2zm2.2 0h9.6l-1.1-3.3a.5.5 0 0 0-.5-.2H8.8a.5.5 0 0 0-.5.3z" fill="#111"/></svg></div>
+          <h3>Car lockouts</h3>
+          <p>Keys locked in the car, or lost entirely? We come to your location and get you back on the road.</p>
+          <ul>
+            <li>We come to you</li>
+            <li>Entry methods that protect doors, locks and paint</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <div class="ico"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v4h4a1 1 0 0 1 1 1v11h-6v-4h-4v4zm3-13v2h2V8zm4 0v2h2V8zm-4 4v2h2v-2zm4 0v2h2v-2zm5 0v2h2v-2z" fill="#111"/></svg></div>
+          <h3>Business and commercial</h3>
+          <p>Offices, storefronts, warehouses and fleets. Fast response so your operation keeps moving.</p>
+          <ul>
+            <li>Locked out of business premises</li>
+            <li>Commercial lock changes, repairs and installs</li>
+            <li>Master key systems and access control</li>
+            <li>Commercial truck and fleet lockouts</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="price">
+    <div class="wrap">
+      <div>
+        <h2>You hear the price before we start.</h2>
+        <p>The cost depends on the job, the lock and the time of the call. We explain it up front, so there are no surprises at your door.</p>
+      </div>
+      <ol class="steps">
+        <li>Call and tell us where you are and what you're locked out of.</li>
+        <li>We give you a clear quote and an estimated arrival time.</li>
+        <li>A technician comes to you and gets you back in.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap why">
+      <div>
+        <p class="eyebrow">Why Tony TNT Locksmith</p>
+        <h2>Safe access. Straight answers.</h2>
+        <ul class="why-list">
+          <li>
+            <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#ffc21a"/><path d="M12 6v6l4 2" stroke="#111" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
+            <div><strong>Fast, safe service</strong><span>Dependable help for residential and commercial lockouts, day or night.</span></div>
+          </li>
+          <li>
+            <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#ffc21a"/><path d="M7 9h10v6h-5l-3 2.5V15H7z" fill="#111"/></svg>
+            <div><strong>Clear, honest communication</strong><span>Careful work and clear communication from the first call to restored access.</span></div>
+          </li>
+          <li>
+            <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#ffc21a"/><path d="M6.5 12l5.5-4.5 5.5 4.5v5h-4v-3h-3v3h-4z" fill="#111"/></svg>
+            <div><strong>Local and family-owned</strong><span>Based in Pasadena and Baytown, Texas.</span></div>
+          </li>
+        </ul>
+      </div>
+      <aside class="licence" aria-label="Licence">
+        <p class="lbl">Texas locksmith licence</p>
+        <p class="no">B04147501</p>
+        <p>Licensed locksmith service for Pasadena and Baytown, Texas.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="wrap">
+      <p class="eyebrow">Quick answers</p>
+      <h2>Before you call</h2>
+      <div class="qa">
+        <details>
+          <summary>How fast can you get here?</summary>
+          <p>Arrival time depends on your location and current demand. Call and we will give you an estimated arrival time before sending a technician.</p>
+        </details>
+        <details>
+          <summary>Are you really open 24/7?</summary>
+          <p>Yes. Day or night, including weekends and holidays, for home, business and car lockouts.</p>
+        </details>
+        <details>
+          <summary>How much will it cost?</summary>
+          <p>Cost varies by job type, lock hardware and time of call. Ask us for a clear quote over the phone before work begins.</p>
+        </details>
+        <details>
+          <summary>Can you unlock my car?</summary>
+          <p>Yes. Our technicians handle vehicle lockouts using non-destructive entry methods designed to protect your doors, locks and paint.</p>
+        </details>
+        <details>
+          <summary>When should a business change its locks?</summary>
+          <p>Consider a commercial lock change after staff turnover, lost keys, a break-in, or when moving into a new office or facility.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="loc" id="contact">
+    <div class="wrap">
+      <p class="eyebrow">Where to find us</p>
+      <h2>Pasadena and Baytown, Texas</h2>
+      <p class="sub">Stranded outside your property or store? Call our technicians for reliable locksmith help.</p>
+      <div class="places">
+        <div class="place">
+          <h3>Pasadena</h3>
+          <address>1712 Shaver St<br>Pasadena, TX 77502</address>
+          <p class="hrs">Monday to Sunday: 24 hours</p>
+        </div>
+        <div class="place">
+          <h3>Baytown</h3>
+          <address>2304 Garth Road<br>Baytown, TX 77520</address>
+          <p class="hrs">Monday to Sunday: 24 hours</p>
+        </div>
+      </div>
+      <div class="bigcall">
+        <a class="btn btn-call" href="tel:+17132314768">
+          <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path fill="#111" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+          <span>(713) 231-4768</span>
+        </a>
+        <p>Open 24 hours every day.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Tony TNT Locksmith · Texas locksmith licence B04147501</p>
+    <p>Demo concept. Not the live website of Tony TNT Locksmith.</p>
+  </div>
+</footer>
+
+<div class="sticky">
+  <a href="tel:+17132314768">Call (713) 231-4768</a>
+</div>
+
+</body>
+</html>
