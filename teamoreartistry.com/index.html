@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TeA'more | Tea house and bakery in Pasadena</title>
+<meta name="description" content="TeA'more, a tea house and bakery in Pasadena. Call (832) 429-3373.">
+<style>
+  :root {
+    --leaf: #1f3a2d;
+    --leaf-deep: #15281f;
+    --cream: #f8f2e4;
+    --paper: #fffaf0;
+    --rose: #a8432f;
+    --rose-dark: #8a3524;
+    --honey: #e9b96a;
+    --ink: #24261f;
+    --soft: #55594d;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    font-family: Georgia, "Palatino Linotype", "Book Antiqua", serif;
+    color: var(--ink);
+    background: var(--cream);
+    line-height: 1.6;
+    font-size: 18px;
+  }
+  a { color: inherit; }
+  a:focus-visible { outline: 3px solid var(--honey); outline-offset: 3px; border-radius: 6px; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 22px; }
+
+  /* header */
+  .top { background: var(--leaf-deep); color: var(--cream); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 60px; }
+  .mark { font-size: 1.35rem; letter-spacing: .04em; text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
+  .mark em { font-style: italic; color: var(--honey); }
+  .top-call {
+    font-family: "Segoe UI", system-ui, sans-serif; font-size: .95rem; font-weight: 600;
+    text-decoration: none; border: 1.5px solid var(--honey); color: var(--cream);
+    padding: 0 16px; border-radius: 999px; min-height: 44px; display: inline-flex; align-items: center; white-space: nowrap;
+  }
+
+  /* hero */
+  .hero {
+    background:
+      radial-gradient(circle at 85% 15%, rgba(233,185,106,.22), transparent 45%),
+      radial-gradient(circle at 10% 90%, rgba(233,185,106,.12), transparent 40%),
+      linear-gradient(160deg, var(--leaf) 0%, var(--leaf-deep) 100%);
+    color: var(--cream);
+    padding: 54px 0 70px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero .wrap { display: grid; gap: 34px; align-items: center; }
+  .kicker {
+    font-family: "Segoe UI", system-ui, sans-serif; text-transform: uppercase; letter-spacing: .22em;
+    font-size: .78rem; color: var(--honey); margin: 0 0 14px;
+  }
+  h1 { font-size: clamp(3.2rem, 15vw, 6rem); line-height: .95; margin: 0 0 18px; font-weight: 400; letter-spacing: -.01em; }
+  h1 em { color: var(--honey); font-style: italic; }
+  .lede { font-size: 1.2rem; max-width: 30ch; margin: 0 0 28px; color: #efe7d3; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 12px; min-height: 58px; padding: 0 28px;
+    background: var(--rose); color: #fff; text-decoration: none; border-radius: 999px;
+    font-family: "Segoe UI", system-ui, sans-serif; font-weight: 700; font-size: 1.12rem;
+    box-shadow: 0 8px 22px rgba(0,0,0,.28);
+  }
+  .btn:hover { background: var(--rose-dark); }
+  .btn svg { width: 22px; height: 22px; flex: none; }
+  .cup { width: min(72vw, 330px); margin: 0 auto; display: block; }
+  .steam path { animation: rise 5s ease-in-out infinite; }
+  .steam path:nth-child(2) { animation-delay: 1.2s; }
+  .steam path:nth-child(3) { animation-delay: 2.4s; }
+  @keyframes rise { 0%,100% { opacity: .35; transform: translateY(4px); } 50% { opacity: .9; transform: translateY(-4px); } }
+  @media (prefers-reduced-motion: reduce) { .steam path { animation: none; opacity: .7; } }
+
+  /* scallop edge */
+  .scallop { height: 22px; background: radial-gradient(circle at 16px 0, var(--leaf-deep) 15px, transparent 16px) repeat-x; background-size: 32px 22px; margin-top: -1px; }
+
+  /* three things */
+  .trio { padding: 48px 0 20px; }
+  h2 { font-weight: 400; font-size: clamp(1.8rem, 6vw, 2.5rem); line-height: 1.15; margin: 0 0 10px; }
+  .sub { color: var(--soft); margin: 0 0 28px; max-width: 46ch; }
+  .cards { display: grid; gap: 16px; }
+  .card {
+    background: var(--paper); border: 1px solid #e4d9bf; border-radius: 18px; padding: 24px 22px;
+    display: grid; grid-template-columns: 54px 1fr; gap: 16px; align-items: start;
+  }
+  .card svg { width: 54px; height: 54px; }
+  .card h3 { margin: 0 0 4px; font-size: 1.25rem; font-weight: 400; }
+  .card p { margin: 0; color: var(--soft); font-size: 1rem; }
+
+  /* visit */
+  .visit { padding: 44px 0 60px; }
+  .ticket {
+    background: var(--leaf); color: var(--cream); border-radius: 24px; overflow: hidden;
+    display: grid;
+  }
+  .ticket > div { padding: 30px 24px; }
+  .ticket .call { background: var(--honey); color: var(--leaf-deep); }
+  .ticket h2 { margin-bottom: 18px; }
+  dl { margin: 0; display: grid; gap: 18px; }
+  dt { font-family: "Segoe UI", system-ui, sans-serif; text-transform: uppercase; letter-spacing: .18em; font-size: .74rem; color: var(--honey); }
+  dd { margin: 4px 0 0; font-size: 1.15rem; }
+  .todo { border-bottom: 1px dashed rgba(248,242,228,.6); }
+  .call p { margin: 0 0 6px; font-size: 1.05rem; }
+  .big-tel {
+    display: inline-flex; align-items: center; min-height: 56px; font-size: clamp(1.9rem, 8.5vw, 2.6rem);
+    text-decoration: none; color: var(--leaf-deep); font-weight: 700; letter-spacing: -.01em; white-space: nowrap;
+  }
+  .big-tel:focus-visible { outline-color: var(--leaf-deep); }
+  .call small { display: block; font-family: "Segoe UI", system-ui, sans-serif; font-size: .92rem; margin-top: 8px; }
+
+  footer { background: var(--leaf-deep); color: #e6dfcc; text-align: center; padding: 28px 22px; font-family: "Segoe UI", system-ui, sans-serif; font-size: .92rem; }
+  footer p { margin: 0; }
+
+  @media (min-width: 760px) {
+    body { font-size: 19px; }
+    .hero { padding: 84px 0 104px; }
+    .hero .wrap { grid-template-columns: 1.15fr .85fr; }
+    .cards { grid-template-columns: repeat(3, 1fr); }
+    .card { grid-template-columns: 1fr; }
+    .trio { padding-top: 70px; }
+    .ticket { grid-template-columns: 1.2fr 1fr; }
+    .ticket > div { padding: 44px 40px; }
+    .call { display: flex; flex-direction: column; justify-content: center; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="TeA'more, top of page">TeA'<em>more</em></a>
+    <a class="top-call" href="tel:+18324293373">Call (832) 429-3373</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="kicker">Tea house &amp; bakery · Pasadena</p>
+        <h1>TeA'<em>more</em></h1>
+        <p class="lede">A pot of tea and something fresh from the bakery, here in Pasadena.</p>
+        <a class="btn" href="tel:+18324293373">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+          Call (832) 429-3373
+        </a>
+      </div>
+      <svg class="cup" viewBox="0 0 300 260" role="img" aria-label="Drawing of a steaming cup of tea on a saucer">
+        <g class="steam" fill="none" stroke="#e9b96a" stroke-width="5" stroke-linecap="round">
+          <path d="M112 78c-14-16 14-26 0-44"/>
+          <path d="M150 70c-14-18 14-30 0-50"/>
+          <path d="M188 78c-14-16 14-26 0-44"/>
+        </g>
+        <path d="M62 104h176v38a88 78 0 0 1-176 0z" fill="#f8f2e4"/>
+        <ellipse cx="150" cy="104" rx="88" ry="15" fill="#fffaf0"/>
+        <ellipse cx="150" cy="105" rx="74" ry="10" fill="#a8432f"/>
+        <path d="M238 118c34-6 44 34 4 46" fill="none" stroke="#f8f2e4" stroke-width="12" stroke-linecap="round"/>
+        <path d="M96 150c6 24 24 40 48 46" fill="none" stroke="#e4d9bf" stroke-width="5" stroke-linecap="round"/>
+        <ellipse cx="150" cy="232" rx="118" ry="16" fill="#e9b96a"/>
+        <ellipse cx="150" cy="228" rx="78" ry="9" fill="#15281f" opacity=".35"/>
+      </svg>
+    </div>
+  </section>
+  <div class="scallop" aria-hidden="true"></div>
+
+  <section class="trio">
+    <div class="wrap">
+      <h2>Come in, sit down, stay a while.</h2>
+      <p class="sub">Tea and fresh bakes in Pasadena. Call ahead and we will tell you what is on today.</p>
+      <div class="cards">
+        <div class="card">
+          <svg viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="27" fill="#e9b96a"/><path d="M15 23h20v6a10 9 0 0 1-20 0z" fill="#1f3a2d"/><path d="M35 25c7-1 8 7 0 8" fill="none" stroke="#1f3a2d" stroke-width="3"/><path d="M12 41h28" stroke="#1f3a2d" stroke-width="3" stroke-linecap="round"/></svg>
+          <div><h3>Tea</h3><p>Call and ask what is being poured today.</p></div>
+        </div>
+        <div class="card">
+          <svg viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="27" fill="#a8432f"/><path d="M13 30a14 9 0 0 1 28 0v8H13z" fill="#fffaf0"/><path d="M20 26l2 4M27 24v5M34 26l-2 4" stroke="#a8432f" stroke-width="2.5" stroke-linecap="round"/></svg>
+          <div><h3>Bakery</h3><p>Fresh bakes from the counter. Ring ahead to ask what is out.</p></div>
+        </div>
+        <div class="card">
+          <svg viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="27" fill="#1f3a2d"/><path d="M27 12c-7 0-12 5-12 11 0 8 12 19 12 19s12-11 12-19c0-6-5-11-12-11z" fill="#e9b96a"/><circle cx="27" cy="23" r="4.5" fill="#1f3a2d"/></svg>
+          <div><h3>Pasadena</h3><p>A local, independent tea house. Find us in Pasadena.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <div class="ticket">
+        <div>
+          <h2 id="visit-h">Visit us</h2>
+          <dl>
+            <div><dt>Where</dt><dd><span class="todo">[Your address]</span>, Pasadena</dd></div>
+            <div><dt>Open</dt><dd><span class="todo">[Your opening hours]</span></dd></div>
+          </dl>
+        </div>
+        <div class="call">
+          <p>Questions, orders, or just checking we are open?</p>
+          <a class="big-tel" href="tel:+18324293373">(832) 429-3373</a>
+          <small>Tap to call TeA'more</small>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Demo concept. Not the live website of TeA'more.</p>
+</footer>
+
+</body>
+</html>
