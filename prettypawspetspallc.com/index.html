@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pretty Paws Pet Spa | Low-stress dog grooming in Cypress, TX</title>
+<meta name="description" content="Dog grooming in Cypress, Texas. Haircuts, doodle cuts, bath and brush, with prices shown. Open Tuesday to Saturday, 8 am to 5 pm.">
+<style>
+  :root{
+    --teal:#1f6f86; --teal-d:#154f60; --sky:#dff1f6; --blush:#fbe3ec; --pink:#b8336a;
+    --cream:#fbf8f4; --ink:#22303a; --muted:#52626d; --line:#e4dcd3; --white:#fff;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;font-size:17px;line-height:1.6}
+  h1,h2,h3{font-family:Georgia,"Palatino Linotype","Book Antiqua",serif;font-weight:400;line-height:1.15;margin:0;color:var(--teal-d)}
+  p{margin:0}
+  a{color:var(--teal-d)}
+  a:focus-visible,summary:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:8px}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  .caps{font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--pink)}
+
+  /* notice */
+  .notice{background:var(--teal-d);color:#fff;font-size:14.5px;text-align:center;padding:10px 16px}
+  .notice strong{color:#ffd9e6}
+
+  /* hero */
+  .hero{background:
+      radial-gradient(520px 320px at 100% 0,var(--blush),transparent 70%),
+      radial-gradient(480px 320px at 0 100%,var(--sky),transparent 70%),var(--cream);
+    padding:34px 0 46px}
+  .hero .wrap{display:grid;gap:26px;text-align:center}
+  .logo{width:min(250px,66%);height:auto;margin:0 auto;display:block}
+  .hero h1{font-size:clamp(34px,9.6vw,58px);letter-spacing:-.01em}
+  .hero h1 em{font-style:italic;color:var(--pink)}
+  .lede{font-size:19px;color:var(--muted);max-width:30em;margin:14px auto 0}
+  .cta{display:grid;gap:12px;margin-top:24px}
+  .btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:10px 24px;border-radius:999px;text-decoration:none;font-weight:700;font-size:18px}
+  .btn-main{background:var(--teal);color:#fff;box-shadow:0 10px 22px -10px rgba(21,79,96,.7)}
+  .btn-soft{background:#fff;color:var(--teal-d);border:2px solid var(--teal)}
+  .open{margin-top:16px;font-size:15px;color:var(--muted)}
+  .open b{color:var(--ink)}
+
+  /* promise band */
+  .promise{background:var(--teal);color:#fff;padding:34px 0}
+  .promise .wrap{display:grid;gap:8px;text-align:center}
+  .promise blockquote{margin:0;font-family:Georgia,serif;font-style:italic;font-size:clamp(22px,6vw,32px);line-height:1.3}
+  .promise p{font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:#d6eef4}
+
+  section{padding:56px 0}
+  .head{text-align:center;margin-bottom:28px}
+  .head h2{font-size:clamp(28px,7.4vw,40px);margin-top:8px}
+  .head p.sub{color:var(--muted);max-width:34em;margin:10px auto 0}
+
+  /* every groom includes */
+  .incl{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;list-style:none;margin:0;padding:0}
+  .incl li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:15px;display:flex;align-items:center;gap:8px}
+  .incl li::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--pink);flex:none}
+
+  /* menu */
+  .menu{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .groups{display:grid;gap:18px}
+  .group{border:1px solid var(--line);border-radius:18px;padding:22px 20px;background:var(--cream)}
+  .group h3{font-size:24px;display:flex;align-items:center;gap:12px;margin-bottom:6px}
+  .group h3 svg{flex:none}
+  .group .gets{font-size:14.5px;color:var(--muted);margin-bottom:10px}
+  .row{display:flex;align-items:baseline;gap:10px;padding:12px 0;border-top:1px dashed #cfc5ba}
+  .row .n{font-weight:600}
+  .row .n small{display:block;font-weight:400;color:var(--muted);font-size:14px}
+  .row .dots{flex:1}
+  .row .p{font-family:Georgia,serif;font-size:19px;color:var(--teal-d);white-space:nowrap;text-align:right}
+  .row .p small{display:block;font:400 12.5px "Segoe UI",system-ui,sans-serif;color:var(--muted)}
+  .group.express{background:var(--blush);border-color:#f0c3d3}
+  .menu-note{margin-top:22px;text-align:center;color:var(--muted);font-size:15px;max-width:40em;margin-left:auto;margin-right:auto}
+
+  /* before your visit */
+  .visit .cards{display:grid;gap:14px}
+  .vcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;gap:14px;align-items:flex-start}
+  .vcard .num{flex:none;width:40px;height:40px;border-radius:50%;background:var(--sky);color:var(--teal-d);display:grid;place-items:center;font-family:Georgia,serif;font-size:20px}
+  .vcard h3{font-size:20px;margin-bottom:4px}
+  .vcard p{color:var(--muted);font-size:15.5px}
+  details{margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:16px}
+  summary{cursor:pointer;padding:16px 20px;font-weight:700;min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none;color:var(--teal-d)}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-size:24px;font-weight:400;color:var(--pink)}
+  details[open] summary::after{content:"\2212"}
+  details ul{margin:0;padding:0 20px 18px 38px;color:var(--muted);font-size:15.5px}
+  details li{margin-top:8px}
+
+  /* find us */
+  .find{background:var(--sky)}
+  .find .grid{display:grid;gap:18px}
+  .panel{background:#fff;border-radius:18px;padding:24px 22px;border:1px solid #c9e3ea}
+  .panel h3{font-size:22px;margin-bottom:10px}
+  address{font-style:normal;font-size:18px;line-height:1.45}
+  .move{margin-top:14px;background:var(--blush);border-radius:12px;padding:12px 14px;font-size:15px}
+  .move b{color:var(--pink)}
+  table{width:100%;border-collapse:collapse;font-size:16px}
+  th,td{text-align:left;padding:8px 0;border-bottom:1px solid var(--line);font-weight:400}
+  td{text-align:right}
+  tr.closed td,tr.closed th{color:#6a7780}
+  .contact{display:grid;gap:10px;margin-top:16px}
+  .contact a{display:flex;align-items:center;gap:10px;min-height:48px;font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+  .contact svg{flex:none}
+
+  footer{background:var(--teal-d);color:#d6eef4;text-align:center;font-size:14.5px;padding:26px 0}
+  footer p+p{margin-top:6px}
+
+  @media (min-width:780px){
+    body{font-size:18px}
+    .hero{padding:60px 0 70px}
+    .hero .wrap{grid-template-columns:.8fr 1.2fr;align-items:center;text-align:left;gap:50px}
+    .logo{width:100%;max-width:360px}
+    .lede{margin-left:0}
+    .cta{grid-template-columns:auto auto;justify-content:start}
+    section{padding:80px 0}
+    .groups{grid-template-columns:1fr 1fr}
+    .group.express{grid-column:1 / -1;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+    .group.express .row{border-top:0}
+    .visit .cards{grid-template-columns:repeat(3,1fr)}
+    .find .grid{grid-template-columns:1fr 1fr}
+  }
+</style>
+</head>
+<body>
+
+<p class="notice"><strong>Moving in January 2027</strong> to 12215 Heatherwick Dr, Cypress TX 77429</p>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="logo" src="img/logo.png" width="520" height="453" alt="Pretty Paws Pet Spa logo: a long-haired white dog with a pink bow and a small tan dog above a silver name plate">
+    <div>
+      <p class="caps">Dog grooming · Cypress, Texas</p>
+      <h1>Treating your pet as if it was <em>our own.</em></h1>
+      <p class="lede">Pretty Paws Pet Spa is a low-stress grooming spa for haircuts, doodle cuts, and bath and brush.</p>
+      <div class="cta">
+        <a class="btn btn-main" href="tel:+12812107519">
+          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+          Call (281) 210-7519
+        </a>
+        <a class="btn btn-soft" href="#menu">See services and prices</a>
+      </div>
+      <p class="open"><b>Open Tuesday to Saturday</b>, 8:00 am to 5:00 pm</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="promise">
+    <div class="wrap">
+      <blockquote>If any part of the groom is too stressful for your dog, we stop.</blockquote>
+      <p>Low stress environment</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="head">
+        <p class="caps">In every groom</p>
+        <h2>The full spa treatment, as standard</h2>
+      </div>
+      <ul class="incl">
+        <li>Luxury shampoo</li>
+        <li>Conditioner</li>
+        <li>Ear cleaning</li>
+        <li>Nails cut and filed</li>
+        <li>Anal gland expression</li>
+        <li>Haircut of your choice, on haircut services</li>
+        <li>Brush out or de-shed, on bath and brush</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="wrap">
+      <div class="head">
+        <p class="caps">Service menu</p>
+        <h2>Services and prices</h2>
+        <p class="sub">Prices are starting prices plus tax, and may vary with the size, coat condition and temperament of your pet.</p>
+      </div>
+
+      <div class="groups">
+        <div class="group express">
+          <div>
+            <h3>
+              <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#b8336a"/><path d="M18.5 7l-8 11h6l-1.5 9 8.500-12h-6z" fill="#fff"/></svg>
+              Express Service
+            </h3>
+            <p class="gets">Your dog gets groomed start to finish, no waiting.</p>
+          </div>
+          <div class="row"><span class="n">Express groom<small>2 hrs</small></span><span class="dots"></span><span class="p">$125.00<small>plus tax</small></span></div>
+        </div>
+
+        <div class="group">
+          <h3>
+            <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#1f6f86"/><g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="11.500" cy="22.500" r="3"/><circle cx="22.500" cy="22.500" r="3"/><path d="M13.500 20.500L23 8M20.500 20.500L11 8"/></g></svg>
+            Haircut and Bath
+          </h3>
+          <p class="gets">Haircut of choice with the full spa treatment.</p>
+          <div class="row"><span class="n">0 to 19 lbs</span><span class="dots"></span><span class="p">from $78<small>plus tax</small></span></div>
+          <div class="row"><span class="n">20 to 30 lbs</span><span class="dots"></span><span class="p">from $83<small>plus tax</small></span></div>
+        </div>
+
+        <div class="group">
+          <h3>
+            <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#1f6f86"/><g fill="#fff"><circle cx="11" cy="14" r="3.600"/><circle cx="17" cy="11" r="4"/><circle cx="23" cy="14" r="3.600"/><ellipse cx="17" cy="20" rx="7" ry="5.500"/></g></svg>
+            Doodle Haircut
+          </h3>
+          <p class="gets">A haircut service priced for doodle coats.</p>
+          <div class="row"><span class="n">0 to 19 lbs<small>Includes oral care spray and teeth brushing</small></span><span class="dots"></span><span class="p">from $85<small>plus tax</small></span></div>
+          <div class="row"><span class="n">20 to 30 lbs</span><span class="dots"></span><span class="p">from $100<small>plus tax</small></span></div>
+        </div>
+
+        <div class="group">
+          <h3>
+            <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#1f6f86"/><path d="M8 17h18v2a7 7 0 0 1-7 7h-4a7 7 0 0 1-7-7z" fill="#fff"/><circle cx="13" cy="11" r="2" fill="#fff"/><circle cx="18" cy="8.500" r="1.500" fill="#fff"/><circle cx="22" cy="12" r="2.200" fill="#fff"/></svg>
+            Bath and Brush, smooth coat
+          </h3>
+          <p class="gets">Bath, brush out or de-shed.</p>
+          <div class="row"><span class="n">0 to 19 lbs</span><span class="dots"></span><span class="p">from $43<small>plus tax</small></span></div>
+          <div class="row"><span class="n">20 to 30 lbs</span><span class="dots"></span><span class="p">from $48<small>plus tax</small></span></div>
+        </div>
+
+        <div class="group">
+          <h3>
+            <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#1f6f86"/><rect x="9" y="9" width="16" height="7" rx="2" fill="#fff"/><g stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M11 18v7M15 18v7M19 18v7M23 18v7"/></g></svg>
+            Bath and Brush, long hair or double coat
+          </h3>
+          <p class="gets">Bath, brush out or de-shed.</p>
+          <div class="row"><span class="n">0 to 19 lbs</span><span class="dots"></span><span class="p">from $48<small>plus tax</small></span></div>
+          <div class="row"><span class="n">20 to 30 lbs</span><span class="dots"></span><span class="p">from $58<small>plus tax</small></span></div>
+        </div>
+
+        <div class="group">
+          <h3>
+            <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#b8336a"/><path d="M17 9v16M9 17h16" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
+            Extras
+          </h3>
+          <p class="gets">Optional add-ons.</p>
+          <div class="row"><span class="n">Medicated shampoo<small>For itchy or flaking skin</small></span><span class="dots"></span><span class="p">$5.00<small>plus tax</small></span></div>
+          <div class="row"><span class="n">Teeth brushing</span><span class="dots"></span><span class="p">$5.00<small>plus tax</small></span></div>
+          <div class="row"><span class="n">Flea shampoo<small>With flea spray after the bath</small></span><span class="dots"></span><span class="p">$20.00<small>plus tax</small></span></div>
+        </div>
+      </div>
+
+      <p class="menu-note">To book, call <a href="tel:+12812107519">(281) 210-7519</a> or email <a href="mailto:prettypawspetspallc@gmail.com">prettypawspetspallc@gmail.com</a>.</p>
+    </div>
+  </section>
+
+  <section class="visit">
+    <div class="wrap">
+      <div class="head">
+        <p class="caps">Before your visit</p>
+        <h2>Three things to know</h2>
+      </div>
+      <div class="cards">
+        <div class="vcard">
+          <span class="num">1</span>
+          <div><h3>Bring proof of vaccines</h3><p>DHPP, Bordetella and Rabies all need to be current. New customers, please bring proof to your appointment.</p></div>
+        </div>
+        <div class="vcard">
+          <span class="num">2</span>
+          <div><h3>Allow 2 to 3 hours</h3><p>The appointment length shown at booking is not an exact pickup time. It may take 2 to 3 hours per dog.</p></div>
+        </div>
+        <div class="vcard">
+          <span class="num">3</span>
+          <div><h3>We contact you</h3><p>We will get in touch as soon as your pet is ready to go home.</p></div>
+        </div>
+      </div>
+
+      <details>
+        <summary>Fees and grooming policies</summary>
+        <ul>
+          <li>We do not brush out excessively matted dogs. If we are able to brush out your dog, it costs $15 for 15 minutes (max 30 minutes).</li>
+          <li>Handling fees for senior or difficult dogs are $10 to $20. We do not groom overly aggressive dogs.</li>
+          <li>Dogs with more than 1&quot; of hair are subject to an additional fee of $10 to $20.</li>
+          <li>For the safety of your pet, we do not groom pregnant dogs.</li>
+          <li>If your dog has too much plaque built up we won't be able to brush their teeth; veterinary care is recommended.</li>
+        </ul>
+      </details>
+    </div>
+  </section>
+
+  <section class="find" id="find">
+    <div class="wrap">
+      <div class="head">
+        <p class="caps">Find us</p>
+        <h2>Visit the spa in Cypress</h2>
+      </div>
+      <div class="grid">
+        <div class="panel">
+          <h3>Where we are</h3>
+          <address>24140 NW Fwy, #200<br>Cypress, Texas 77429</address>
+          <p class="move"><b>Moving in January 2027.</b> Our new address will be 12215 Heatherwick Dr, Cypress TX 77429.</p>
+          <div class="contact">
+            <a href="tel:+12812107519"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="#1f6f86" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.57 3.6a1 1 0 0 1-.25 1z"/></svg>(281) 210-7519</a>
+            <a href="mailto:prettypawspetspallc@gmail.com"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="#1f6f86" d="M3 6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zm2.400.500L12 11.600l6.600-5.100zM19 8.300l-7 5.400-7-5.400V18h14z"/></svg>prettypawspetspallc@gmail.com</a>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Opening hours</h3>
+          <table>
+            <tr class="closed"><th scope="row">Monday</th><td>Closed</td></tr>
+            <tr><th scope="row">Tuesday</th><td>8:00 am – 5:00 pm</td></tr>
+            <tr><th scope="row">Wednesday</th><td>8:00 am – 5:00 pm</td></tr>
+            <tr><th scope="row">Thursday</th><td>8:00 am – 5:00 pm</td></tr>
+            <tr><th scope="row">Friday</th><td>8:00 am – 5:00 pm</td></tr>
+            <tr><th scope="row">Saturday</th><td>8:00 am – 5:00 pm</td></tr>
+            <tr class="closed"><th scope="row">Sunday</th><td>Closed</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Pretty Paws Pet Spa · 24140 NW Fwy, #200, Cypress, Texas 77429</p>
+    <p>Demo concept. Not the live website of Pretty Paws Pet Spa.</p>
+  </div>
+</footer>
+
+</body>
+</html>
